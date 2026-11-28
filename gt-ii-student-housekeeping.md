@@ -2562,6 +2562,15 @@ Miliband rows -- no fix applied there, just a documented no-change call).]
   then-Prime Minister"; `74-San_Ramon_Pride.csv` Allison Gardner "a teacher
   in San Ramon". The SZ copy's Anika Khanna SJ ("Anika Khanna, the event’s
   moderator and a sophomore at...") is more than the Title and stays.
+- **SJ sweep (item 58) F + Title rule (v62 item 34), 2026-11-28 -- SZ files
+  (annotator per the Sep29 Expansion List, column L).** Title of Source:
+  `197` Kathi George "director of cetacean conservation biology" -> "Marine
+  Mammal Center’s director of cetacean conservation biology" ("the
+  center’s", resolved to the center named in the sentence before, item 30).
+  SJ that only repeated the Title (or one of its parts) -> blank: `200`
+  Samuel Tombs, Bernard Yaros, Christopher Rupkey, Carl Weinberg; `192`
+  "U.S. tech bosses"; `130` Mark Cancian "a former Pentagon official"; `197`
+  Kathi George "the center’s director of cetacean conservation biology".
 
 ### AV
 
@@ -5125,17 +5134,10 @@ Miliband rows -- no fix applied there, just a documented no-change call).]
   "attorney" (the attached phrase stays in his SJ, user);
   `122-SJ_Climate.csv` Scott Hughes -> "chief of staff for Vice Mayor Pam
   Foley"; `187` Steph Ostrow "...intern in Pinellas County" -> "registered
-  mental health counseling intern" (place, not a jurisdiction); `197` Kathi
-  George "director of cetacean conservation biology" -> "Marine Mammal
-  Center’s director of cetacean conservation biology" ("the center’s",
-  resolved to the center named in the sentence before, item 30). SJ that
-  only repeated the Title (or one of its parts) -> blank:
-  `122-SJ_Climate.csv` Anika Khanna "event’s moderator"; `200` Samuel Tombs,
-  Bernard Yaros, Christopher Rupkey, Carl Weinberg; `192` "U.S. tech
-  bosses"; `87` "a US official"; `128` Rosa DeLauro "the top Democrat on the
-  House Appropriations Committee"; `130` Mark Cancian "a former Pentagon
-  official"; `197` Kathi George "the center’s director of cetacean
-  conservation biology".
+  mental health counseling intern" (place, not a jurisdiction). SJ that only
+  repeated the Title (or one of its parts) -> blank: `122-SJ_Climate.csv`
+  Anika Khanna "event’s moderator"; `87` "a US official"; `128` Rosa DeLauro
+  "the top Democrat on the House Appropriations Committee".
 
 ### GT-I update
 
