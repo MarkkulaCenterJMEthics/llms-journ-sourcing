@@ -2552,6 +2552,16 @@ Miliband rows -- no fix applied there, just a documented no-change call).]
   candidates (Hughes, Hennessy, Chester, Altwer, Ator, all rows): "candidate
   vying for the District 9 seat" -> "The candidates vying for the District 9
   seat" (the text's words; dual pair converges).
+- **SJ sweep (item 58) F + Title rule (v62 item 34), 2026-11-28.** Title of
+  Source: `154` Sydney Seiler "...focused on Korea" -> "senior adviser with
+  the Center for Strategic and International Studies" (an attached phrase;
+  his SJ keeps it); `122-SZ_SJ9_Climate_Policy.csv` Scott Hughes "chief of
+  staff for terming out incumbent Vice Mayor Pam Foley" -> "chief of staff
+  for Vice Mayor Pam Foley". SJ that only repeated the Title -> blank (v61:
+  the Title by itself is not SJ): `154` Kim Min-seok "South Korean
+  then-Prime Minister"; `74-San_Ramon_Pride.csv` Allison Gardner "a teacher
+  in San Ramon". The SZ copy's Anika Khanna SJ ("Anika Khanna, the event’s
+  moderator and a sophomore at...") is more than the Title and stays.
 
 ### AV
 
@@ -5110,6 +5120,22 @@ Miliband rows -- no fix applied there, just a documented no-change call).]
   those of Roman writer Pliny the Younger"). `69` Document row SJ "FBI
   affidavit" -> blank (a label for the document, not in the text as
   written).
+- **SJ sweep (item 58) F + Title rule (v62 item 34), 2026-11-28.** Title of
+  Source: `113` Dan Veroff "attorney specializing in insurance law" ->
+  "attorney" (the attached phrase stays in his SJ, user);
+  `122-SJ_Climate.csv` Scott Hughes -> "chief of staff for Vice Mayor Pam
+  Foley"; `187` Steph Ostrow "...intern in Pinellas County" -> "registered
+  mental health counseling intern" (place, not a jurisdiction); `197` Kathi
+  George "director of cetacean conservation biology" -> "Marine Mammal
+  Center’s director of cetacean conservation biology" ("the center’s",
+  resolved to the center named in the sentence before, item 30). SJ that
+  only repeated the Title (or one of its parts) -> blank:
+  `122-SJ_Climate.csv` Anika Khanna "event’s moderator"; `200` Samuel Tombs,
+  Bernard Yaros, Christopher Rupkey, Carl Weinberg; `192` "U.S. tech
+  bosses"; `87` "a US official"; `128` Rosa DeLauro "the top Democrat on the
+  House Appropriations Committee"; `130` Mark Cancian "a former Pentagon
+  official"; `197` Kathi George "the center’s director of cetacean
+  conservation biology".
 
 ### GT-I update
 
@@ -5644,6 +5670,11 @@ Changes to the GT-I files (`benchmarking/GT data/GT-2026/`, stories 1-43) from P
   who reportedly managed those deals"; 2 the crowd row -> "someone uttered
   in the crowd, in awe, in a video of his display"; 31 Daisy Berbeco ->
   "Representing Vermont’s most diverse community; also a sponsor".
+- **Title rule (v62 item 34), GT-I, 2026-11-28.** 7 Tonya Love "current
+  chief of staff for Councilmember Carroll Fife" -> "chief of staff for
+  Councilmember Carroll Fife" ("current" is a time word, not a status word);
+  35 Eric Seufert "independent mobile advertising analyst" -> "mobile
+  advertising analyst" ("independent" rates the source).
 
 ### Checklist — Category 2 findings, to resolve during the normal Phase
 2.5 (Named Organization) pass on these specific files, not forgotten in
