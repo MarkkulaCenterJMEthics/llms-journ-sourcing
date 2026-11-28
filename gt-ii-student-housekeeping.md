@@ -5156,6 +5156,12 @@ Miliband rows -- no fix applied there, just a documented no-change call).]
   SJ blank -> "the fourth-largest PPP lender by number of loans".
   `122-SJ_Climate.csv` Gordon Chester (all rows): "; longtime city employee"
   added to the SJ.
+- **SJ sweep (item 58) H.4, 2026-11-28.** `82` Zohran Mamdani row: SJ
+  "Opposition to the Bezoses started almost immediately after they were
+  announced as financial sponsors in February..." (story context, not about
+  him) -> "The outrage seemingly gained momentum after the city’s newly
+  elected mayor; breaking with many of his predecessors" (the reporter's
+  framing inside his own sentence, v62 item 35).
 
 ### GT-I update
 
