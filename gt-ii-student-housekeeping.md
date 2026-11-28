@@ -2571,6 +2571,13 @@ Miliband rows -- no fix applied there, just a documented no-change call).]
   Samuel Tombs, Bernard Yaros, Christopher Rupkey, Carl Weinberg; `192`
   "U.S. tech bosses"; `130` Mark Cancian "a former Pentagon official"; `197`
   Kathi George "the center’s director of cetacean conservation biology".
+- **SJ sweep (item 58) H-a, 2026-11-28.** `122-SZ_SJ9_Climate_Policy.csv`
+  Gordon Chester (all rows): "; longtime city employee" added to the SJ
+  ("longtime city employee Gordon Chester"; under v62 item 34 the time word
+  keeps it out of SD/Title, so SJ is its place). `205` Jake Krimmel row
+  "Investors often anticipate rate decisions...": SJ "Expectations of
+  additional rate hikes could add more pressure to an already expensive
+  housing market." -> blank (sets up the topic, not about the source).
 
 ### AV
 
@@ -5138,6 +5145,17 @@ Miliband rows -- no fix applied there, just a documented no-change call).]
   repeated the Title (or one of its parts) -> blank: `122-SJ_Climate.csv`
   Anika Khanna "event’s moderator"; `87` "a US official"; `128` Rosa DeLauro
   "the top Democrat on the House Appropriations Committee".
+- **SJ sweep (item 58) H-a, 2026-11-28.** `108-Youth_POC_Climate.csv` Diane
+  Feinstein row: Sourced Statement made the full sentence ("In 2019, YVA
+  rose to national fame when it confronted California senator Diane
+  Feinstein...; in a video that went viral, Sen. Feinstein dismissed the
+  group's concerns by saying, “How old are you?... You didn’t vote for
+  me.”"), matching the SZ copy (Note 12a); her SJ kept. `113` Farmers row:
+  SJ blank -> "the second-largest home insurer in California". `174` Bank of
+  America: SJ blank -> "the top PPP lender by number of loans"; Wells Fargo:
+  SJ blank -> "the fourth-largest PPP lender by number of loans".
+  `122-SJ_Climate.csv` Gordon Chester (all rows): "; longtime city employee"
+  added to the SJ.
 
 ### GT-I update
 
@@ -5677,6 +5695,8 @@ Changes to the GT-I files (`benchmarking/GT data/GT-2026/`, stories 1-43) from P
   Councilmember Carroll Fife" ("current" is a time word, not a status word);
   35 Eric Seufert "independent mobile advertising analyst" -> "mobile
   advertising analyst" ("independent" rates the source).
+- **SJ sweep (item 58) H-a, GT-I, 2026-11-28.** 32 Anthropic row: SJ blank
+  -> "a company that has become OpenAI’s biggest rival".
 
 ### Checklist — Category 2 findings, to resolve during the normal Phase
 2.5 (Named Organization) pass on these specific files, not forgotten in
