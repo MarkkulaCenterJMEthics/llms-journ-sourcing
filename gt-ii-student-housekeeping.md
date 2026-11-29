@@ -5703,6 +5703,19 @@ Changes to the GT-I files (`benchmarking/GT data/GT-2026/`, stories 1-43) from P
   advertising analyst" ("independent" rates the source).
 - **SJ sweep (item 58) H-a, GT-I, 2026-11-28.** 32 Anthropic row: SJ blank
   -> "a company that has become OpenAI’s biggest rival".
+- **SJ sweep (item 58) H.9, GT-I, 2026-11-28.** 3 Antonio Robinson row "Many
+  unhoused people, including Robinson, say it can be challenging to identify
+  and retrieve their belongings at the facility.": SS extended with "When
+  they succeed, they often find important pieces missing from their stash —
+  a problem that has persisted over years of sweeps." (implied account,
+  Notes 9/10), which was its SJ; SJ now the paragraph before ("Despite
+  promises from law enforcement and city officials that this property will
+  be preserved, there is plenty of evidence that the city’s hasty process of
+  clearing encampments has left people without immediate access to essential
+  supplies and equipment; as a recent batch of public records... shows,
+  Public Works has bagged medications, wheelchairs, and even a mobility
+  walker from unhoused people...") -- the condition he speaks from (v62 item
+  35).
 
 ### Checklist — Category 2 findings, to resolve during the normal Phase
 2.5 (Named Organization) pass on these specific files, not forgotten in
