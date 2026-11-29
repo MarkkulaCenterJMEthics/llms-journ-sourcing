@@ -2578,6 +2578,15 @@ Miliband rows -- no fix applied there, just a documented no-change call).]
   "Investors often anticipate rate decisions...": SJ "Expectations of
   additional rate hikes could add more pressure to an already expensive
   housing market." -> blank (sets up the topic, not about the source).
+- **SJ sweep (item 58) HB.1/HB.2, 2026-11-28.** SJs blanked as attribution
+  label / document genre only (v62 item 36 pattern 4): `179` Document rows 4
+  "Final results", 13 "In one recent poll", 15 "Final polls", 17 "national
+  polls"; `177` ZDF row 15 "The latest poll"; `199` Marquette rows 9 "a
+  Marquette poll conducted earlier this month", 15 and 22 "The Marquette
+  poll", Quinnipiac row 10 "A March Quinnipiac University poll". Blanked as
+  Title repeats (F rule): `180` Randy Fine row 26 "a Florida Republican";
+  `183` Bernie Moreno row 16 "Ohio Republican"; `209` Bill Cassidy rows 2-3
+  "US Senator Bill Cassidy of Louisiana".
 
 ### AV
 
@@ -5162,6 +5171,11 @@ Miliband rows -- no fix applied there, just a documented no-change call).]
   him) -> "The outrage seemingly gained momentum after the city’s newly
   elected mayor; breaking with many of his predecessors" (the reporter's
   framing inside his own sentence, v62 item 35).
+- **SJ sweep (item 58) HB.1, 2026-11-28.** SJs blanked as attribution label
+  / document genre / entity kind only (v62 item 36 pattern 4): `113`
+  California Department of Insurance row 78 "California insurance department
+  reports"; `50` Document rows 1, 7, 8, 9 "polls"; `87` Eurasia Group rows
+  7-8 "consulting firm".
 
 ### GT-I update
 
@@ -5716,6 +5730,9 @@ Changes to the GT-I files (`benchmarking/GT data/GT-2026/`, stories 1-43) from P
   Public Works has bagged medications, wheelchairs, and even a mobility
   walker from unhoused people...") -- the condition he speaks from (v62 item
   35).
+- **SJ sweep (item 58) HB.1, GT-I, 2026-11-28.** 1 Bloomberg News/Morning
+  Consult row 6: SJ "published later on Thursday" -> blank (attribution
+  detail only, v62 item 36).
 
 ### Checklist — Category 2 findings, to resolve during the normal Phase
 2.5 (Named Organization) pass on these specific files, not forgotten in
