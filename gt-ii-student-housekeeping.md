@@ -2587,6 +2587,12 @@ Miliband rows -- no fix applied there, just a documented no-change call).]
   Title repeats (F rule): `180` Randy Fine row 26 "a Florida Republican";
   `183` Bernie Moreno row 16 "Ohio Republican"; `209` Bill Cassidy rows 2-3
   "US Senator Bill Cassidy of Louisiana".
+- **SJ sweep (item 58) HB.6, 2026-11-28.** `52-East_Bay_Voters.csv` Julie
+  Valentine row 1: SJ blank -> "Speaking at Stoneridge Shopping Center in
+  Pleasanton on Sunday, hours before Swalwell dropped out, Julie Valentine
+  of Livermore" (the reporter's lead-in; her row-2 SJ was her own row-1
+  statement, self-justification -- the copy is removed in sweep A).
+  Converged with the AV copy.
 
 ### AV
 
@@ -5176,6 +5182,14 @@ Miliband rows -- no fix applied there, just a documented no-change call).]
   California Department of Insurance row 78 "California insurance department
   reports"; `50` Document rows 1, 7, 8, 9 "polls"; `87` Eurasia Group rows
   7-8 "consulting firm".
+- **SJ sweep (item 58) HB.6 and H.4 revision, 2026-11-28.**
+  `52-Swalwell_Allegations.csv` Julie Valentine row 1: SJ blank -> "Speaking
+  at Stoneridge Shopping Center in Pleasanton on Sunday, hours before
+  Swalwell dropped out, Julie Valentine of Livermore" (as SZ). `82` Zohran
+  Mamdani row: SJ restored to keep his name and descriptor as written ->
+  "The outrage seemingly gained momentum after the city’s newly elected
+  mayor, Zohran Mamdani, a democratic socialist; breaking with many of his
+  predecessors" (v62 item 35: only statement content is cut).
 
 ### GT-I update
 
