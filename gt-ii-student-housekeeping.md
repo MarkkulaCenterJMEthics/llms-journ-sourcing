@@ -2607,6 +2607,26 @@ Miliband rows -- no fix applied there, just a documented no-change call).]
   longtime trailrunner, is excited that his family will continue to have
   access to Eno River State Park." -> "Jones, a longtime trailrunner" (a
   cut-short copy removed; "is excited..." is his own account, v62 item 35).
+- **SJ sweep (item 58) A1 batch 4, 2026-11-30.** Copied SJ parts cleared to
+  the home row (restore log): `104` Cerkevich r4, Bartholomew-Fisher r6,
+  Baum r9-11, Vatz r13-15; `105` Hockley r5-12/r14/r24/r38-40/r47/r50/r51,
+  Anderson r21/r25/r26 (first part; the "Anderson’s first stint..." part
+  awaits A2); `106` Jardine r3/r4/r7, Kern r10-12/r14, Ibraheem r18,
+  Soto-Ferate r21/r23; `107` Finch r5-7, Gray r10/r11, James r13/r14 (r14
+  keeps its own SJ), Robinson r16; `108-SZ_YVA.csv` Ibarra r2/r3, YVA r9.
+  Content fixes: `104` Cerkevich r3 SJ "moved to Swisshelm Park around 2014
+  after several years in Nashville" (her own account, v62 item 35) -> the
+  preceding paragraph "On Tuesday night, East End Brewing hosted Frick Park
+  Friends and Upstream PGH for a community listening session where the
+  groups met with residents to persuade them of their concerns." ("Among
+  them" points back to it); `107` Gray: SJ was his own r8 statement
+  ("...remembers having brown water most times. He recalls his mom telling
+  him...") on r9 -> r8 SJ "Growing up on the city’s south side, Kansas Gray,
+  37" (reporter's framing, home row by proximity), r9 blank;
+  `108-SZ_YVA.csv` Name "Youth vs Apocalypse" -> "Youth vs. Apocalypse" (as
+  written; converges with AV), Ibarra r1 SJ apostrophe made curly
+  (verbatim). Held for the item 44 sweep: `105` Hockley r7, r10, r38, r47
+  (feelings/beliefs/narrated experience).
 
 ### AV
 
@@ -5204,6 +5224,10 @@ Miliband rows -- no fix applied there, just a documented no-change call).]
   "The outrage seemingly gained momentum after the city’s newly elected
   mayor, Zohran Mamdani, a democratic socialist; breaking with many of his
   predecessors" (v62 item 35: only statement content is cut).
+- **SJ sweep (item 58) A1 batch 4, 2026-11-30.**
+  `108-Youth_POC_Climate.csv`: copied SJ parts cleared to the home row
+  (restore log): Ibarra r2/r3 (kept on r1), Youth vs. Apocalypse r9/r12
+  (kept on r5) -- same clearing as the SZ copy.
 
 ### GT-I update
 
