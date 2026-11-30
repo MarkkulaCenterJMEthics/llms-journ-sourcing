@@ -2695,6 +2695,13 @@ Miliband rows -- no fix applied there, just a documented no-change call).]
   MRC Laboratory of Molecular Biology"; `65` Kassandra Gutierrez rows
   41/42/43/44/45: "case worker at a mental health care agency in Oakland" ->
   "case worker at a mental health care agency".
+- **Title fixes from the place scan, 2026-11-30.** `66` Luís Calderón Gómez
+  r17/r18 Title "associate professor at the Benjamin N. Cardozo School of
+  Law with expertise on tax laws and charities" -> "associate professor at
+  the Benjamin N. Cardozo School of Law" (attached phrase, v62 item 34); r17
+  SJ blank -> "with expertise on tax laws and charities". `152` Kyle Kondik
+  r7-9 Title: "nonpartisan" dropped (a word rating the newsletter, item 34).
+  `181` David Eby r22/r23 Title trailing space removed.
 
 ### AV
 
@@ -5365,6 +5372,12 @@ Miliband rows -- no fix applied there, just a documented no-change call).]
   rows 12/13: "executive director of the New Mexico Social Justice and
   Equity Institute in McKinley County" -> "executive director of the New
   Mexico Social Justice and Equity Institute".
+- **Title fixes from the place scan, 2026-11-30.** Leading article dropped
+  (v62 item 29): `174` Bill Halldin r13 "a Bank of America spokesman" ->
+  "Bank of America spokesman", Richard Clinch r17 "an economist with the
+  University of Baltimore" -> "economist with the University of Baltimore";
+  `189` Mbomda Djomeni Casimir r42-45 "a labour inspector and Regional Chief
+  of Brigade..." -> "labour inspector and Regional Chief of Brigade...".
 
 ### GT-I update
 
