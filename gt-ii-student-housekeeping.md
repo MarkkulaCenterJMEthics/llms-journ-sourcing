@@ -2648,6 +2648,10 @@ Miliband rows -- no fix applied there, just a documented no-change call).]
   written). `163` Stein r14 ("She is a prominent figure in third-party
   politics and has regularly argued...") kept as a Sourced Statement (user:
   the reporter's synthesis of her publicly stated positions).
+- **SJ sweep (item 58) A1 batch 6, 165, 2026-11-30.** Gabriel Brunet r15
+  copy cleared (restore log); r14 SJ "spokesman for Canada-U.S. Trade
+  Minister Dominic LeBlanc" -> blank (the minister's office is only named,
+  nothing reported about it; v62 item 37 addition).
 
 ### AV
 
