@@ -2593,6 +2593,20 @@ Miliband rows -- no fix applied there, just a documented no-change call).]
   of Livermore" (the reporter's lead-in; her row-2 SJ was her own row-1
   statement, self-justification -- the copy is removed in sweep A).
   Converged with the AV copy.
+- **SJ sweep (item 58) A1 batch 3, 2026-11-30.** Copied SJ parts cleared to
+  the home row (capture-once, v62 item 32; every removal in `benchmarking/GT
+  data/sj-capture-once-removals.csv`): `101` Nkhulambe r5/r6/r35, Khamula
+  r25/r36/r37, Likopa r12, Chigamba r14/r15, Lim r19/r21/r22, Chiotha
+  r33/r34; `102` Turner r4/r5/r7 (first part only; the "Turner has lived..."
+  part awaits A2), Rimmer r11/r12/r15/r17/r18/r20 (the "Several miles closer
+  to downtown..." part) and r18 (the "Debates is suing Rimmer..." part),
+  Debates r14/r16, Day r22/r23, Lewis r25/r26; `103` Everett r29/r30/r32/r37
+  ("ultimately emerged as chief spokesperson of the ERTA" kept on r28), St
+  Dre r11-13/r26/r33-35/r41, Jones r15-18/r31/r38. `103` Jones r39: SJ
+  "Jones has lived in ERA-owned properties... nearly two decades; Jones, a
+  longtime trailrunner, is excited that his family will continue to have
+  access to Eno River State Park." -> "Jones, a longtime trailrunner" (a
+  cut-short copy removed; "is excited..." is his own account, v62 item 35).
 
 ### AV
 
@@ -5784,6 +5798,8 @@ Changes to the GT-I files (`benchmarking/GT data/GT-2026/`, stories 1-43) from P
   30 Yukelson r12 stray period dropped; 42 Porche r3 SJ trimmed to "a San
   Diego rideshare driver" (the press-release clause is how the outlet got
   the quote, v62 item 33).
+- **SJ sweep (item 58) A1 batch 3, GT-I, 2026-11-30.** Copies cleared
+  (restore log): 43 Espinoza r13/r15, Durbin r8/r9; 5 Boden r8.
 
 ### Checklist — Category 2 findings, to resolve during the normal Phase
 2.5 (Named Organization) pass on these specific files, not forgotten in
