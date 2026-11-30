@@ -2675,6 +2675,9 @@ Miliband rows -- no fix applied there, just a documented no-change call).]
   came from journalist Andrew E. Quinn of the Irish Mirror" (his stance, v62
   item 36; Title rides along, item 35 note); Title "journalist" ->
   "journalist of the Irish Mirror" on his rows (as written, Note 16).
+- **Title place fix, 2026-11-30.** `74-San_Ramon_Pride.csv` Allison Gardner
+  Title "teacher in San Ramon" -> "teacher" (a place goes in a Title only as
+  an office's jurisdiction; converges with the AV copy).
 
 ### AV
 
@@ -5328,6 +5331,11 @@ Miliband rows -- no fix applied there, just a documented no-change call).]
   Saenz r22. `190` Adams Title "a former field director for the Democratic
   Party" -> "former field director for the Democratic Party" (item 29:
   leading article dropped).
+- **Title place fix, 2026-11-30.** `188` Jennifer Orthwein Title "public
+  interest attorney in California" -> "public interest attorney" on all her
+  rows; `74-AV_San_Ramon_Pride.csv` Allison Gardner "teacher in San Ramon"
+  -> "teacher" (a place goes in a Title only as an office's jurisdiction; as
+  102 Day).
 
 ### GT-I update
 
