@@ -2662,6 +2662,11 @@ Miliband rows -- no fix applied there, just a documented no-change call).]
   for" is the channel the group spoke through, v62 item 33). Kept under v62
   item 37's no-Title exception: `183` Goldwein "of the Committee for a
   Responsible Federal Budget".
+- **SJ sweep (item 58) A1 batch 9, 178 spans, 2026-11-30.** Salvini r19 SJ
+  "far-right" -> "Italy’s far-right deputy prime minister"; Wilders r21 SJ
+  "far-right" -> "The leader of the far-right Dutch Freedom party (PVV)"
+  (the qualifying word extracted with its phrase, as written; v62 item 35
+  note).
 
 ### AV
 
