@@ -5747,6 +5747,15 @@ Changes to the GT-I files (`benchmarking/GT data/GT-2026/`, stories 1-43) from P
 - **SJ sweep (item 58) HB.1, GT-I, 2026-11-28.** 1 Bloomberg News/Morning
   Consult row 6: SJ "published later on Thursday" -> blank (attribution
   detail only, v62 item 36).
+- **SJ sweep (item 58) A1 batch 1, GT-I, 2026-11-30.** Copied SJs cleared
+  from non-home rows (capture-once, v62 item 32); the SJ stays on the
+  source's first row carrying it. 1 Wolking r9; 10 King r2, Wayne r5; 11
+  King r17, Smith r8, Wayne r11-12, Wilcot r14, Scott r21; 18 Blackburn r4,
+  Fullmer r13; 22 Christopher 2X r8; 23 Blaine Smith r4, Rush r11; 25 Kunis
+  r5/r20/r29/r33, Krebs r38 (its own local SJ kept). Every removed value is
+  in `benchmarking/GT data/sj-capture-once-removals.csv` (row, SS, removed
+  part, home row, SJ before/after) so copy-down can be restored if ever
+  reinstated.
 
 ### Checklist — Category 2 findings, to resolve during the normal Phase
 2.5 (Named Organization) pass on these specific files, not forgotten in
