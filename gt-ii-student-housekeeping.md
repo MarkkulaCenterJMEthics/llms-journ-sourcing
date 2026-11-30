@@ -5768,6 +5768,10 @@ Changes to the GT-I files (`benchmarking/GT data/GT-2026/`, stories 1-43) from P
   students in South Bay schools." -> blank (a fragment of a sentence about
   Sergio; the reporter's turn to the data, not about the source -- as 205
   Krimmel; the story never sizes up the department).
+- **SJ sweep (item 58) A1 batch 1, GT-I 13, 2026-11-30.** Copies cleared
+  (restore log): Deborah Henderson r4, r5, r9, r10, r13 (kept on r3). Her SJ
+  kept whole as written (user) -- the ";" in it is the reporter's own
+  punctuation, not our SJ-part separator.
 
 ### Checklist — Category 2 findings, to resolve during the normal Phase
 2.5 (Named Organization) pass on these specific files, not forgotten in
