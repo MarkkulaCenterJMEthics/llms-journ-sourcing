@@ -2678,6 +2678,23 @@ Miliband rows -- no fix applied there, just a documented no-change call).]
 - **Title place fix, 2026-11-30.** `74-San_Ramon_Pride.csv` Allison Gardner
   Title "teacher in San Ramon" -> "teacher" (a place goes in a Title only as
   an office's jurisdiction; converges with the AV copy).
+- **Title: place locator after an org name dropped (v62 item 29 addition),
+  2026-11-30.** `91` Clara Deser rows 4: "senior scientist at the National
+  Center for Atmospheric Research in Boulder, Colo." -> "senior scientist at
+  the National Center for Atmospheric Research"; `91` Regina R. Rodrigues
+  rows 7: "professor of physical oceanography at the Federal University of
+  Santa Catarina in Brazil" -> "professor of physical oceanography at the
+  Federal University of Santa Catarina"; `91` Andréa Taschetto rows
+  15/16/17: "climate scientist at the University of New South Wales in
+  Sydney, Australia" -> "climate scientist at the University of New South
+  Wales"; `154` Mark Montgomery rows 5/6/21/22: "Retired Rear Adm.; senior
+  fellow at the Washington-based Foundation for Defense of Democracies" ->
+  "Retired Rear Adm.; senior fellow at the Foundation for Defense of
+  Democracies"; `194` Madeline Lancaster rows 10/11: "group leader at the
+  MRC Laboratory of Molecular Biology in Cambridge" -> "group leader at the
+  MRC Laboratory of Molecular Biology"; `65` Kassandra Gutierrez rows
+  41/42/43/44/45: "case worker at a mental health care agency in Oakland" ->
+  "case worker at a mental health care agency".
 
 ### AV
 
@@ -5336,6 +5353,18 @@ Miliband rows -- no fix applied there, just a documented no-change call).]
   rows; `74-AV_San_Ramon_Pride.csv` Allison Gardner "teacher in San Ramon"
   -> "teacher" (a place goes in a Title only as an office's jurisdiction; as
   102 Day).
+- **Title: place locator after an org name dropped (v62 item 29 addition),
+  2026-11-30.** `188` Jasmine Rose Jones rows 1/2/3/4/5/23/24/29/48: "legal
+  assistant at the Transgender Gender-Variant & Intersex Justice Project in
+  San Francisco" -> "legal assistant at the Transgender Gender-Variant &
+  Intersex Justice Project"; `188` Bamby Salcedo rows
+  18/19/20/21/22/26/27/44/45: "CEO and President of Los Angeles-based
+  TransLatin@ Coalition" -> "CEO and President of TransLatin@ Coalition";
+  `190` Steve Miller rows 11/13/14: "pastor of the Temple Baptist Church in
+  Lubbock" -> "pastor of the Temple Baptist Church"; `175` Anna Marie Rondon
+  rows 12/13: "executive director of the New Mexico Social Justice and
+  Equity Institute in McKinley County" -> "executive director of the New
+  Mexico Social Justice and Equity Institute".
 
 ### GT-I update
 
