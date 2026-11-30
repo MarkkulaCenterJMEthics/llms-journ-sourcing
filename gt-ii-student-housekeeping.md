@@ -2667,6 +2667,14 @@ Miliband rows -- no fix applied there, just a documented no-change call).]
   "far-right" -> "The leader of the far-right Dutch Freedom party (PVV)"
   (the qualifying word extracted with its phrase, as written; v62 item 35
   note).
+- **SJ sweep (item 58) A1 batch 10, 2026-11-30.** Copied SJ parts cleared to
+  the home row (restore log): `191` Musk r9, Huang r13/r14; `193` Sheeran
+  r6/r29/r30, Quinn r31; `194` Pașca r2/r3/r6/r9; `195` Irregular r10; `199`
+  Rogers r12, Talarico r8. `193` Quinn: SJ "journalist Andrew E. Quinn of
+  the Irish Mirror" (name + Title) -> "Perhaps the most scathing criticism
+  came from journalist Andrew E. Quinn of the Irish Mirror" (his stance, v62
+  item 36; Title rides along, item 35 note); Title "journalist" ->
+  "journalist of the Irish Mirror" on his rows (as written, Note 16).
 
 ### AV
 
@@ -5311,6 +5319,15 @@ Miliband rows -- no fix applied there, just a documented no-change call).]
   r8-10/r12 ("from Alameda County Healthcare for the Homeless" kept on r7
   under v62 item 37's no-Title exception; his other part awaits A2), Thad
   r16/r17/r27-29, O'Bryant r33/r35/r41, Ana r38/r40.
+- **SJ sweep (item 58) A1 batch 10, 2026-11-30.** Copied SJ parts cleared to
+  the home row (restore log): `186` Reyes r37/r38/r40/r41/r43/r67, Patel
+  r60, Hughes r61; `188` Orthwein r52/r53/r59; `189` Nsom r7/r8, Sandrine
+  r10, Raymond r14/r15 ("in Bamenda, North-West Cameroon" kept on r13: place
+  as stakeholder signal); `190` Adams r4/r8/r12/r28/r29, Deckard r23, Miss
+  Calvina r7 and r27 (r27 held a cut-down copy of r6's SJ), Miller r13/r14,
+  Saenz r22. `190` Adams Title "a former field director for the Democratic
+  Party" -> "former field director for the Democratic Party" (item 29:
+  leading article dropped).
 
 ### GT-I update
 
