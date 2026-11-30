@@ -5762,6 +5762,12 @@ Changes to the GT-I files (`benchmarking/GT data/GT-2026/`, stories 1-43) from P
   longtime DDR enthusiast" -> "friend; longtime DDR enthusiast" (his job
   fails the SJ test -- the reporter notes they never talked jobs; "friend"
   from "according to friend Roger Clark" is why he is quoted, v62 item 36).
+- **SJ sweep (item 58) A1 batch 1, GT-I 17, 2026-11-30.** Copies cleared
+  (restore log): California Department of Education r3, Maureen Smith r16
+  (kept on r15). CDE r2 SJ "among the rapidly growing ranks of unhoused
+  students in South Bay schools." -> blank (a fragment of a sentence about
+  Sergio; the reporter's turn to the data, not about the source -- as 205
+  Krimmel; the story never sizes up the department).
 
 ### Checklist — Category 2 findings, to resolve during the normal Phase
 2.5 (Named Organization) pass on these specific files, not forgotten in
