@@ -5281,6 +5281,14 @@ Miliband rows -- no fix applied there, just a documented no-change call).]
   r39 "She is the board chair of the Southeast Chapter of the American
   Foundation for Suicide Prevention and the loss division chair of the
   American Association of Suicidology."
+- **SJ sweep (item 58) A1 batch 8, 2026-11-30.** Copied SJ parts cleared to
+  the home row (restore log): `170` Davila r4; `171` Belton r5/r11,
+  Treadwell r13; `172` Shahida first part ("Shahida has lived through these
+  realities...") r6-14/r17/r19/r22/r23/r25/r26/r28/r29/r31/r32 (her other
+  two parts await A2); `173` Masvalo r2/r17 (first part; the "eight feet
+  tall" part awaits A2), Siegel r16; `174` KB Brown r33/r35/r45/r46, Gwendy
+  Brown r15/r16, Katie Brown r30/r34/r36/r47/r48, Fairlie r38. (172 is AV:
+  the Sep29 list shows it dual-coded, only the AV copy is in GT-II.)
 
 ### GT-I update
 
