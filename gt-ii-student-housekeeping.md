@@ -2639,6 +2639,15 @@ Miliband rows -- no fix applied there, just a documented no-change call).]
   restored (matches AV); `122-SZ` Khanna r25 SJ -> "who is also a Silicon
   Valley Youth Climate Action member" (reporter's framing in her sentence;
   organizing group, Example 10).
+- **SJ sweep (item 58) A1 batch 6, 2026-11-30.** Copied SJ parts cleared to
+  the home row (restore log): `125-SZ_Mount_Everest.csv` Bhandari r2; `154`
+  Seiler r8/r9 (first part; the "intelligence officer..." part awaits A2),
+  Gray r18/r29/r30; `157` Ratney r14, Minor r16; `160` Kendall-Taylor
+  r18-20, Cancian r22-24/r26-28; `163` Stein r14/r15; `164` Werkheiser r9.
+  `154` Seiler r7 SJ "Senior adviser..." -> "senior adviser..." (as
+  written). `163` Stein r14 ("She is a prominent figure in third-party
+  politics and has regularly argued...") kept as a Sourced Statement (user:
+  the reporter's synthesis of her publicly stated positions).
 
 ### AV
 
@@ -5250,6 +5259,11 @@ Miliband rows -- no fix applied there, just a documented no-change call).]
   employee"), Altwer r6/r7, Ator r14. `113` Kubo r57 SJ: added "; An
   astrobiology researcher at NASA, Kubo was hardly an expert in building
   homes." (the lead-in Note 12a leaves out of his SS; reporter's framing).
+- **SJ sweep (item 58) A1 batch 6, 2026-11-30.** Copied SJ parts cleared to
+  the home row (restore log): `125-Everest_Climbers_Record.csv` Bhandari r2;
+  `128` Hoyer r12; `166` Keitt-Barnes r2-4, Contreras r10. `128` Hoyer r4:
+  SJ "plaintiff" -> "one of the plaintiffs" (as written); trailing line
+  break stripped from the SS.
 
 ### GT-I update
 
