@@ -2652,6 +2652,16 @@ Miliband rows -- no fix applied there, just a documented no-change call).]
   copy cleared (restore log); r14 SJ "spokesman for Canada-U.S. Trade
   Minister Dominic LeBlanc" -> blank (the minister's office is only named,
   nothing reported about it; v62 item 37 addition).
+- **SJ sweep (item 58) A1 batch 9, 2026-11-30.** Copied SJ parts cleared to
+  the home row (restore log): `177` Siegmund r7-9; `178` Siegmund r13,
+  Salvini r20 ("far-right" part); `179` Siegmund r5/r7/r8/r18-20/r22; `180`
+  Miliband r29; `182` People Not Politicians Missouri r4/r5; `183` Goldwein
+  r4-6. Content fixes: `180` Miliband r28 SJ "...refugees from the Nazi" ->
+  "...refugees from the Nazis" (as written); `182` r3 SJ "Lawyers for the
+  group challenging the map" -> "the group challenging the map" ("Lawyers
+  for" is the channel the group spoke through, v62 item 33). Kept under v62
+  item 37's no-Title exception: `183` Goldwein "of the Committee for a
+  Responsible Federal Budget".
 
 ### AV
 
@@ -5289,6 +5299,13 @@ Miliband rows -- no fix applied there, just a documented no-change call).]
   tall" part awaits A2), Siegel r16; `174` KB Brown r33/r35/r45/r46, Gwendy
   Brown r15/r16, Katie Brown r30/r34/r36/r47/r48, Fairlie r38. (172 is AV:
   the Sep29 list shows it dual-coded, only the AV copy is in GT-II.)
+- **SJ sweep (item 58) A1 batch 9, 2026-11-30.** Copied SJ parts cleared to
+  the home row (restore log): `175` Musket r3/r85 and Barboan r15/r16 (first
+  parts; their other parts await A2), Miller r30, Smithers r39, Smith
+  r55/r56, Patel r60/r62-64/r66, Lee r80, Morsch r82; `185` Modersbach
+  r8-10/r12 ("from Alameda County Healthcare for the Homeless" kept on r7
+  under v62 item 37's no-Title exception; his other part awaits A2), Thad
+  r16/r17/r27-29, O'Bryant r33/r35/r41, Ana r38/r40.
 
 ### GT-I update
 
