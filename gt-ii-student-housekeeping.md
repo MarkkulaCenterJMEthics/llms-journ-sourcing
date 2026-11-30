@@ -5772,6 +5772,18 @@ Changes to the GT-I files (`benchmarking/GT data/GT-2026/`, stories 1-43) from P
   (restore log): Deborah Henderson r4, r5, r9, r10, r13 (kept on r3). Her SJ
   kept whole as written (user) -- the ";" in it is the reporter's own
   punctuation, not our SJ-part separator.
+- **SJ sweep (item 58) A1 batch 2, GT-I, 2026-11-30.** Copied SJs cleared to
+  the home row (restore log): 27 Rees r9, Thompson r15/r18; 28 Cartwright
+  r4, Cancian r10, Popov r14; 3 Robinson r6/r7/r22, O'Brien r10/r11; 30
+  Yukelson r13-15/r32, Boyar r19, Flaming r22/r33/r34; 31 Wilburn r2-4,
+  Christie r17, Mrowicki r20/r21; 33 Maass r16, Pinheiro r19/r24/r25; 34
+  Kline r3/r4, Stanford Guaranteed Income Lab r17, Fournier r24; 37 Roberts
+  r3/r9; 41 Mason r3/r8/r9; 42 Porche r4, Mejia r13. Content fixes: 28
+  Cancian r9 SJ "But keeping up with the Ukraine’s needs isn’t easy: ..." ->
+  blank (topic set-up, not about him); 28 Popov r13 trailing comma dropped;
+  30 Yukelson r12 stray period dropped; 42 Porche r3 SJ trimmed to "a San
+  Diego rideshare driver" (the press-release clause is how the outlet got
+  the quote, v62 item 33).
 
 ### Checklist — Category 2 findings, to resolve during the normal Phase
 2.5 (Named Organization) pass on these specific files, not forgotten in
