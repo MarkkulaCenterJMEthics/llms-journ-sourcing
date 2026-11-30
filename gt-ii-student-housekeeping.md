@@ -5756,6 +5756,12 @@ Changes to the GT-I files (`benchmarking/GT data/GT-2026/`, stories 1-43) from P
   in `benchmarking/GT data/sj-capture-once-removals.csv` (row, SS, removed
   part, home row, SJ before/after) so copy-down can be restored if ever
   reinstated.
+- **SJ sweep (item 58) A1 batch 1, GT-I 2, 2026-11-30.** Copies cleared
+  (restore log): Chris Chike r6/r8/r14-17 (kept on r1); Roger Clark
+  r10-13/r18-19 (kept on r4). Clark r4 SJ "a San Francisco programmer and
+  longtime DDR enthusiast" -> "friend; longtime DDR enthusiast" (his job
+  fails the SJ test -- the reporter notes they never talked jobs; "friend"
+  from "according to friend Roger Clark" is why he is quoted, v62 item 36).
 
 ### Checklist — Category 2 findings, to resolve during the normal Phase
 2.5 (Named Organization) pass on these specific files, not forgotten in
