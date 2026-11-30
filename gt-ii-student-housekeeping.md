@@ -5268,6 +5268,19 @@ Miliband rows -- no fix applied there, just a documented no-change call).]
   `128` Hoyer r12; `166` Keitt-Barnes r2-4, Contreras r10. `128` Hoyer r4:
   SJ "plaintiff" -> "one of the plaintiffs" (as written); trailing line
   break stripped from the SS.
+- **SJ sweep (item 58) A1 batch 7, 2026-11-30.**
+  `169-Black_Mothers_Gun_Violence.csv`: each mother's bio kept on her first
+  row and copies cleared (restore log): Mitchell r2-4, Kuykendoll r6-8,
+  Taylor r10-13, Steenholdt r15/r16, Latiker r18, Lowry r20-22, Manning
+  r24/r25, Smith r27-29, McQueen r31, Brown r33/r34, Miller r36-38,
+  Thomas-McKinney r40/r41, George r43-45, Hamilton r47-50, Scott r52/r53.
+  Bio sentences that only restate the Title cut (v62 item 35 note; restore
+  log): Mitchell r1 "She is a partner at Mitchell Technology Group.",
+  Kuykendoll r5 "She is a student advocate at the University of Memphis.",
+  Miller r35 "She is a co-founder of Young King Hair Care.", Thomas-McKinney
+  r39 "She is the board chair of the Southeast Chapter of the American
+  Foundation for Suicide Prevention and the loss division chair of the
+  American Association of Suicidology."
 
 ### GT-I update
 
