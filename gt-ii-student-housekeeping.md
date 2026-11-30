@@ -5800,6 +5800,14 @@ Changes to the GT-I files (`benchmarking/GT data/GT-2026/`, stories 1-43) from P
   the quote, v62 item 33).
 - **SJ sweep (item 58) A1 batch 3, GT-I, 2026-11-30.** Copies cleared
   (restore log): 43 Espinoza r13/r15, Durbin r8/r9; 5 Boden r8.
+- **Belief row removed (v62 item 21), GT-I, 2026-11-30.**
+  `13-pilot-curb-evictions.csv`: removed "Though the program has only helped
+  a couple of tenants so far — not 300 — Henderson believes it’s already
+  proving its value." (a general belief, no speech act, not specific -- as
+  the p14 "happy with the results" removal on 11-18). Kept "Henderson
+  believes the program will require a much longer pilot period..." (specific
+  forecast; "very hopeful" is quoted). Rows renumbered; restore-log row
+  numbers for 13 updated to match.
 
 ### Checklist — Category 2 findings, to resolve during the normal Phase
 2.5 (Named Organization) pass on these specific files, not forgotten in
