@@ -2627,6 +2627,18 @@ Miliband rows -- no fix applied there, just a documented no-change call).]
   written; converges with AV), Ibarra r1 SJ apostrophe made curly
   (verbatim). Held for the item 44 sweep: `105` Hockley r7, r10, r38, r47
   (feelings/beliefs/narrated experience).
+- **SJ sweep (item 58) A1 batch 5, 2026-11-30.** Copied SJ parts cleared to
+  the home row (restore log): `112-SZ_Hantavirus.csv` Kornfeld r2-r4;
+  `122-SZ_SJ9_Climate_Policy.csv` "The candidates vying for the District 9
+  seat" kept on each candidate's own r1-r5 row and cleared from r8-r12 and
+  Hughes r18/r19, Hennessy r22/r23, Chester r21 (also "longtime city
+  employee"), Altwer r6/r7/r17, Ator r16; Khanna r25/r26 (kept on r24);
+  `124` Gounder r14-16. Content fixes: `112-SZ` Kornfeld r1 SJ part "had
+  helped care for ill passengers aboard the cruise ship" removed (his own
+  attributed account, v62 item 35) and the lede sentence's final period
+  restored (matches AV); `122-SZ` Khanna r25 SJ -> "who is also a Silicon
+  Valley Youth Climate Action member" (reporter's framing in her sentence;
+  organizing group, Example 10).
 
 ### AV
 
@@ -5228,6 +5240,16 @@ Miliband rows -- no fix applied there, just a documented no-change call).]
   `108-Youth_POC_Climate.csv`: copied SJ parts cleared to the home row
   (restore log): Ibarra r2/r3 (kept on r1), Youth vs. Apocalypse r9/r12
   (kept on r5) -- same clearing as the SZ copy.
+- **SJ sweep (item 58) A1 batch 5, 2026-11-30.** Copied SJ parts cleared to
+  the home row (restore log): `112-Hantavirus_Ship.csv` Kornfeld r2; `113`
+  Verisk r13, Bach r9, Wells r23/r24, Cookson r43, Kubo "the Bonny Doon
+  homeowner" r58-62/r108/r109 (a cut-down copy of r57's SJ, which keeps it);
+  `114` Kobach r13; `122-SJ_Climate.csv` "The candidates vying for the
+  District 9 seat" kept on each candidate's r1-r5 row, cleared from r8-r12
+  and Hughes r16/r17, Hennessy r19/r20, Chester r18 (also "longtime city
+  employee"), Altwer r6/r7, Ator r14. `113` Kubo r57 SJ: added "; An
+  astrobiology researcher at NASA, Kubo was hardly an expert in building
+  homes." (the lead-in Note 12a leaves out of his SS; reporter's framing).
 
 ### GT-I update
 
