@@ -2779,6 +2779,9 @@ Miliband rows -- no fix applied there, just a documented no-change call).]
   (home r5), "ad broadcast on Fox" r9/r11 (home r8); r4 SJ "Trump
   administration ad" -> blank (bare genre label, item 36 pattern 4); r17
   Newsmax ad kept.
+- **SJ: access to a non-public document (v62 item 33 addition),
+  2026-12-01.** `124` DHS memo r3 SJ blank -> "a memo obtained by NBC News";
+  `208` email r1 SJ blank -> "an internal email seen by Reuters".
 
 ### AV
 
@@ -5522,6 +5525,16 @@ Miliband rows -- no fix applied there, just a documented no-change call).]
   blank (genre only, item 36 pattern 4) and stray line breaks stripped from
   SS r3/r4/r9; `74-AV_San_Ramon_Pride.csv` r3/r14 SJ "Speakers" ->
   "speakers" (as written).
+- **SJ: access to a non-public document (v62 item 33 addition),
+  2026-12-01.** `113` r52 SJ "A 2019 memo that Verisk prepared for Farmers"
+  -> "A 2019 memo that Verisk prepared for Farmers, reviewed by the
+  Chronicle" (internal corporate memo from court records); `121` Reuters r7
+  SJ blank -> "an internal memo the news agency reviewed"; `175` CMS r65 SJ
+  blank -> "A “statement of deficiencies” report by the Centers for Medicare
+  and Medicaid Services, obtained by USA TODAY"; `185` BART r2 SJ blank ->
+  "data Street Spirit obtained in a public records request"; `69` affidavit
+  r3 SJ blank -> "a federal affidavit unsealed on Monday" (the access, not
+  just the genre).
 
 ### GT-I update
 
@@ -6161,6 +6174,10 @@ Changes to the GT-I files (`benchmarking/GT data/GT-2026/`, stories 1-43) from P
   addition). 32 email: SJ kept on r2 ("according to an email that Mr. Altman
   wrote to colleagues and that was viewed by The New York Times" -- a
   confidential email), cleared from r3/r4. All in the restore log.
+- **SJ: access to a non-public document (v62 item 33 addition), GT-I,
+  2026-12-01.** 5 Humboldt County Transportation Assistance Program r4 SJ
+  blank -> "new data obtained by The Standard from Humboldt’s own relocation
+  program".
 
 ### Checklist — Category 2 findings, to resolve during the normal Phase
 2.5 (Named Organization) pass on these specific files, not forgotten in
