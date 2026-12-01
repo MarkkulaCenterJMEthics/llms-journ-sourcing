@@ -2702,6 +2702,13 @@ Miliband rows -- no fix applied there, just a documented no-change call).]
   SJ blank -> "with expertise on tax laws and charities". `152` Kyle Kondik
   r7-9 Title: "nonpartisan" dropped (a word rating the newsletter, item 34).
   `181` David Eby r22/r23 Title trailing space removed.
+- **SJ sweep (item 58) A1 batch 11, 2026-11-30.** Copied SJ parts cleared to
+  the home row (restore log): `201` Trump r6/r7/r11; `202` Won r10; `209`
+  Markey r10, Murray r16/r19; `210` Raskin r13; `52-East_Bay_Voters.csv`
+  Estepa r4; `55-Chicago_Pentagon.csv` Whirley r14/r29, McGruder r25/r30,
+  Williams r21/r23/r27, Torrence r19/r20. `209` Markey r9 and Murray r14 SJs
+  (name + Title only) -> blank (F rule, as Cassidy); `210` Raskin r12
+  trailing comma dropped.
 
 ### AV
 
@@ -5378,6 +5385,23 @@ Miliband rows -- no fix applied there, just a documented no-change call).]
   University of Baltimore" -> "economist with the University of Baltimore";
   `189` Mbomda Djomeni Casimir r42-45 "a labour inspector and Regional Chief
   of Brigade..." -> "labour inspector and Regional Chief of Brigade...".
+- **SJ sweep (item 58) A1 batch 11, 2026-11-30.** Copied SJ parts cleared to
+  the home row (restore log): `55-Pentagon_Lab.csv` Whirley r14/r29,
+  McGruder r25/r30, Williams r21/r23/r27, Torrence r19/r20 (same as SZ);
+  `54` O'Brien r21/r22; `56` Ford r11; `57` Tillis r15; `62` Berk r7,
+  Bednarski r8, Peter r9; `63` Mills r2/r3 and Platner r11/r12 (first parts;
+  their other parts await A2). `55-Pentagon_Lab.csv` Williams r17 SJ
+  "Resident" -> "resident", Torrence r18 "South Shore resident" -> "a South
+  Shore resident" (as written; converge with SZ). `54` Francis: r1 SJ blank
+  -> "has been a die-hard fan of Mr. Bieber; Now a full-time content creator
+  with over 250,000 followers on TikTok" (both texts sit at/just before her
+  first row; the long part was her own attributed account, trimmed to the
+  reporter's framing, v62 item 35), r3/r4/r14 cleared. `54` Gonzales r9 SJ
+  "This year, Ms. Gonzales is attending Coachella... she said." (her own
+  account) -> "Jasmine Gonzales, 26, a content creator who lives in Ontario,
+  Calif.", r10 cleared. `56` Sadarangani r2 SJ (his own apology sentence) ->
+  "the decision to remove Pride flags, which created a storm of criticism
+  and attracted national news coverage", r3 cleared.
 
 ### GT-I update
 
