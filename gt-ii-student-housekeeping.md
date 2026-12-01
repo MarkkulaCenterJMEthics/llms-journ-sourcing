@@ -2759,6 +2759,13 @@ Miliband rows -- no fix applied there, just a documented no-change call).]
   r43 (cleared r41, r42, r44, r45), both SJs' straight apostrophes made
   curly (verbatim); `94-SZ_Met_Gala.csv` Williams "Williams, who serves as a
   co-chair for the 2026 Met Gala..." home r2 (cleared r1, r3).
+- **SS trim (Note 12a), 2026-11-30.** `65` A.J. Fernandez r32: Sourced
+  Statement "The 34-year-old, who works crafting the deli’s housemade
+  Italian sausage sandwiches, rents a room in a family-owned home with his
+  grandmother. “They charge me very modestly, and even then, it’s hard to
+  live in the Bay Area,” he said." -> "“They charge me very modestly, and
+  even then, it’s hard to live in the Bay Area,” he said." (the reporter's
+  lead-in before his quote is left out; it stays as his SJ).
 
 ### AV
 
@@ -5488,6 +5495,12 @@ Miliband rows -- no fix applied there, just a documented no-change call).]
   r12); `80` Merz "a staff scientist at Cleveland Clinic, leads a lab..."
   home r5 (cleared r4, r6); `94-Met_Gala.csv` Williams home r2 (cleared r1,
   r3, r6) -- as the SZ copy.
+- **SJ sweep (item 58) A2 batch 4, 63 Mills, 2026-11-30.** Janet Mills:
+  parts "The two-term governor is running for the U.S. Senate..." and "Mills
+  had unsuccessfully attempted to secure an exception for the Jay data
+  center." home r3 (set by hand: r3's copy ended with a period); r1 keeps
+  only "Maine Gov. Janet Mills on Friday vetoed a hallmark bill..."; r2
+  blank (restore log).
 
 ### GT-I update
 
