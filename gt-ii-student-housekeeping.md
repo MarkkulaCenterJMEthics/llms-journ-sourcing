@@ -2733,6 +2733,18 @@ Miliband rows -- no fix applied there, just a documented no-change call).]
   displacement..." home r1 (cleared r7-9, r19, r24, r28-30, r32, r37);
   "Everett, who has lived on Open Air Camp Road with her daughters since
   early 2020" home r9 (cleared r1, r7, r8, r19, r24).
+- **SJ sweep (item 58) A2 batch 2, 2026-11-30.** Proximity home rows
+  (restore log): `105` Anderson "Anderson’s first stint in prison..." home
+  r25 (cleared r13, r21, r26); `108-SZ_YVA.csv` Butler home r16 (cleared r6,
+  r17, r19) and Jong home r13 (cleared r12); `150` TWG Global "TWG Global,
+  Walter's holding company" home r2 (cleared r1, r4, r6); `153` Smothermon
+  home r1 (cleared r5-10); `154` Seiler "the intelligence officer for North
+  Korea..." home r9 (cleared r7, r8); `156` Reuters/Ipsos poll-method
+  paragraph home r2 (the August poll it describes; the distance rule's r8 is
+  about June polling) (cleared r1, r8, r10, r14-17, r19, r20).
+  `108-SZ_YVA.csv` Butler r16 SJ: first sentence "Aniya is YVA's hip-hop and
+  climate justice initiative coordinator." cut (only restates her Title, v62
+  item 35 note; also had a straight apostrophe).
 
 ### AV
 
@@ -5434,6 +5446,12 @@ Miliband rows -- no fix applied there, just a documented no-change call).]
   for the mayor deferred comment to the sheriff’s department." -> blank (the
   reporter's outreach path, v62 item 33); `87` Højgaard r9 SJ "a ship
   management company" -> blank (bare category repeating his Title, item 37).
+- **SJ sweep (item 58) A2 batch 2, 2026-11-30.** Proximity home rows
+  (restore log): `168` Blake "Blake’s family moved to Texas from Ohio..."
+  home r8 (cleared r7, r10, r11, r18-23); `170` Soo "In deep East Oakland,
+  leader Derick Soo set up a fire safety system..." home r21, "Since 2016,
+  Soo has been advocating..." home r22 (both cleared from r1 and each
+  other's row).
 
 ### GT-I update
 
