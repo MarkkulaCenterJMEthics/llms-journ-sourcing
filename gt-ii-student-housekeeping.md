@@ -6148,6 +6148,19 @@ Changes to the GT-I files (`benchmarking/GT data/GT-2026/`, stories 1-43) from P
   knowledge of its plans" r16 (home r15). Labels in a row's own sentence
   kept on each row (32 r5/r6/r8/r11/r12/r15; 36 r7/r12/r13/r15). 30 report
   and 32 email SJs held for the item 33 question.
+- **SJ sweep (item 58) A, GT-I 30/32 documents, 2026-12-01.** 30 report: r2
+  SJ -> the whole of p7 ("This May, the Economic Roundtable, the nonprofit
+  research organization the city commissioned to carry out the study,
+  submitted its report to the L.A. Housing Department. Four months later,
+  the city still has not released it publicly. LAist obtained the report
+  through a public records request."); r27 SJ -> the whole of p46 ("Under
+  state public records law, preliminary drafts must be released... LAist
+  noted... the report was not a draft but was a finished product submitted
+  by the contractor."); copies cleared from r3-10, r28, r30, r36 (provenance
+  and records-request access of a non-public report are SJ, v62 item 33
+  addition). 32 email: SJ kept on r2 ("according to an email that Mr. Altman
+  wrote to colleagues and that was viewed by The New York Times" -- a
+  confidential email), cleared from r3/r4. All in the restore log.
 
 ### Checklist — Category 2 findings, to resolve during the normal Phase
 2.5 (Named Organization) pass on these specific files, not forgotten in
