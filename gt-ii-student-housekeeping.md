@@ -2752,6 +2752,13 @@ Miliband rows -- no fix applied there, just a documented no-change call).]
   document release, not him); `206` Kagan "now with the Center for Strategic
   and International Studies" home r13 (cleared r12; kept under v62 item 37's
   no-Title exception, widened to a former-only Title).
+- **SJ sweep (item 58) A2 batch 4, 2026-11-30.** Proximity home rows
+  (restore log): `207` Monster "The study comes as gas prices edge closer to
+  $4.50 a gallon, on average" home r3 (cleared r2, r7-9); `211` Dukes home
+  r2 (cleared r1, r4); `65` Fernandez home r32 (cleared r31), Gutierrez home
+  r43 (cleared r41, r42, r44, r45), both SJs' straight apostrophes made
+  curly (verbatim); `94-SZ_Met_Gala.csv` Williams "Williams, who serves as a
+  co-chair for the 2026 Met Gala..." home r2 (cleared r1, r3).
 
 ### AV
 
@@ -5474,6 +5481,13 @@ Miliband rows -- no fix applied there, just a documented no-change call).]
   r10, r12); `187` Weinstein home r5 (cleared r23-25); `188` Farmer
   "Activists like Dee Farmer are still fighting..." home r15 (cleared r12,
   r13).
+- **SJ sweep (item 58) A2 batch 4, 2026-11-30.** Proximity home rows
+  (restore log): `61-AV_Atlantic_Current.csv` Rahmstorf "has studied the
+  Amoc for 35 years" home r7 (cleared r6, r10, r11); `63` Platner "political
+  novice who did not have a role in crafting the bill" home r11 (cleared r4,
+  r12); `80` Merz "a staff scientist at Cleveland Clinic, leads a lab..."
+  home r5 (cleared r4, r6); `94-Met_Gala.csv` Williams home r2 (cleared r1,
+  r3, r6) -- as the SZ copy.
 
 ### GT-I update
 
@@ -6089,6 +6103,9 @@ Changes to the GT-I files (`benchmarking/GT data/GT-2026/`, stories 1-43) from P
   half into the program, Kahlia’s business isn’t off the ground yet. But
   she’s made some progress."; both old SJ parts cleared from r1, r11-15,
   r26.
+- **SJ sweep (item 58) A3, GT-I, 2026-11-30.** 11 Demetrius Gatson: SJ
+  (p32-p33, two consecutive paragraphs, kept joined) home r18, cleared r19
+  (restore log).
 
 ### Checklist — Category 2 findings, to resolve during the normal Phase
 2.5 (Named Organization) pass on these specific files, not forgotten in
