@@ -2709,6 +2709,19 @@ Miliband rows -- no fix applied there, just a documented no-change call).]
   Williams r21/r23/r27, Torrence r19/r20. `209` Markey r9 and Murray r14 SJs
   (name + Title only) -> blank (F rule, as Cassidy); `210` Raskin r12
   trailing comma dropped.
+- **SJ sweep (item 58) A1 batch 12, 2026-11-30.** Copied SJ parts cleared to
+  the home row (restore log): `65` Kogura r2/r3/r14/r52, Walker
+  r10/r13/r46-48, Anbinder r9, Massaro r19/r21-23, Hansen r34/r35/r38; `66`
+  Hilton r19; `70` Morten r5-9; `78` Yarrington r9/r10/r21, Arza r18; `95`
+  CSIS r4/r5, PLA Daily r7. Content fixes: `65` McEntarfer: SJ (her r49
+  sentence, ending "said she loves the region") moved to r49 and trimmed to
+  "McEntarfer, who moved from Washington, D.C., to the Bay Area in the fall
+  and lived in accessory dwelling units before finding an apartment" (v62
+  item 35), r50/r51 cleared; `95` CSIS r3 SJ "a report published in February
+  by Washington-based Center for Strategic and International Studies" ->
+  blank (genre/attribution, item 36 pattern 4); PLA Daily r6 SJ "an
+  editorial published by the official PLA Daily newspaper" -> "the official
+  PLA Daily newspaper".
 
 ### AV
 
@@ -5402,6 +5415,14 @@ Miliband rows -- no fix applied there, just a documented no-change call).]
   Calif.", r10 cleared. `56` Sadarangani r2 SJ (his own apology sentence) ->
   "the decision to remove Pride flags, which created a storm of criticism
   and attracted national news coverage", r3 cleared.
+- **SJ sweep (item 58) A1 batch 12, 2026-11-30.** Copied SJ parts cleared to
+  the home row (restore log): `67` Morten r5-9 (same as 70); `77` Akbar r9,
+  Dorsey r11, Carrillo r16; `80` Merz r5/r6 (first part; the other awaits
+  A2); `82` Uetricht r12, Feinberg r19, de Blasio r26, Gross r28; `87`
+  Højgaard r10. Content fixes: `77` Sheriff's Office r7 SJ "A spokesperson
+  for the mayor deferred comment to the sheriff’s department." -> blank (the
+  reporter's outreach path, v62 item 33); `87` Højgaard r9 SJ "a ship
+  management company" -> blank (bare category repeating his Title, item 37).
 
 ### GT-I update
 
