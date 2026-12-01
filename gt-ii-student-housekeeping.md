@@ -2782,6 +2782,14 @@ Miliband rows -- no fix applied there, just a documented no-change call).]
 - **SJ: access to a non-public document (v62 item 33 addition),
   2026-12-01.** `124` DHS memo r3 SJ blank -> "a memo obtained by NBC News";
   `208` email r1 SJ blank -> "an internal email seen by Reuters".
+- **SJ-part separator ";" -> " | ", 2026-12-01 (user; v62 item 38).**
+  Multi-part SJs re-joined with " | " (each part unchanged): `181` r8, `181`
+  r9, `103` r9, `61` r6, `122` r3, `178` r17, `178` r18, `177` r3, `177` r5,
+  `157` r1, `157` r2, `157` r7, `157` r9, `157` r10, `157` r20, `107` r2,
+  `65` r8. The 4 SJs whose ";" is the reporter's own (GT-I 13 r3, GT-I 3
+  r14, 113 r18, 108-AV r4) keep it.
+- **Form fix, 2026-12-01.** `181` r9 Sourced Statement: leading space
+  removed.
 
 ### AV
 
@@ -5535,6 +5543,13 @@ Miliband rows -- no fix applied there, just a documented no-change call).]
   "data Street Spirit obtained in a public records request"; `69` affidavit
   r3 SJ blank -> "a federal affidavit unsealed on Monday" (the access, not
   just the genre).
+- **SJ-part separator ";" -> " | ", 2026-12-01 (user; v62 item 38).**
+  Multi-part SJs re-joined with " | " (each part unchanged): `113` r57,
+  `166` r5, `166` r6, `166` r7, `166` r8, `63` r3, `77` r12, `77` r13, `61`
+  r9, `189` r2, `189` r3, `189` r4, `189` r41, `122` r3, `168` r15, `176`
+  r1, `174` r1, `185` r37, `54` r1, `82` r1, `170` r13. The 4 SJs whose ";"
+  is the reporter's own (GT-I 13 r3, GT-I 3 r14, 113 r18, 108-AV r4) keep
+  it.
 
 ### GT-I update
 
@@ -6178,6 +6193,10 @@ Changes to the GT-I files (`benchmarking/GT data/GT-2026/`, stories 1-43) from P
   2026-12-01.** 5 Humboldt County Transportation Assistance Program r4 SJ
   blank -> "new data obtained by The Standard from Humboldt’s own relocation
   program".
+- **SJ-part separator ";" -> " | ", 2026-12-01 (user; v62 item 38).**
+  Multi-part SJs re-joined with " | " (each part unchanged): `2` r4, `11`
+  r16, `11` r20, `31` r18, `13` r1. The 4 SJs whose ";" is the reporter's
+  own (GT-I 13 r3, GT-I 3 r14, 113 r18, 108-AV r4) keep it.
 
 ### Checklist — Category 2 findings, to resolve during the normal Phase
 2.5 (Named Organization) pass on these specific files, not forgotten in

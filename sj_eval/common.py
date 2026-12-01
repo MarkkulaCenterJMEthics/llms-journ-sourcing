@@ -14,7 +14,9 @@ from typing import Callable, Optional
 THRESHOLD = 0.55
 MARGIN = 1
 NAME_MATCH = 80
-SJ_SEPARATORS = re.compile(r";|\.\.\.|…")
+# (2026-12-01, user) SJ parts are joined with " | " from v62 on: reporters' own sentences use ";"
+# (GT-I 13, 3, 113, 108-AV), "|" never appears in article prose. ";" is no longer a separator.
+SJ_SEPARATORS = re.compile(r"\||\.\.\.|…")
 QUOTES = str.maketrans({"’": "'", "‘": "'", "“": '"', "”": '"'})
 NULLISH = {"", "null", "`null`", "none", "n/a", "nan"}
 NAMED_TYPES = {"Named_Person", "Named_Organization"}
@@ -31,9 +33,11 @@ def clean_text(value) -> str:
 
 def split_sj(value) -> list[str]:
     """
-    Split an SJ cell into its parts on ';' and '...', dropping blanks and null
-    words. v60sj joins a global and a local SJ with ';'; the GT annotators used
-    '...'. Both are separators until the team standardizes one.
+    Split an SJ cell into its parts on '|' and '...', dropping blanks and null
+    words. From v62 a global and a local SJ are joined with ' | ' (the GT was
+    converted 2026-12-01); ';' stays inside a part because reporters use it in
+    their own sentences. v60sj/v61 output joined parts with ';' and is not
+    split by this version.
     """
     text = clean_text(value).translate(QUOTES)
     parts = [p.strip(" .,") for p in SJ_SEPARATORS.split(text)]
