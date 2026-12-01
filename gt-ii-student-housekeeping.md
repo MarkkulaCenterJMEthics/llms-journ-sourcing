@@ -2745,6 +2745,13 @@ Miliband rows -- no fix applied there, just a documented no-change call).]
   `108-SZ_YVA.csv` Butler r16 SJ: first sentence "Aniya is YVA's hip-hop and
   climate justice initiative coordinator." cut (only restates her Title, v62
   item 35 note; also had a straight apostrophe).
+- **SJ sweep (item 58) A2 batch 3, 2026-11-30.** Proximity home rows
+  (restore log): `198` Ruppelt home r16 (cleared r15), SJ trimmed to
+  "Ruppelt would go on to run Project Blue Book, an Air Force program that
+  investigated UFOs from 1952 to 1969." (the second sentence was about the
+  document release, not him); `206` Kagan "now with the Center for Strategic
+  and International Studies" home r13 (cleared r12; kept under v62 item 37's
+  no-Title exception, widened to a former-only Title).
 
 ### AV
 
@@ -5452,6 +5459,21 @@ Miliband rows -- no fix applied there, just a documented no-change call).]
   leader Derick Soo set up a fire safety system..." home r21, "Since 2016,
   Soo has been advocating..." home r22 (both cleared from r1 and each
   other's row).
+- **SJ sweep (item 58) A2 batch 3, 2026-11-30.** Proximity home rows
+  (restore log): `172` Shahida "But this year Shahida is enduring Delhi’s
+  extreme heat..." home r6, "When her partner left shortly after Jannat’s
+  birth..." home r7 (both cleared from her other rows); `173` Masvalo
+  "Masvalo’s van is eight feet tall..." home r17 (cleared r1, r2); `175`
+  Musket "On June 11, their mother died..." home r3 (cleared r1, r85),
+  Barboan "After a monthlong battle, he died..." home r15 (cleared r14,
+  r16), Pikaart "As the crisis grew, Pikaart set up final phone and video
+  calls..." home r24 and "For six months, Pikaart has been surrounded by
+  critical illness and death." home r57 (both cleared from r23, r25, r26,
+  r58 and each other's row); `185` Jeremiah home r1 (cleared r4), Modersbach
+  "Modersbach works to understand this picture..." home r8 (cleared r7, r9,
+  r10, r12); `187` Weinstein home r5 (cleared r23-25); `188` Farmer
+  "Activists like Dee Farmer are still fighting..." home r15 (cleared r12,
+  r13).
 
 ### GT-I update
 
