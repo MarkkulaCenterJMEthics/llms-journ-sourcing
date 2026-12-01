@@ -2722,6 +2722,17 @@ Miliband rows -- no fix applied there, just a documented no-change call).]
   blank (genre/attribution, item 36 pattern 4); PLA Daily r6 SJ "an
   editorial published by the official PLA Daily newspaper" -> "the official
   PLA Daily newspaper".
+- **SJ sweep (item 58) A2 batch 1, 2026-11-30.** SJ parts whose text sits
+  later in the article moved to their proximity home row and cleared
+  elsewhere (restore log): `102` Patrick "Patrick and Turner formed the
+  Sherwood Heights Tenants Association..." home r2 (cleared r1, r9); Turner
+  "Turner has lived at Sherwood Heights for nearly 15 years..." home r4
+  (cleared r3, r5, r7); Rimmer "Rimmer and others formed the Tenants
+  Association of New Center Plaza and Marlenor..." home r12 (cleared r10,
+  r11, r15, r17, r18). `103` Everett "Everett is one of 27 tenants who faced
+  displacement..." home r1 (cleared r7-9, r19, r24, r28-30, r32, r37);
+  "Everett, who has lived on Open Air Camp Road with her daughters since
+  early 2020" home r9 (cleared r1, r7, r8, r19, r24).
 
 ### AV
 
@@ -6027,6 +6038,17 @@ Changes to the GT-I files (`benchmarking/GT data/GT-2026/`, stories 1-43) from P
   believes the program will require a much longer pilot period..." (specific
   forecast; "very hopeful" is quoted). Rows renumbered; restore-log row
   numbers for 13 updated to match.
+- **SJ sweep (item 58) A2 batch 1, GT-I, 2026-11-30.** Proximity home rows
+  (restore log): 25 Quinn Diaz home r25 (cleared r22-24, r26, r27, r31,
+  r32); 39 ICRI home r2 (cleared r1); 43 Peyton home r2 (cleared r1, r5) and
+  r4 SJ (her own r2 statement) -> blank; 7 Tonya Love "prospective District
+  7 councilmember" home r3 (cleared r1, r2, r21, r22). 34 Kipp Kahlia: r25
+  SS extended with "Normally she’d be stuck in a cycle of teaching guitar
+  lessons to make money, but wouldn’t have time for her business." (her
+  account continuing after "she said", Notes 9/10); r25 SJ -> "A year and a
+  half into the program, Kahlia’s business isn’t off the ground yet. But
+  she’s made some progress."; both old SJ parts cleared from r1, r11-15,
+  r26.
 
 ### Checklist — Category 2 findings, to resolve during the normal Phase
 2.5 (Named Organization) pass on these specific files, not forgotten in
