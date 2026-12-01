@@ -2766,6 +2766,13 @@ Miliband rows -- no fix applied there, just a documented no-change call).]
   live in the Bay Area,” he said." -> "“They charge me very modestly, and
   even then, it’s hard to live in the Bay Area,” he said." (the reporter's
   lead-in before his quote is left out; it stays as his SJ).
+- **SS trim (Note 12a), 2026-11-30.** `66` Jacob Hilton r14: the reporter's
+  lead-in sentence "Jacob Hilton is part of a group of former OpenAI
+  employees that signed one such brief objecting specifically to how OpenAI
+  converted into a for-profit entity." removed from the Sourced Statement
+  (it stays as his SJ); SS now starts at his quote. Found by a scan of SJs
+  that open their own row's SS (53 hits; the other 52 are in-sentence
+  lead-ins, allowed by v62 item 35).
 
 ### AV
 
