@@ -2773,6 +2773,12 @@ Miliband rows -- no fix applied there, just a documented no-change call).]
   (it stays as his SJ); SS now starts at his quote. Found by a scan of SJs
   that open their own row's SS (53 hits; the other 52 are in-sentence
   lead-ins, allowed by v62 item 35).
+- **SJ sweep (item 58) A, unnamed sources, 2026-12-01.** Copies cleared to
+  the home row (restore log): `52-East_Bay_Voters.csv` public letter r17
+  (home r16); `210` Fox ad "pro-Trump ad broadcast on Fox News this week" r6
+  (home r5), "ad broadcast on Fox" r9/r11 (home r8); r4 SJ "Trump
+  administration ad" -> blank (bare genre label, item 36 pattern 4); r17
+  Newsmax ad kept.
 
 ### AV
 
@@ -5508,6 +5514,14 @@ Miliband rows -- no fix applied there, just a documented no-change call).]
   center." home r3 (set by hand: r3's copy ended with a period); r1 keeps
   only "Maine Gov. Janet Mills on Friday vetoed a hallmark bill..."; r2
   blank (restore log).
+- **SJ sweep (item 58) A, unnamed sources, 2026-12-01.** Copies cleared to
+  the home row (restore log): `100` court document r1/r8/r9 (home r2); `113`
+  2019 Verisk memo r53/r54 (home r52), Vardaman report r83/r84 (home r82),
+  Cleveland email r88-91 (home r87); `52-Swalwell_Allegations.csv` public
+  letter r17 (home r16); `69` affidavit r3/r4/r7 SJ "federal affidavit" ->
+  blank (genre only, item 36 pattern 4) and stray line breaks stripped from
+  SS r3/r4/r9; `74-AV_San_Ramon_Pride.csv` r3/r14 SJ "Speakers" ->
+  "speakers" (as written).
 
 ### GT-I update
 
@@ -6126,6 +6140,14 @@ Changes to the GT-I files (`benchmarking/GT data/GT-2026/`, stories 1-43) from P
 - **SJ sweep (item 58) A3, GT-I, 2026-11-30.** 11 Demetrius Gatson: SJ
   (p32-p33, two consecutive paragraphs, kept joined) home r18, cleared r19
   (restore log).
+- **SJ sweep (item 58) A, unnamed sources, GT-I, 2026-12-01.** Copies
+  cleared to the home row (restore log): 23 letter r15 (home r14); 29 study
+  r13 (home r12); 30 tenant advocates r18 (home r16); 5 letter r6 (home r1);
+  32 "three people who were on the call" r13/r14 (home r12); 36 "five people
+  with knowledge of the request" r8/r9 (home r7), "three people with
+  knowledge of its plans" r16 (home r15). Labels in a row's own sentence
+  kept on each row (32 r5/r6/r8/r11/r12/r15; 36 r7/r12/r13/r15). 30 report
+  and 32 email SJs held for the item 33 question.
 
 ### Checklist — Category 2 findings, to resolve during the normal Phase
 2.5 (Named Organization) pass on these specific files, not forgotten in
