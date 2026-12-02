@@ -6239,6 +6239,13 @@ Changes to the GT-I files (`benchmarking/GT data/GT-2026/`, stories 1-43) from P
   own account, v62 item 35). 4 United Airlines r5 SJ "The spokesperson
   shared a corrected advisory" kept (borderline; user: don't split hairs).
   33 DHS r9 held (org's own report as SJ -- decision pending).
+- **Type fix (held from the SJ sweep E), GT-I, 2026-12-01.** Plural unnamed
+  relays with no anonymity disclosure: Unnamed Person -> Unnamed Group of
+  People on 32 r6, r8, r11, r12 and 36 r7-r10, r12, r13, r15, r16. 32 r8 SJ
+  "according to three people familiar with the attempt to push Mr. Altman
+  out." -> "three people familiar with the attempt to push Mr. Altman out"
+  (attribution words dropped). Unchanged: 32 r5 (one person, Unnamed
+  Person); 36 r3 (Anonymous Source, own disclosure).
 
 ### Checklist — Category 2 findings, to resolve during the normal Phase
 2.5 (Named Organization) pass on these specific files, not forgotten in
