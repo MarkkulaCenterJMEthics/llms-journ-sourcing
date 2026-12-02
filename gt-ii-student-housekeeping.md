@@ -5730,6 +5730,17 @@ Miliband rows -- no fix applied there, just a documented no-change call).]
 - **69 r2 spelling, 2026-12-02.** Sourced Statement "Prosecutors said the
   man, Cole Thomas Allen, 31, ..." -> "Cole Tomas Allen", as the article
   (and its PDF) spell it. Found when 69's text was re-flowed from the PDF.
+- **Item 75 parking, 2026-12-02.** The three "Not Defined-Unnamed Org(s)"
+  rows removed from the benchmark GT and parked, full rows, in
+  `benchmarking/GT data/parked-not-defined-rows.csv` (to put back once the
+  schema defines the type): `114` r9 ("Last week, a New York City hospital
+  said it was one of several to have received a grand jury subpoena...", SD
+  "New York City hospital", SJ the settlement sentence) and r17 ("The major
+  American medical societies endorse them, but a report commissioned by the
+  Trump administration concluded..." -- the Trump administration row with
+  the same sentence stays); `128` r1 ("A federal court has finally weighed
+  in on the sensitive topic of congressional member pay...", SD "federal
+  court"). Rows renumbered.
 
 ### GT-I update
 
