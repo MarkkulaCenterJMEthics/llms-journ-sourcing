@@ -34,6 +34,12 @@ this is action items to hand to the students directly, starting with the
   `136-Vitamin_K.csv`) and article texts were removed 2026-10-21
   (recoverable from git, commit 5261112). Original XLSx untouched.
 
+- **Where they live now (2026-12-02):** `extracted_articles_boilerplate/excluded_from_benchmark/` (list + the 59/136 texts).
+
+## Dual-coded stories (2026-12-02)
+
+SZ's copy of each dual-coded story is the benchmark GT for now; AV's copies (and 67) moved to `inter_coder_reliability/2026/` for ICR (see its README). An adjudicated copy per pair will replace SZ's before scoring.
+
 ## What we need from you right now (as of 2026-09-17)
 
 **Big update since the last version of this list (2026-09-16):** the

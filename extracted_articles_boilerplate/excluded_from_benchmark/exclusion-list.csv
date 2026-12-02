@@ -1,0 +1,8 @@
+story,title,reason,text_in_this_folder,annotation_status,decided
+59,The Robot Rat Race (Institute for Global Affairs),Not a news story: a foundation's explainer,yes (restored from git 3548ae7^),GT-II CSV removed 2026-10-21 (recoverable from git 3548ae7^),2026-10-21
+136,Scientists create supercharged vitamin K... (ScienceDaily),Not a news story: a republished research summary,yes (restored from git 3548ae7^),GT-II CSV removed 2026-10-21 (recoverable from git 3548ae7^),2026-10-21
+127,Fetterman Secret Israel Handler EXPOSED (YouTube),Influencer video (GT Expansion List 'GT for InfluencerVideos' sheet); the delivered '127 - Everest Climbers.xlsx' was a mislabeled copy of SZ's 125,no (video; no article text),Phase-0 CSV removed 2026-10-07 (git 11aa5a8),2026-10-07
+133,(influencer video),A different experiment (influencer videos); not part of this GT corpus,no (never sourced),never migrated,2026-09-11
+134,(influencer video),A different experiment (influencer videos); not part of this GT corpus,no (never sourced),never migrated,2026-09-11
+161,Trump just slashed gas prices...,Op-ed/opinion piece ('Op-Ed pieces' sheet of the GT Expansion List),no (the only pull was a paywall/redirect page; removed in git 6f60b2e),annotation XLSx only; never migrated,2026-09-17
+162,Todd Monken has 2 versatile weapons...,Op-ed/opinion piece ('Op-Ed pieces' sheet of the GT Expansion List),no (never sourced),annotation XLSx only; never migrated,2026-09-17
