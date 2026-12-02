@@ -2825,6 +2825,18 @@ Miliband rows -- no fix applied there, just a documented no-change call).]
   Pașca r9 "The cells are among the first to die in frontotemporal dementia,
   a rar...". Each person keeps other attributed rows; rows renumbered; all
   in the restore log.
+- **SS boundary, previewing batch 2, 2026-12-01.** `159` CENTCOM r16:
+  reporter's lead-in "Fighting escalated again in July after Iran struck
+  three vessels in the waterway." removed from the SS (Note 12a). `105` TDCJ
+  r33: the reporter's outreach sentence "(We presented the TDCJ with a list
+  of 13 prisons built on former slave plantations to fact-check." removed
+  from between TDCJ's data and its reply (Note 12a; the closing ")" kept as
+  written). `154`: r27 split by its two attributions -- new Document row (SD
+  "agreement"): "Under an agreement with the Biden administration, South
+  Korea is obligated to pay the United States $1.19 billion in 2026..." (as
+  GT-I 20 "Under SB 1015..."); Congressional Research Service row now "That
+  amounts to roughly 8.3% above what it was paying before, according to the
+  Congressional Research Service." Rows renumbered.
 
 ### AV
 
