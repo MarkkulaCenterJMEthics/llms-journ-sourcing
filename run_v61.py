@@ -1,12 +1,12 @@
 #!/usr/bin/env python3
 """
 Extraction runner (v61 by default): sends each article to each model over
-OpenRouter with a system + user prompt (zero-shot) and saves the model's
-sourcing table as a 6-column CSV.
+OpenRouter with a system + user prompt -- zero-shot, or few-shot with an
+examples bank -- and saves the model's sourcing table as a 6-column CSV.
 It does NOT score anything; scoring is eval_multi_llm_article_v2.py.
 
-Self-contained: needs only `requests` plus the two prompt files and the
-article .txt files to annotate.
+Self-contained: needs only `requests` plus the two prompt files, the article
+.txt files to annotate, and (for few-shot) an examples bank .json.
 
 Which prompts
   --prompt-version V   new_prompts/system_prompt_{V}.txt + new_prompts/user_prompt_{V}_csv.txt
@@ -16,6 +16,28 @@ Which prompts
                        use these files instead (either or both)
   The prompt files are read once at startup and printed, so every call in a
   run uses the same text.
+
+Few-shot (optional; default is zero-shot)
+  --few-shot BANK.json   an examples bank in the few_shot_examples/ format
+                         (csv_field_order + examples[].article_excerpt /
+                         correct_annotation / source.full_story_example). A bare
+                         file name is also looked up in few_shot_examples/.
+  The examples go between the system prompt and the real request, as
+  user (excerpt) / assistant (correct annotation as CSV) turns, with whatever
+  prompts the run uses:
+    [system prompt] [ex1 user] [ex1 answer] ... [exN user] [exN answer]
+    [user prompt + "Article:" + target article]
+  Single-passage examples first, full-story examples last (closest to the real
+  task); full-story excerpts are prefixed "Article:\\n" like the real request;
+  a cache_control marker on the last example answer caches the shared prefix.
+  --few-shot-empty null|blank   how an empty field is written in the example
+                         answers (default null, matching what the prompts ask
+                         for; blank reproduces the original v1 builder).
+  This matches few_shot_examples/build_payload_v2.py as used for the v60
+  benchmark (null_empty=True, Sourced Statement kept, "Article:" prefix).
+  CAUTION: examples_bank.json / examples_bank_v2.json were annotated under
+  v60 rules; their answers repeat a source's SJ on later rows, which v61
+  step 9 forbids. Use a bank revised to the prompt version you run.
 
 Which articles (pick one)
   --stories N ...   story numbers, looked up as {text-dir}/{N}-*.txt
@@ -30,10 +52,9 @@ Prompt handling
   swapped for "print the CSV in a ```csv code block" (see API_SWAPS) -- over
   the API there is nothing to attach. A prompt that never mentions a
   downloadable output.csv is sent as-is.
-  Zero-shot because the few-shot bank copies a source's SJ onto later rows,
-  which v61 step 9 forbids.
-  The 2026-11-10 v61 benchmark run used the v61 user prompt as of commit
-  223c676; later v61 patches mean a rerun now will not reproduce it exactly.
+  The 2026-11-10 v61 benchmark run was zero-shot with the v61 user prompt as
+  of commit 223c676; later v61 patches mean a rerun now will not reproduce it
+  exactly.
 
 Request settings (every model): temperature 0.0, max_tokens 32000,
   reasoning {"exclude": true} (hides reasoning text; does NOT disable reasoning),
@@ -44,9 +65,11 @@ API key: a line OPENROUTER_API_KEY=sk-or-... in .env next to this file
   OPENROUTER_API_KEY environment variable overrides it. Never commit a key.
 
 Usage
-  some stories, some models, v61 prompts:
+  some stories, some models, v61 prompts, zero-shot:
     python run_v61.py --stories 54 58 --models sonnet-5-5 gpt-6-1-sol --budget 2
-  same stories with the v62 prompts (once new_prompts/*_v62* exist):
+  same, few-shot with an examples bank:
+    python run_v61.py --stories 54 58 --few-shot examples_bank_v2.json --budget 3
+  v62 prompts (once new_prompts/*_v62* exist):
     python run_v61.py --prompt-version v62 --stories 54 58 --budget 2
   specific prompt files:
     python run_v61.py --system-prompt my/system.txt --user-prompt my/user.txt --stories 54 --budget 1
@@ -54,19 +77,23 @@ Usage
     python run_v61.py --files extracted_articles/Some_new_article.txt --budget 1
   every numbered story in extracted_articles_boilerplate/:
     python run_v61.py --all --budget 60
-  check inputs, prompts and payload sizes first (no API calls, no cost): add --dry-run
+  check inputs, prompts, examples and payload sizes first (no API calls, no
+  cost): add --dry-run
 
 Outputs (existing CSVs are skipped, so an interrupted run resumes)
   {out-root}/run{R}/story{NN}_{model_tag}_{V}.csv       parsed 6-column table
   {out-root}/run{R}/story{NN}_{model_tag}_{V}_raw.txt   full model response
   {out-root}/usage_log.csv                              one row per call
-  default out-root: llm_results/{V}_gt2_benchmark
+  default out-root: llm_results/{V}_gt2_benchmark (zero-shot) or
+                    llm_results/{V}_fewshot_{bank name} (few-shot), so the two
+                    never mix or skip each other's files
   (an un-numbered --files article is written as {file name}_{model_tag}_{V}.csv)
 """
 import argparse
 import csv
 import glob
 import io
+import json
 import os
 import re
 import sys
@@ -80,6 +107,7 @@ import requests
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 PROMPT_DIR = os.path.join(HERE, "new_prompts")
+FEW_SHOT_DIR = os.path.join(HERE, "few_shot_examples")
 DEFAULT_PROMPT_VERSION = "v61"
 PROMPT_VERSION_RE = re.compile(r"^v\d+[a-z]*$")  # v61, v62, v60sj
 # A user prompt that asks for an attached output.csv file gets these sentences
@@ -113,6 +141,7 @@ REQUEST_TIMEOUT_S = 900
 
 HEADER = ["Sourced Statement", "Type of Source", "Name of Source",
           "Title of Source", "Source Descriptors", "Source Justification"]
+EMPTY_FIELD = {"null": "null", "blank": ""}
 LOG_FIELDS = ["ts", "model", "run", "story", "status", "rows", "prompt_tokens",
               "completion_tokens", "cost_usd", "seconds", "warnings", "error"]
 LOG_LOCK = threading.Lock()
@@ -210,6 +239,8 @@ def resolve_articles(cfg: argparse.Namespace) -> list:
     return articles
 
 
+# ---------------------------------------------------------------- prompts
+
 def api_user_prompt(text: str, name: str = "user prompt") -> str:
     """The user prompt ready for the API: file-attachment wording swapped for a
     code block (if present), %s placeholder removed."""
@@ -244,11 +275,90 @@ def load_prompts(version: str, system_path: str = None, user_path: str = None) -
                    api_user_prompt(read(user_path), os.path.basename(user_path)))
 
 
-def build_messages(prompts: Prompts, article_file: str) -> list:
-    return [
-        {"role": "system", "content": prompts.system},
-        {"role": "user", "content": prompts.user + "\n\nArticle:\n" + read(article_file)},
-    ]
+# ---------------------------------------------------------------- few-shot
+
+class FewShot(NamedTuple):
+    path: str
+    n_single: int
+    n_full: int
+    empty: str        # "null" or "blank"
+    messages: tuple   # example user/assistant turns, in send order
+
+
+def resolve_bank_path(path: str) -> str:
+    """The bank as given, else the same file name inside few_shot_examples/."""
+    if os.path.isfile(path):
+        return os.path.abspath(path)
+    in_dir = os.path.join(FEW_SHOT_DIR, path)
+    if os.path.isfile(in_dir):
+        return in_dir
+    raise FileNotFoundError(f"few-shot bank not found: {path} (also looked in {FEW_SHOT_DIR})")
+
+
+def example_csv(rows: list, empty: str) -> str:
+    """An example's correct annotation as the CSV the prompt asks for: exact
+    header, every field quoted, empty fields as null (or blank)."""
+    buf = io.StringIO()
+    writer = csv.writer(buf, quoting=csv.QUOTE_ALL, lineterminator="\n")
+    writer.writerow(HEADER)
+    for r in rows:
+        writer.writerow([EMPTY_FIELD[empty] if r[f] is None else r[f] for f in HEADER])
+    return buf.getvalue()
+
+
+def validate_bank(bank: dict, name: str) -> list:
+    """The bank's examples, after checking it has the 6-column schema and every
+    example has an excerpt and a complete correct annotation."""
+    if bank.get("csv_field_order") != HEADER:
+        raise ValueError(f"{name}: csv_field_order must be {HEADER}, got {bank.get('csv_field_order')}")
+    examples = bank.get("examples") or []
+    if not examples:
+        raise ValueError(f"{name}: no examples")
+    for i, ex in enumerate(examples):
+        eid = ex.get("example_id", f"#{i}")
+        if not (ex.get("article_excerpt") or "").strip():
+            raise ValueError(f"{name}: example {eid} has no article_excerpt")
+        rows = ex.get("correct_annotation") or []
+        if not rows:
+            raise ValueError(f"{name}: example {eid} has no correct_annotation rows")
+        for r in rows:
+            missing = [f for f in HEADER if f not in r]
+            if missing:
+                raise ValueError(f"{name}: example {eid} row is missing {missing}")
+    return examples
+
+
+def load_few_shot(path: str, empty: str = "null") -> FewShot:
+    """Read a bank once and build its example turns. Raises on a bad bank."""
+    path = resolve_bank_path(path)
+    with open(path, encoding="utf-8") as f:
+        examples = validate_bank(json.load(f), os.path.basename(path))
+    single = [e for e in examples if not (e.get("source") or {}).get("full_story_example")]
+    full = [e for e in examples if (e.get("source") or {}).get("full_story_example")]
+    ordered = [(e, False) for e in single] + [(e, True) for e in full]
+    turns = []
+    for i, (ex, is_full) in enumerate(ordered):
+        excerpt = ("Article:\n" if is_full else "") + ex["article_excerpt"]
+        answer = example_csv(ex["correct_annotation"], empty)
+        turns.append({"role": "user", "content": excerpt})
+        if i == len(ordered) - 1:  # one cache breakpoint at the end of the shared prefix
+            turns.append({"role": "assistant", "content": [
+                {"type": "text", "text": answer, "cache_control": {"type": "ephemeral"}}]})
+        else:
+            turns.append({"role": "assistant", "content": answer})
+    return FewShot(path, len(single), len(full), empty, tuple(turns))
+
+
+def build_messages(prompts: Prompts, article_file: str, few_shot: FewShot = None) -> list:
+    examples = list(few_shot.messages) if few_shot else []
+    return ([{"role": "system", "content": prompts.system}]
+            + examples
+            + [{"role": "user", "content": prompts.user + "\n\nArticle:\n" + read(article_file)}])
+
+
+def message_text(message: dict) -> str:
+    content = message["content"]
+    return content if isinstance(content, str) else "".join(block["text"] for block in content)
 
 
 # ---------------------------------------------------------------- API
@@ -344,7 +454,7 @@ def run_one(api_key: str, cfg: argparse.Namespace, tag: str, run: int, art: Arti
         return
     rec = {"ts": datetime.now(timezone.utc).isoformat(), "model": tag, "run": run, "story": art.story}
     try:
-        text, usage, secs = call(api_key, MODELS[tag], build_messages(cfg.prompts, art.path))
+        text, usage, secs = call(api_key, MODELS[tag], build_messages(cfg.prompts, art.path, cfg.few_shot_bank))
     except RuntimeError as e:
         print(f"  {who} FAILED: {e}", flush=True)
         log_usage(cfg.out_root, {**rec, "status": "FAILED", "error": str(e)[:200]})
@@ -375,14 +485,25 @@ def run_model(api_key: str, cfg: argparse.Namespace, tag: str, articles: list, b
             future.result()
 
 
-def dry_run(prompts: Prompts, articles: list) -> None:
+def dry_run(cfg: argparse.Namespace, articles: list) -> None:
     for a in articles:
-        chars = sum(len(m["content"]) for m in build_messages(prompts, a.path))
-        print(f"  {a.label}: {chars:,} chars (~{chars // 4:,} tokens)  <- {a.path}")
+        messages = build_messages(cfg.prompts, a.path, cfg.few_shot_bank)
+        chars = sum(len(message_text(m)) for m in messages)
+        print(f"  {a.label}: {len(messages)} messages, {chars:,} chars (~{chars // 4:,} tokens)  <- {a.path}")
+
+
+def describe_setup(cfg: argparse.Namespace) -> str:
+    lines = [f"prompts ({cfg.prompts.version}):",
+             f"  system: {cfg.prompts.system_path}",
+             f"  user:   {cfg.prompts.user_path}"]
+    fs = cfg.few_shot_bank
+    lines.append(f"few-shot: {fs.path} ({fs.n_single} single-passage + {fs.n_full} full-story examples, "
+                 f"empty fields as {fs.empty})" if fs else "few-shot: none (zero-shot)")
+    return "\n".join(lines)
 
 
 def parse_args() -> argparse.Namespace:
-    ap = argparse.ArgumentParser(description="Extraction runner: articles x models over OpenRouter, zero-shot")
+    ap = argparse.ArgumentParser(description="Extraction runner: articles x models over OpenRouter")
     pick = ap.add_mutually_exclusive_group(required=True)
     pick.add_argument("--stories", nargs="+", type=int, help="story numbers, read from --text-dir/{N}-*.txt")
     pick.add_argument("--files", nargs="+", help="article .txt files at any path")
@@ -392,10 +513,16 @@ def parse_args() -> argparse.Namespace:
                          "also the output file suffix (default %(default)s)")
     ap.add_argument("--system-prompt", help="system prompt file (overrides --prompt-version's)")
     ap.add_argument("--user-prompt", help="user prompt file (overrides --prompt-version's)")
+    ap.add_argument("--few-shot", metavar="BANK.json",
+                    help="examples bank for few-shot (a bare name is also looked up in few_shot_examples/); "
+                         "default: zero-shot")
+    ap.add_argument("--few-shot-empty", choices=sorted(EMPTY_FIELD), default="null",
+                    help="how empty fields appear in the example answers (default %(default)s)")
     ap.add_argument("--models", nargs="+", choices=sorted(MODELS), default=sorted(MODELS))
     ap.add_argument("--runs", nargs="+", type=int, default=[1])
     ap.add_argument("--text-dir", default=DEFAULT_TEXT_DIR)
-    ap.add_argument("--out-root", help="default: llm_results/{prompt-version}_gt2_benchmark")
+    ap.add_argument("--out-root", help="default: llm_results/{V}_gt2_benchmark, or "
+                                       "llm_results/{V}_fewshot_{bank} with --few-shot")
     ap.add_argument("--skip", nargs="*", default=[], help="model:story pairs not to run, e.g. qwen3-7-max:206")
     ap.add_argument("--workers", type=int, default=3, help="concurrent calls per model")
     ap.add_argument("--budget", type=float, help="hard spend cap in USD for this invocation (required unless --dry-run)")
@@ -407,7 +534,11 @@ def parse_args() -> argparse.Namespace:
         ap.error("--budget is required unless --dry-run")
     if not PROMPT_VERSION_RE.match(cfg.prompt_version):
         ap.error(f"--prompt-version must look like v61 or v60sj, got {cfg.prompt_version!r}")
-    cfg.out_root = cfg.out_root or os.path.join(HERE, "llm_results", f"{cfg.prompt_version}_gt2_benchmark")
+    if not cfg.out_root:
+        folder = f"{cfg.prompt_version}_gt2_benchmark"
+        if cfg.few_shot:
+            folder = f"{cfg.prompt_version}_fewshot_{os.path.splitext(os.path.basename(cfg.few_shot))[0]}"
+        cfg.out_root = os.path.join(HERE, "llm_results", folder)
     return cfg
 
 
@@ -417,13 +548,13 @@ def main() -> None:
     cfg = parse_args()
     try:  # fail fast on bad input before spending anything
         cfg.prompts = load_prompts(cfg.prompt_version, cfg.system_prompt, cfg.user_prompt)
+        cfg.few_shot_bank = load_few_shot(cfg.few_shot, cfg.few_shot_empty) if cfg.few_shot else None
         articles = resolve_articles(cfg)
     except (FileNotFoundError, ValueError) as e:
         sys.exit(f"error: {e}")
-    print(f"prompts ({cfg.prompts.version}):\n  system: {cfg.prompts.system_path}\n  user:   {cfg.prompts.user_path}",
-          flush=True)
+    print(describe_setup(cfg), flush=True)
     if cfg.dry_run:
-        dry_run(cfg.prompts, articles)
+        dry_run(cfg, articles)
         return
     for run in cfg.runs:
         os.makedirs(os.path.join(cfg.out_root, f"run{run}"), exist_ok=True)
