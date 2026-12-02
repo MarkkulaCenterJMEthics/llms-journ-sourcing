@@ -2837,6 +2837,15 @@ Miliband rows -- no fix applied there, just a documented no-change call).]
   GT-I 20 "Under SB 1015..."); Congressional Research Service row now "That
   amounts to roughly 8.3% above what it was paying before, according to the
   Congressional Research Service." Rows renumbered.
+- **SS boundary, previewing batch 3, 2026-12-01.** Reporter's lead-in
+  sentence removed from the SS (Note 12a): `178` National Rally r23 ("Not
+  all of Europe’s far-right parties were pleased."); `91` Taschetto r17
+  ("For farmers, land managers, disaster agencies, insurance companies and
+  more, nothing else provides such a reliable indication..."). Kept: `212`
+  Araqchi r9 lead ("Even so, Iran had put forward a plan..." -- a specific
+  material attribution to Iran, user); `201` State Department r8 whole (the
+  official is talking about the deal -- "The deal has no end date, the
+  official said" -- user; not split).
 
 ### AV
 
@@ -5634,6 +5643,15 @@ Miliband rows -- no fix applied there, just a documented no-change call).]
   "Among the avenues under consideration, Slaton wants to require drag
   qu...". Each person keeps other attributed rows; rows renumbered; all in
   the restore log.
+- **SS boundary, previewing batch 3, 2026-12-01.** Reporter's lead-in
+  removed from the SS (Note 12a): `172` Shahida r22 ("But the heat drains
+  and exhausts them."); `174` National Community Reinvestment Coalition r26
+  ("There’s evidence that this occurred in the Paycheck Protection
+  Program."); `174` KB Brown r45 ("Then both got COVID-19. They’re still
+  recovering, trying to keep the shop going with orders they can scrounge
+  together." -- narrated circumstance; SS now his estimate); `72` Moreno r18
+  ("Community organizations have been monitoring construction since fall
+  2025 and reporting findings to the IEPA.").
 
 ### GT-I update
 
