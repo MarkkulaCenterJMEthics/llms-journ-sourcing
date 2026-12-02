@@ -80,9 +80,35 @@ Usage
   check inputs, prompts, examples and payload sizes first (no API calls, no
   cost): add --dry-run
 
+What the model sees (R1, 2026-12-02): the article's title + body only, via
+  article_body() (same as v10-extract-multiple-LLMs.py). The metadata header
+  (Title/Author/Date/URL, or the older Headline/Subtitle/Date/Publisher
+  block) is dropped, and the title is put back on top if the body doesn't
+  already open with it. GT annotates the body only (dev-doc item 69).
+
+Checks on every response (R3-R7, 2026-12-02)
+  finish_reason is logged. "length" (the output hit --max-tokens) marks the
+  call TRUNCATED: the rows parsed so far are saved as ..._TRUNCATED.csv, not
+  .csv, so a resumed run retries that story (raise --max-tokens for it).
+  A malformed row (not 6 fields) no longer stops the parser: every good row
+  is kept and each bad one goes, with its raw text, to ..._row_issues.csv.
+  A Type of Source outside the six types + Unresolved is kept as written and
+  also listed in ..._row_issues.csv. The log records the model and provider
+  OpenRouter actually served, a short hash of each prompt file, max_tokens
+  and the body length.
+
+Story order and size (2026-12-02)
+  --order number|shortest|longest (default number) and --min-chars /
+  --max-chars (body length after article_body) let a run do the short
+  stories first and the long ones later, e.g.
+    --all --max-chars 15000
+    --all --min-chars 15001 --max-tokens 64000
+
 Outputs (existing CSVs are skipped, so an interrupted run resumes)
   {out-root}/run{R}/story{NN}_{model_tag}_{V}.csv       parsed 6-column table
   {out-root}/run{R}/story{NN}_{model_tag}_{V}_raw.txt   full model response
+  {out-root}/run{R}/story{NN}_{model_tag}_{V}_TRUNCATED.csv   rows from a cut-off response
+  {out-root}/run{R}/story{NN}_{model_tag}_{V}_row_issues.csv  malformed / off-list-type rows
   {out-root}/usage_log.csv                              one row per call
   default out-root: llm_results/{V}_gt2_benchmark (zero-shot) or
                     llm_results/{V}_fewshot_{bank name} (few-shot), so the two
@@ -92,6 +118,7 @@ Outputs (existing CSVs are skipped, so an interrupted run resumes)
 import argparse
 import csv
 import glob
+import hashlib
 import io
 import json
 import os
@@ -142,8 +169,15 @@ REQUEST_TIMEOUT_S = 900
 HEADER = ["Sourced Statement", "Type of Source", "Name of Source",
           "Title of Source", "Source Descriptors", "Source Justification"]
 EMPTY_FIELD = {"null": "null", "blank": ""}
-LOG_FIELDS = ["ts", "model", "run", "story", "status", "rows", "prompt_tokens",
-              "completion_tokens", "cost_usd", "seconds", "warnings", "error"]
+LOG_FIELDS = ["ts", "model", "run", "story", "status", "rows", "issues", "finish_reason",
+              "prompt_tokens", "completion_tokens", "cost_usd", "seconds", "served_model",
+              "provider", "system_sha", "user_sha", "max_tokens", "body_chars", "warnings", "error"]
+# Type of Source values the prompt allows: the six types + Unresolved (step 2).
+# Anything else is kept as written and listed in the row-issues file.
+VALID_TYPES = {"named person", "named organization", "document", "anonymous source",
+               "unnamed person", "unnamed group of people", "unresolved"}
+TRUNCATED_REASONS = {"length", "max_tokens"}
+ISSUE_FIELDS = ["row_in_table", "issue", "n_fields"] + HEADER + ["raw"]
 LOG_LOCK = threading.Lock()
 
 
@@ -190,6 +224,43 @@ def load_api_key() -> str:
     sys.exit(f"no OpenRouter key: add OPENROUTER_API_KEY=... to {ENV_FILE}")
 
 
+HEADER_RULE = "=" * 50
+LEGACY_HEADER_FIELD = re.compile(r'^(Headline|Subtitle|Date|Publisher):', re.M)
+
+
+def article_body(text: str) -> str:
+    """The article's title + body for the model, without the metadata header.
+    Copied from v10-extract-multiple-LLMs.py (commit dd20242, item 69): GT
+    annotates the body only -- scrollytelling panels count as body; subtitles,
+    summary bullets, graphics and photo captions don't. Handles both header
+    formats in extracted_articles_boilerplate/: the "=====" block with Title:/
+    Author:/... fields, and the older Headline:/Subtitle:/Date:/Publisher:
+    block (GT-2026 stories) ended by the first blank line. Any other file is
+    sent as it is."""
+    text = text.lstrip('﻿')
+    title = ''
+    if text.startswith(HEADER_RULE) and text.count(HEADER_RULE) >= 2:
+        _, header, body = text.split(HEADER_RULE, 2)
+        match = re.search(r'^Title:\s*(.*)$', header, re.M)
+        title = match.group(1).strip() if match else ''
+    elif LEGACY_HEADER_FIELD.match(text):
+        header, _, body = text.partition('\n\n')
+        match = re.search(r'^Headline:\s*(.*)$', header, re.M)
+        title = match.group(1).strip() if match else ''
+    else:
+        body = text
+    body = body.strip()
+    # Many bodies already open with the headline; don't repeat it
+    squash = lambda s: re.sub(r'\W+', '', s).lower()
+    if title and not squash(body[:len(title) + 40]).startswith(squash(title)[:40]):
+        body = f"{title}\n\n{body}"
+    return body
+
+
+def short_hash(text: str) -> str:
+    return hashlib.sha256(text.encode("utf-8")).hexdigest()[:10]
+
+
 NUMBERED = re.compile(r"^(\d+)-.*\.txt$")
 
 
@@ -232,6 +303,15 @@ def resolve_articles(cfg: argparse.Namespace) -> list:
         if not paths:
             raise FileNotFoundError(f"no {{N}}-*.txt files in {cfg.text_dir}")
     articles = [article_for(p) for p in paths]
+    size = {a.path: len(article_body(read(a.path))) for a in articles}
+    if cfg.min_chars is not None:
+        articles = [a for a in articles if size[a.path] >= cfg.min_chars]
+    if cfg.max_chars is not None:
+        articles = [a for a in articles if size[a.path] <= cfg.max_chars]
+    if cfg.order in ("shortest", "longest"):
+        articles.sort(key=lambda a: size[a.path], reverse=cfg.order == "longest")
+    if not articles:
+        raise FileNotFoundError("no articles left after --min-chars/--max-chars")
     labels = [a.label for a in articles]
     dupes = sorted({lab for lab in labels if labels.count(lab) > 1})
     if dupes:
@@ -353,7 +433,7 @@ def build_messages(prompts: Prompts, article_file: str, few_shot: FewShot = None
     examples = list(few_shot.messages) if few_shot else []
     return ([{"role": "system", "content": prompts.system}]
             + examples
-            + [{"role": "user", "content": prompts.user + "\n\nArticle:\n" + read(article_file)}])
+            + [{"role": "user", "content": prompts.user + "\n\nArticle:\n" + article_body(read(article_file))}])
 
 
 def message_text(message: dict) -> str:
@@ -363,25 +443,26 @@ def message_text(message: dict) -> str:
 
 # ---------------------------------------------------------------- API
 
-def request_body(model: str, messages: list) -> dict:
+def request_body(model: str, messages: list, max_tokens: int = MAX_TOKENS) -> dict:
     return {
         "model": model,
         "messages": messages,
         "temperature": TEMPERATURE,
-        "max_tokens": MAX_TOKENS,
+        "max_tokens": max_tokens,
         "reasoning": {"exclude": True},
         "usage": {"include": True},
     }
 
 
-def call(api_key: str, model: str, messages: list) -> tuple:
-    """POST to OpenRouter with retries. Returns (text, usage, seconds)."""
+def call(api_key: str, model: str, messages: list, max_tokens: int = MAX_TOKENS) -> tuple:
+    """POST to OpenRouter with retries. Returns (text, usage, seconds, meta),
+    meta = finish_reason and the model/provider OpenRouter actually served."""
     headers = {"Authorization": f"Bearer {api_key}", "Content-Type": "application/json"}
     last = None
     for attempt in range(1, MAX_ATTEMPTS + 1):
         try:
             t0 = time.time()
-            r = requests.post(OPENROUTER_URL, headers=headers, json=request_body(model, messages),
+            r = requests.post(OPENROUTER_URL, headers=headers, json=request_body(model, messages, max_tokens),
                               timeout=REQUEST_TIMEOUT_S)
             r.raise_for_status()
             data = r.json()
@@ -390,7 +471,12 @@ def call(api_key: str, model: str, messages: list) -> tuple:
             text = data["choices"][0]["message"]["content"] or ""
             if len(text.strip()) < 10:
                 raise ValueError("response too short (finish_reason=%s)" % data["choices"][0].get("finish_reason"))
-            return text, data.get("usage") or {}, time.time() - t0
+            choice = data["choices"][0]
+            # OpenRouter normalizes finish_reason ("stop", "length", ...); the
+            # provider's own value is native_finish_reason
+            meta = {"finish_reason": choice.get("finish_reason") or choice.get("native_finish_reason") or "",
+                    "served_model": data.get("model") or "", "provider": data.get("provider") or ""}
+            return text, data.get("usage") or {}, time.time() - t0, meta
         except Exception as e:  # noqa: BLE001 -- any failure is retried, then reported
             last = e
             print(f"    attempt {attempt} failed: {e}", flush=True)
@@ -404,8 +490,10 @@ def call(api_key: str, model: str, messages: list) -> tuple:
 
 def extract_csv_rows(response_text: str) -> tuple:
     """Pull the 6-column table out of a response (fenced or bare).
-    Returns (rows or None, warnings). Stops at the first non-6-field row
-    once good rows have been read."""
+    Returns (rows or None, warnings, issues). A row that isn't 6 fields is
+    not kept but no longer stops the parser (R4): it goes to `issues` with
+    its raw text, and parsing continues. A row whose Type of Source is not
+    one of VALID_TYPES is kept as written and also listed in `issues` (R5)."""
     text = response_text.replace("\r\n", "\n")
     for m in re.finditer(r"```(?:csv)?\s*\n(.*?)\n?```", text, flags=re.DOTALL):
         if "Sourced Statement" in m.group(1):
@@ -415,19 +503,36 @@ def extract_csv_rows(response_text: str) -> tuple:
         text = re.sub(r"```(?:csv)?", "", text)
     m = re.search(r'^"?Sourced Statement"?\s*,', text, flags=re.MULTILINE)
     if not m:
-        return None, ["no CSV header found"]
-    rows, warnings = [], []
+        return None, ["no CSV header found"], []
+    rows, warnings, issues = [], [], []
     for i, row in enumerate(csv.reader(io.StringIO(text[m.start():].strip()))):
         if i == 0 or not any(f.strip() for f in row):
             continue
         if len(row) != len(HEADER):
-            if rows:
-                warnings.append(f"stopped at a {len(row)}-field row after {len(rows)} good rows")
-                break
-            warnings.append(f"skipped {len(row)}-field row")
+            issues.append({"row_in_table": i, "issue": f"{len(row)} fields, not {len(HEADER)}",
+                           "n_fields": len(row), "raw": " || ".join(row)})
             continue
         rows.append(row)
-    return rows, warnings
+        type_value = row[1].strip()
+        if type_value.lower() not in VALID_TYPES:
+            issues.append({"row_in_table": i, "n_fields": len(row),
+                           "issue": "blank Type of Source" if not type_value
+                           else f"Type of Source not one of the six or Unresolved: {type_value!r}",
+                           **dict(zip(HEADER, row))})
+    bad = sum(1 for x in issues if x["issue"].endswith(f"not {len(HEADER)}"))
+    if bad:
+        warnings.append(f"{bad} malformed row(s) set aside")
+    off = len(issues) - bad
+    if off:
+        warnings.append(f"{off} row(s) with an off-list Type of Source")
+    return rows, warnings, issues
+
+
+def write_csv(path: str, rows: list) -> None:
+    with open(path, "w", newline="", encoding="utf-8") as f:
+        w = csv.writer(f, quoting=csv.QUOTE_ALL)
+        w.writerow(HEADER)
+        w.writerows(rows)
 
 
 def log_usage(out_root: str, row: dict) -> None:
@@ -452,30 +557,43 @@ def run_one(api_key: str, cfg: argparse.Namespace, tag: str, run: int, art: Arti
     if not budget.can_start():
         print(f"  {who} skipped: budget cap ${budget.cap:.2f} reached", flush=True)
         return
-    rec = {"ts": datetime.now(timezone.utc).isoformat(), "model": tag, "run": run, "story": art.story}
+    rec = {"ts": datetime.now(timezone.utc).isoformat(), "model": tag, "run": run, "story": art.story,
+           "system_sha": short_hash(cfg.prompts.system), "user_sha": short_hash(cfg.prompts.user),
+           "max_tokens": cfg.max_tokens, "body_chars": len(article_body(read(art.path)))}
     try:
-        text, usage, secs = call(api_key, MODELS[tag], build_messages(cfg.prompts, art.path, cfg.few_shot_bank))
+        text, usage, secs, meta = call(api_key, MODELS[tag], build_messages(cfg.prompts, art.path, cfg.few_shot_bank),
+                                       cfg.max_tokens)
     except RuntimeError as e:
         print(f"  {who} FAILED: {e}", flush=True)
         log_usage(cfg.out_root, {**rec, "status": "FAILED", "error": str(e)[:200]})
         return
-    rows, warnings = extract_csv_rows(text)
+    rows, warnings, issues = extract_csv_rows(text)
     with open(base + "_raw.txt", "w", encoding="utf-8") as f:
         f.write(text)
-    if rows:
-        with open(base + ".csv", "w", newline="", encoding="utf-8") as f:
-            w = csv.writer(f, quoting=csv.QUOTE_ALL)
-            w.writerow(HEADER)
-            w.writerows(rows)
+    truncated = meta["finish_reason"] in TRUNCATED_REASONS
+    if truncated:
+        # R3/R7: a cut-off table is kept for inspection but not as the .csv,
+        # so a resumed run retries this story instead of skipping it
+        warnings.insert(0, f"TRUNCATED at max_tokens={cfg.max_tokens}")
+        if rows:
+            write_csv(base + "_TRUNCATED.csv", rows)
+    elif rows:
+        write_csv(base + ".csv", rows)
+    if issues:
+        with open(base + "_row_issues.csv", "w", newline="", encoding="utf-8") as f:
+            w = csv.DictWriter(f, fieldnames=ISSUE_FIELDS, extrasaction="ignore", quoting=csv.QUOTE_ALL)
+            w.writeheader()
+            w.writerows(issues)
+    status = "TRUNCATED" if truncated else ("ok" if rows else "NO_ROWS")
     cost = usage.get("cost") or 0.0
     spent = budget.add(cost)
-    log_usage(cfg.out_root, {**rec, "status": "ok" if rows else "NO_ROWS", "rows": len(rows or []),
+    log_usage(cfg.out_root, {**rec, **meta, "status": status, "rows": len(rows or []), "issues": len(issues),
                              "prompt_tokens": usage.get("prompt_tokens"),
                              "completion_tokens": usage.get("completion_tokens"),
                              "cost_usd": cost, "seconds": round(secs, 1),
                              "warnings": "; ".join(warnings)})
-    print(f"  {who} {len(rows or [])} rows | ${cost:.4f} | {secs:.0f}s | total ${spent:.2f}"
-          + (f" | {'; '.join(warnings)}" if warnings else ""), flush=True)
+    print(f"  {who} {status} {len(rows or [])} rows | finish={meta['finish_reason']} | ${cost:.4f} | "
+          f"{secs:.0f}s | total ${spent:.2f}" + (f" | {'; '.join(warnings)}" if warnings else ""), flush=True)
 
 
 def run_model(api_key: str, cfg: argparse.Namespace, tag: str, articles: list, budget: Budget) -> None:
@@ -489,7 +607,9 @@ def dry_run(cfg: argparse.Namespace, articles: list) -> None:
     for a in articles:
         messages = build_messages(cfg.prompts, a.path, cfg.few_shot_bank)
         chars = sum(len(message_text(m)) for m in messages)
-        print(f"  {a.label}: {len(messages)} messages, {chars:,} chars (~{chars // 4:,} tokens)  <- {a.path}")
+        body = len(article_body(read(a.path)))
+        print(f"  {a.label}: {len(messages)} messages, {chars:,} chars (~{chars // 4:,} tokens), "
+              f"body {body:,} chars  <- {a.path}")
 
 
 def describe_setup(cfg: argparse.Namespace) -> str:
@@ -520,6 +640,12 @@ def parse_args() -> argparse.Namespace:
                     help="how empty fields appear in the example answers (default %(default)s)")
     ap.add_argument("--models", nargs="+", choices=sorted(MODELS), default=sorted(MODELS))
     ap.add_argument("--runs", nargs="+", type=int, default=[1])
+    ap.add_argument("--max-tokens", type=int, default=MAX_TOKENS,
+                    help="output cap per call, reasoning included for some providers (default %(default)s)")
+    ap.add_argument("--order", choices=["number", "shortest", "longest"], default="number",
+                    help="article order by body length (default: by story number)")
+    ap.add_argument("--min-chars", type=int, help="only articles whose body is at least this many characters")
+    ap.add_argument("--max-chars", type=int, help="only articles whose body is at most this many characters")
     ap.add_argument("--text-dir", default=DEFAULT_TEXT_DIR)
     ap.add_argument("--out-root", help="default: llm_results/{V}_gt2_benchmark, or "
                                        "llm_results/{V}_fewshot_{bank} with --few-shot")
