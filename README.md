@@ -6,9 +6,7 @@ The current pipeline is **v62** (December 2026): `run_v62.py` (extraction) → `
 
 ## Dataset
 
-The dataset (news article corpus, ground truth annotations, LLM prompts and LLM annotations) is also on Hugging Face:
-https://huggingface.co/datasets/subbuvincent/mcae-llms-benchmark-report/tree/main
-(The v62 ground truth in this repo is newer than the Hugging Face copy until it is synced.)
+Stay tuned for dataset release and access information. The v62 ground truth and annotations will be released after a data ethics review (copyright, fair use of article text for research extraction and annotation, and which materials can be shared).
 
 ## Environment setup
 
