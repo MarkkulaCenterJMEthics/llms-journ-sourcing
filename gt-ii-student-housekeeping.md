@@ -2875,6 +2875,8 @@ Miliband rows -- no fix applied there, just a documented no-change call).]
   work in Oakland. She declined to name her employer for fear of
   retaliation." (her stake in a BART-closure story; the last sentence is a
   disclosure of a withheld detail, not a Sourced Statement).
+- **Final checks, 2026-12-01.** `181` 4 Sourced Statements had a stray
+  leading/trailing space or line break; stripped.
 
 ### AV
 
@@ -5696,6 +5698,15 @@ Miliband rows -- no fix applied there, just a documented no-change call).]
   Prody Hazarika SD "resident" -> "Mountain View resident" (item 70; as
   written). Kept: `82` Thornton Title "Influencer" (item 61). Rows
   renumbered.
+- **Final checks, 2026-12-01.** Stray leading/trailing space or line break
+  stripped from Sourced Statements: `128` (13 rows), `50` (7), `68` (7),
+  `96` (7). SS restored to the text as written: `100` r9 "(RDDT.N)" put back
+  ("...sold off a stake in Reddit (RDDT.N) by the end of 2025."); `100` r16
+  quote marks put back ("“We decided that the board would approve any final
+  terms,” Altman said. “I had other people in the room with me. This was a
+  well-discussed standard corporate recusal.”"); `82` r16 hyphens -> the em
+  dashes in the text ("...the gala — by, for example, ... vendors — is
+  ultimately...").
 
 ### GT-I update
 
