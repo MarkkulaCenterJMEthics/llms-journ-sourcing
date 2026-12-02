@@ -1924,6 +1924,10 @@ def build_parser():
                         help="named sources: statements of slack before an SJ counts as misplaced")
     parser.add_argument("--parked", default="benchmarking/GT data/parked-not-defined-rows.csv",
                         help="parked GT rows (item 75): paired but never scored, reported separately")
+    parser.add_argument("--tags", default="benchmarking/GT data/story-tags.csv",
+                        help="story tags (story + one column per tag); every non-empty tag column is broken out")
+    parser.add_argument("--min-cluster-rows", type=int, default=150,
+                        help="clusters with fewer GT rows are marked 'small n' in the breakouts")
     parser.add_argument("--no-legacy", action="store_true",
                         help="skip the legacy table (pre-v62 matching and Name/Title rules)")
     parser.add_argument("--tag", default="", help="suffix for the output filenames")
@@ -1951,7 +1955,7 @@ LEGACY_TABLE = [("Statement_Match_Rate", "Stmt recall"), ("LLMStatement_Match_Pr
 
 def print_table(title, df, cols):
     print(title)
-    header = "%-18s%5s" % ("model", "n") + "".join("%13s" % c[1] for c in cols)
+    header = "%-27s%5s" % ("model", "n") + "".join("%13s" % c[1] for c in cols)
     print(header)
     print("-" * len(header))
     for model, row in df.iterrows():
@@ -1960,7 +1964,7 @@ def print_table(title, df, cols):
             v = row.get(c[0], float("nan"))
             kind = c[2] if len(c) > 2 else "pct"
             cells += ("%13s" % "n/a") if pd.isna(v) else (("%12.1f%%" % (v * 100)) if kind == "pct" else "%13d" % v)
-        print("%-18s%5d%s" % (model, int(row["stories"]), cells))
+        print("%-27s%5d%s" % (model, int(row["stories"]), cells))
     print()
 
 
@@ -1972,6 +1976,10 @@ def main():
     v62._semantic = semantic_match  # soft SD reuses the MiniLM model already loaded here
 
     parked = v62.load_parked(args.parked)
+    tags = pd.read_csv(args.tags, dtype=str).fillna("") if os.path.exists(args.tags) else pd.DataFrame(columns=["story"])
+    tag_cols = [c for c in tags.columns if c != "story" and (tags[c] != "").any()]
+    tag_of = {int(r["story"]): r for _, r in tags.iterrows()}
+    by_tag_counts, by_tag_records = defaultdict(Counter), defaultdict(list)
     pattern = re.compile(args.pred_regex)
     preds = []
     for path in sorted(glob.glob(args.pred_glob)):
@@ -2005,6 +2013,10 @@ def main():
         records = sj_eval.score_story(gt_df, llm_df, result_df, story, model, v62.token_f1,
                                       threshold=args.sj_threshold, margin=args.sj_margin)
         sj_records += records
+        for col in tag_cols:
+            val = tag_of.get(story, {}).get(col, "") or "(untagged)"
+            by_tag_counts[(col, val, model)] += c
+            by_tag_records[(col, val, model)] += records
         row = {"story": story, "model": model}
         row.update(v62.rates(c))
         row.update(sj_eval.score_columns(records))
@@ -2044,6 +2056,25 @@ def main():
     print()
     print_table("v62 scores (pooled over all rows; SJ = pass rate at token F1 >= %.2f)" % args.sj_threshold,
                 summary, V62_TABLE)
+    if tag_cols:
+        rows_out = []
+        for (col, val, model), c in sorted(by_tag_counts.items()):
+            r = {"tag": col, "value": val, "model": model, "gt_rows": c["gt_rows"],
+                 "small_n": c["gt_rows"] < args.min_cluster_rows,
+                 "stories": sum(1 for s_ in per_story if s_["model"] == model and
+                                (tag_of.get(s_["story"], {}).get(col, "") or "(untagged)") == val)}
+            r.update(v62.rates(c))
+            r.update(sj_eval.score_columns(by_tag_records[(col, val, model)]))
+            rows_out.append(r)
+        bt = pd.DataFrame(rows_out)
+        paths["by_tag"] = os.path.join(args.out_dir, "v62_eval_by_tag%s.csv" % suffix)
+        bt.to_csv(paths["by_tag"], index=False)
+        for col in tag_cols:
+            sub = bt[bt.tag == col].copy()
+            sub.index = [("%s / %s" % (v, m))[:25] + ("*" if sn else "") for v, m, sn in
+                         zip(sub["value"], sub["model"], sub["small_n"])]
+            print_table("Breakout by %s (* = fewer than %d GT rows: indicative only)" % (col, args.min_cluster_rows),
+                        sub, [("gt_rows", "GT rows", "n")] + V62_TABLE)
     if legacy_rows:
         legacy = pd.DataFrame(legacy_rows).groupby("model")[[k for k, _ in LEGACY_TABLE]].mean()
         legacy.insert(0, "stories", pd.DataFrame(legacy_rows).groupby("model")["story"].count())
