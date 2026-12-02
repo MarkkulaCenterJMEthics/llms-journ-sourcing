@@ -69,6 +69,15 @@ stops if any v61 anchor text is missing.
 - User step 12 CSV rules: "Write the word null (no quotes inside the field) for any field with no value." (user, 2026-12-02). The eval reads null as empty.
 - The user prompt keeps its "downloadable CSV file" ending for chat use; `run_v61.py` swaps it for the code-block wording on every API call (checked on v62).
 
+## Fixes after the sanity test (user, 2026-12-02)
+
+Sanity test: Sonnet 5.5 on 78, 210, 113 (llm_results/v62_sanity/, $0.82); all finished, no truncation or row issues; 113 used 47k output tokens (needs the 64k stage).
+
+- Note 12d: "Create a row for each source, even when one is the subject of the sentence and the other sits in a clause." (210 r1: the model dropped the White House row.)
+- Name of Source, court documents: internal correspondence that becomes public through court records or a records release, or reaches the reporter through leaks, is Document even when the reporter writes "X wrote"; testimony is the person (113's Farmers emails; user's wording for the opening).
+- Note 11a: "heard" taken out of the mental-state list; verbs of recounting (recalls, remembers, has heard from others) count as speech verbs (GT scan: 43 person rows use them as recounting).
+- Note 13: a definite reference repeating the institution word of an organization the article has just named is that organization (113 r33); GT 113 r31/r32 "regulators" -> Unnamed Group of People.
+
 ## Held for later (not in v62)
 
 Items 2 (gender words in SD), 3 (Document-organization schema), 4 and 5 (political words on organizations), 7 (past position without "former"), 10's first-person self-citation, 12 (awards), 40 (vague attributions bucket).

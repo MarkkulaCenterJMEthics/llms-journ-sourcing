@@ -2887,6 +2887,16 @@ Miliband rows -- no fix applied there, just a documented no-change call).]
   "South Korea's constitution"; r14 blank -> "North Korea's constitution"
   (the two replicated Document rows were otherwise identical; a constitution
   is named by its country).
+- **113 regulators rows, 2026-12-02 (v62 sanity test).** r31 ("Regulators
+  found that three — State Farm, CSAA and USAA — used 360Value...") and r32
+  ("In one case examined by regulators, ..."): Named Organization /
+  California Department of Insurance -> Unnamed Group of People, Title
+  "regulators", Name blank (Note 13; plural "regulators" = the department's
+  officers acting in their role, not the institution by name). r31 keeps its
+  SJ. r33 ("In another case, the department said, ...") kept as Named
+  Organization / California Department of Insurance (new v62 Note 13
+  sentence: a definite reference repeating the just-named organization's
+  institution word is that organization).
 
 ### AV
 
