@@ -2794,6 +2794,10 @@ Miliband rows -- no fix applied there, just a documented no-change call).]
   term chart on the Smithsonian website." -> blank (a public website is a
   pathway, Note 22 / v62 item 33); `207` Mark Dixon r10 SJ trailing comma
   dropped.
+- **SJ: identified work product (v62 item 36 addition), 2026-12-01.** `65`
+  Stanford Institute for Economic Policy Research r7 SJ blank -> "an
+  analysis by the Stanford Institute for Economic Policy Research performed
+  for KQED".
 
 ### AV
 
@@ -5558,6 +5562,14 @@ Miliband rows -- no fix applied there, just a documented no-change call).]
   Datum International and the Institute of Peruvian Studies" -> blank (genre
   + who did it, item 36 pattern 4); `62` Jesus Rivas r24 SJ kept ("upon
   learning of Mr. Burke's arrest, her father").
+- **SJ: identified work product (v62 item 36 addition), 2026-12-01.** SJ
+  blank -> the document as the reporter identifies it: `187` Trevor Project
+  r20 "the Trevor Project’s 2021 National Survey on LGBTQ Youth Mental
+  Health"; `188` NCTE r16 "the NTCE’s last national US Transgender Survey
+  conducted in 2015" (r25, the same survey, left blank -- capture-once);
+  `189` IMF r24 "the 2020 International Monetary Fund’s debt sustainability
+  analysis on Cameroon"; `174` Center for Public Integrity r3 "a Center for
+  Public Integrity analysis of recently released SBA data".
 
 ### GT-I update
 
