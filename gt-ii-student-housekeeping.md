@@ -2867,6 +2867,14 @@ Miliband rows -- no fix applied there, just a documented no-change call).]
   refused to be in coalition with the AfD in a government..."; `209` Overton
   "Overton repeatedly declined to say Trump had been wrong on health
   matters." Rows renumbered; removals in the restore log.
+- **Item 16 kind 3 (held case) resolved, 2026-12-01.** `78` Melissa Lopez
+  r11 SJ blank -> the paragraph before her first row: "For the last year,
+  she’s lived with her boyfriend in the Verano Condominiums, a townhouse
+  complex a five-minute walk from the South San Francisco BART station. They
+  picked that complex because of its proximity to BART, which she takes to
+  work in Oakland. She declined to name her employer for fear of
+  retaliation." (her stake in a BART-closure story; the last sentence is a
+  disclosure of a withheld detail, not a Sourced Statement).
 
 ### AV
 
