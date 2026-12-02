@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Extraction runner (v61 by default): sends each article to each model over
+Extraction runner (v62 by default; renamed from run_v62.py 2026-12-02): sends each article to each model over
 OpenRouter with a system + user prompt -- zero-shot, or few-shot with an
 examples bank -- and saves the model's sourcing table as a 6-column CSV.
 It does NOT score anything; scoring is eval_multi_llm_article_v2.py.
@@ -10,7 +10,7 @@ Self-contained: needs only `requests` plus the two prompt files, the article
 
 Which prompts
   --prompt-version V   new_prompts/system_prompt_{V}.txt + new_prompts/user_prompt_{V}_csv.txt
-                       (default v61); V is also the output file suffix and
+                       (default v62); V is also the output file suffix and
                        names the default --out-root
   --system-prompt PATH / --user-prompt PATH
                        use these files instead (either or both)
@@ -65,18 +65,18 @@ API key: a line OPENROUTER_API_KEY=sk-or-... in .env next to this file
   OPENROUTER_API_KEY environment variable overrides it. Never commit a key.
 
 Usage
-  some stories, some models, v61 prompts, zero-shot:
-    python run_v61.py --stories 54 58 --models sonnet-5-5 gpt-6-1-sol --budget 2
+  some stories, some models, v62 prompts, zero-shot:
+    python run_v62.py --stories 54 58 --models sonnet-5-5 gpt-6-1-sol --budget 2
   same, few-shot with an examples bank:
-    python run_v61.py --stories 54 58 --few-shot examples_bank_v2.json --budget 3
-  v62 prompts (once new_prompts/*_v62* exist):
-    python run_v61.py --prompt-version v62 --stories 54 58 --budget 2
+    python run_v62.py --stories 54 58 --few-shot examples_bank_v2.json --budget 3
+  an earlier prompt version:
+    python run_v62.py --prompt-version v61 --stories 54 58 --budget 2
   specific prompt files:
-    python run_v61.py --system-prompt my/system.txt --user-prompt my/user.txt --stories 54 --budget 1
+    python run_v62.py --system-prompt my/system.txt --user-prompt my/user.txt --stories 54 --budget 1
   a newly fetched article:
-    python run_v61.py --files extracted_articles/Some_new_article.txt --budget 1
+    python run_v62.py --files extracted_articles/Some_new_article.txt --budget 1
   every numbered story in extracted_articles_boilerplate/:
-    python run_v61.py --all --budget 60
+    python run_v62.py --all --budget 60
   check inputs, prompts, examples and payload sizes first (no API calls, no
   cost): add --dry-run
 
@@ -110,7 +110,7 @@ Outputs (existing CSVs are skipped, so an interrupted run resumes)
   {out-root}/run{R}/story{NN}_{model_tag}_{V}_TRUNCATED.csv   rows from a cut-off response
   {out-root}/run{R}/story{NN}_{model_tag}_{V}_row_issues.csv  malformed / off-list-type rows
   {out-root}/usage_log.csv                              one row per call
-  default out-root: llm_results/{V}_gt2_benchmark (zero-shot) or
+  default out-root: llm_results/{V}_benchmark (zero-shot) or
                     llm_results/{V}_fewshot_{bank name} (few-shot), so the two
                     never mix or skip each other's files
   (an un-numbered --files article is written as {file name}_{model_tag}_{V}.csv)
@@ -135,7 +135,7 @@ import requests
 HERE = os.path.dirname(os.path.abspath(__file__))
 PROMPT_DIR = os.path.join(HERE, "new_prompts")
 FEW_SHOT_DIR = os.path.join(HERE, "few_shot_examples")
-DEFAULT_PROMPT_VERSION = "v61"
+DEFAULT_PROMPT_VERSION = "v62"
 PROMPT_VERSION_RE = re.compile(r"^v\d+[a-z]*$")  # v61, v62, v60sj
 # A user prompt that asks for an attached output.csv file gets these sentences
 # swapped for "print the CSV in a code block" at load time: over the API there
@@ -330,7 +330,7 @@ def api_user_prompt(text: str, name: str = "user prompt") -> str:
             if text.count(old) != 1:
                 raise ValueError(f"{name}: asks for an output.csv file but this sentence appears "
                                  f"{text.count(old)} times (expected once) -- update API_SWAPS in "
-                                 f"run_v61.py:\n  {old[:90]}...")
+                                 f"run_v62.py:\n  {old[:90]}...")
             text = text.replace(old, new)
     return text.replace("%s", "")
 
@@ -647,7 +647,7 @@ def parse_args() -> argparse.Namespace:
     ap.add_argument("--min-chars", type=int, help="only articles whose body is at least this many characters")
     ap.add_argument("--max-chars", type=int, help="only articles whose body is at most this many characters")
     ap.add_argument("--text-dir", default=DEFAULT_TEXT_DIR)
-    ap.add_argument("--out-root", help="default: llm_results/{V}_gt2_benchmark, or "
+    ap.add_argument("--out-root", help="default: llm_results/{V}_benchmark, or "
                                        "llm_results/{V}_fewshot_{bank} with --few-shot")
     ap.add_argument("--skip", nargs="*", default=[], help="model:story pairs not to run, e.g. qwen3-7-max:206")
     ap.add_argument("--workers", type=int, default=3, help="concurrent calls per model")
@@ -661,7 +661,7 @@ def parse_args() -> argparse.Namespace:
     if not PROMPT_VERSION_RE.match(cfg.prompt_version):
         ap.error(f"--prompt-version must look like v61 or v60sj, got {cfg.prompt_version!r}")
     if not cfg.out_root:
-        folder = f"{cfg.prompt_version}_gt2_benchmark"
+        folder = f"{cfg.prompt_version}_benchmark"
         if cfg.few_shot:
             folder = f"{cfg.prompt_version}_fewshot_{os.path.splitext(os.path.basename(cfg.few_shot))[0]}"
         cfg.out_root = os.path.join(HERE, "llm_results", folder)

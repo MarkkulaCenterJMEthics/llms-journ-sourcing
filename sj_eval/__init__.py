@@ -25,9 +25,11 @@ from .linking import named_groups, unnamed_rows
 COLUMNS = [
     ("SJ_Source_Score", source.METRIC, None),
     ("SJ_Placement_Score", placement.METRIC, None),
-    ("SJ_Placement_Named", placement.METRIC, "named"),
-    ("SJ_Placement_Unnamed", placement.METRIC, "unnamed"),
+    ("SJ_Placement_Named_Score", placement.METRIC, "named"),
+    ("SJ_Placement_Unnamed_Score", placement.METRIC, "unnamed"),
     ("SJ_Concat_Score", concat.METRIC, None),
+    ("SJ_Source_Precision_Score", source.PRECISION, None),
+    ("SJ_Unnamed_Precision_Score", placement.PRECISION, None),
 ]
 SCORE_COLUMNS = [c for c, _, _ in COLUMNS]
 
@@ -49,6 +51,8 @@ def score_story(gt_df, llm_df, result_df, story, model, score_fn,
         + placement.score_unnamed(rows, ctx)
         + concat.score_named(groups, ctx)
         + concat.score_unnamed(rows, ctx)
+        + source.score_precision(groups, ctx)
+        + placement.score_unnamed_precision(rows, ctx)
     )
 
 
@@ -61,10 +65,15 @@ def score_columns(records) -> dict:
     """{column: mean score, count_column: record count}; mean is NaN when N = 0."""
     out = {}
     for column, metric, bucket in COLUMNS:
-        scores = [r.score for r in records
-                  if r.metric == metric and (bucket is None or r.bucket == bucket)]
-        out[column] = sum(scores) / len(scores) if scores else float("nan")
-        out[count_column(column)] = len(scores)
+        recs = [r for r in records
+                if r.metric == metric and (bucket is None or r.bucket == bucket)]
+        n = len(recs)
+        # _Score: mean token F1 (misses count 0); _Pass: share at or above the threshold;
+        # _Exact: share with identical spans (token F1 = 1.0).
+        out[column] = sum(r.score for r in recs) / n if n else float("nan")
+        out[column.replace("_Score", "_Pass")] = sum(r.passed for r in recs) / n if n else float("nan")
+        out[column.replace("_Score", "_Exact")] = sum(r.score >= 0.999 for r in recs) / n if n else float("nan")
+        out[count_column(column)] = n
     return out
 
 

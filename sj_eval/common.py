@@ -11,12 +11,15 @@ from collections import defaultdict
 from dataclasses import dataclass, field
 from typing import Callable, Optional
 
-THRESHOLD = 0.55
+# v62 (item 78, 2026-12-02): SJ is extractive, so parts are compared by token F1
+# (eval_v62 passes v62_scoring.token_f1 as score_fn); a pair counts at >= THRESHOLD.
+THRESHOLD = 0.5
 MARGIN = 1
 NAME_MATCH = 80
 # (2026-12-01, user) SJ parts are joined with " | " from v62 on: reporters' own sentences use ";"
 # (GT-I 13, 3, 113, 108-AV), "|" never appears in article prose. ";" is no longer a separator.
-SJ_SEPARATORS = re.compile(r"\||\.\.\.|…")
+# v62 (item 78): " | " only -- "..." and "…" can be a reporter's own ellipsis.
+SJ_SEPARATORS = re.compile(r"\|")
 QUOTES = str.maketrans({"’": "'", "‘": "'", "“": '"', "”": '"'})
 NULLISH = {"", "null", "`null`", "none", "n/a", "nan"}
 NAMED_TYPES = {"Named_Person", "Named_Organization"}
@@ -143,7 +146,7 @@ def assign(gt_items, model_items, score_fn: ScoreFn, threshold: float = THRESHOL
             if margin is not None and d > margin:
                 continue
             s = score_fn(g.text, m.text)
-            if s > threshold:
+            if s >= threshold:
                 candidates.append(Pair(g, m, s, d))
     candidates.sort(key=lambda p: -p.score)
     taken_gt, taken_model, chosen = set(), set(), {}
@@ -162,6 +165,6 @@ def miss_reason(item: SJItem, model_items, score_fn: ScoreFn, threshold: float) 
     if not scores:
         return "model gave no SJ"
     best = max(scores)
-    if best > threshold:
+    if best >= threshold:
         return "best model SJ (%.3f) already used by another GT SJ" % best
     return "below threshold (best %.3f)" % best

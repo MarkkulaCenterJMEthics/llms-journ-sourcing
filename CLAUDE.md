@@ -30,7 +30,14 @@ python v10-extract-multiple-LLMs.py -m anthropic -pv v55
 # Run with custom output folder prefix
 python v10-extract-multiple-LLMs.py -m openai -s myexperiment -pv v55
 
-# Evaluate LLM output against ground truth
+# v62 benchmark (current): extraction runner, then the v62 evaluator
+python run_v62.py --stories 54 58 --models sonnet-5-5 --budget 2          # add --dry-run to check first
+python run_v62.py --all --max-chars 15000 --order shortest --budget 60    # stage 1 (short stories, 32k output)
+python run_v62.py --all --min-chars 15001 --max-tokens 64000 --budget 40  # stage 2 (long stories)
+python eval_v62.py --pred-glob "llm_results/v62_benchmark/run1/story*_v62.csv"
+# (run_v62.py reads OPENROUTER_API_KEY from .env or the environment; v62 prompts in new_prompts/, changelog new_prompts/v62-changelog.md)
+
+# Legacy (v40-v55 era): Evaluate LLM output against ground truth
 python eval_multi_llm_article.py
 
 # Inter-coder reliability between two human annotators

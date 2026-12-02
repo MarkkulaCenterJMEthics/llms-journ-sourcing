@@ -1,4 +1,27 @@
 """
+eval_v62.py -- the v62 benchmark evaluator (renamed from eval_multi_llm_article_v2.py
+on 2026-12-02; development-of-v59.md items 78 and 80).
+
+    python eval_v62.py --pred-glob "llm_results/v62_benchmark/run1/story*_v62.csv"
+
+Reads the benchmark GT from GT-2026 + GT-II, scores every prediction file and
+prints two tables:
+
+* v62 scores (v62_scoring.py + sj_eval/): statements paired by sentence overlap
+  (recall, precision, sentence coverage); Type with the Unresolved / Missing /
+  Unmapped buckets and "found but untyped"; Name on rows where GT has a Name and
+  names added; Title by the lexical strict/soft rule; Source Descriptors strict
+  and soft; Source Justification by token F1 (Source, Placement, Concat, and
+  precision; pass rate, mean F1, exact-span rate) and SJ copies. Pooled over all
+  rows of a model.
+* Legacy scores, for comparison with earlier benchmarks only: the pre-v62
+  statement matching (fixes off) and Name/Title rules below. No legacy SJ (the
+  glued/MiniLM SJ rates were dropped as incompatible with capture-once).
+
+Everything below this line documents the v2 code that the legacy table still
+uses.
+
+--- v2 (2026-11) notes ---
 eval_multi_llm_article_v2.py -- v59-schema evaluator.
 
 A v2 of eval_multi_llm_article.py that scores the 6-column v59 schema (the
@@ -117,7 +140,7 @@ from functools import lru_cache
 import logging
 import re
 import sys
-from collections import defaultdict
+from collections import Counter, defaultdict
 import textwrap
 import nltk
 import numpy as np
@@ -1850,7 +1873,7 @@ HEADLINE_METRICS = [
     ("Justification_Match_Rate", "Justif"),
 ]
 
-DEFAULT_PRED_REGEX = "story(?P<story>[0-9]+)_(?P<model>.+)_v59[.]csv$"
+DEFAULT_PRED_REGEX = "story(?P<story>[0-9]+)_(?P<model>.+)_v62[.]csv$"
 
 
 def score_one(gt_file, pred_file, schema, dump_dir=None, label=""):
@@ -1879,106 +1902,71 @@ def score_one_frames(gt_file, pred_file, schema, dump_dir=None, label=""):
 
 def build_parser():
     parser = argparse.ArgumentParser(
-        description="Score v59 model output against human ground truth."
+        description="Score v62 model output against the benchmark ground truth "
+        "(v62 scores first, legacy scores below)."
     )
     parser.add_argument(
-        "--gt-dir",
-        default="benchmarking/GT data/GT-2026",
-        help="folder of ground-truth CSVs named {story}-{slug}.csv (default: %(default)s)",
+        "--gt-dir", nargs="+",
+        default=["benchmarking/GT data/GT-2026", "benchmarking/GT data/GT-II"],
+        help="folder(s) of ground-truth CSVs named {story}-{slug}.csv; each story "
+        "must have exactly one file across them (default: GT-2026 + GT-II)",
     )
-    parser.add_argument(
-        "--pred-glob",
-        required=True,
-        help="glob for prediction CSVs, e.g. "
-        '"../rai-scu-kite/sourcing_data/v59_gt_benchmark/story*_v59.csv"',
-    )
-    parser.add_argument(
-        "--pred-regex",
-        default=DEFAULT_PRED_REGEX,
-        help="regex with named groups `story` and `model`, applied to each "
-        "prediction filename (default: %(default)s)",
-    )
-    parser.add_argument("--out-dir", default="benchmarking/metrics/v59")
-    parser.add_argument("--schema", choices=["v59", "v57"], default="v59")
-    parser.add_argument(
-        "--stories", nargs="+", type=int, help="only these story numbers"
-    )
+    parser.add_argument("--pred-glob", required=True,
+                        help='prediction CSVs, e.g. "llm_results/v62_benchmark/run1/story*_v62.csv"')
+    parser.add_argument("--pred-regex", default=DEFAULT_PRED_REGEX,
+                        help="regex with named groups `story` and `model` (default: %(default)s)")
+    parser.add_argument("--out-dir", default="benchmarking/metrics/v62")
+    parser.add_argument("--stories", nargs="+", type=int, help="only these story numbers")
     parser.add_argument("--models", nargs="+", help="only these model tags")
-    parser.add_argument(
-        "--match-method",
-        choices=sorted(eval_config.match_threshold),
-        help="override configure.py's match_method",
-    )
-    parser.add_argument("--threshold", type=float, help="override the match threshold")
-    parser.add_argument("--desc-fuzzy", type=int,
-                        help="lenient descriptor fuzz.ratio threshold (default %d)" % DESC_FUZZY_THRESHOLD)
-    parser.add_argument("--desc-semantic", type=float,
-                        help="lenient descriptor semantic threshold (default %.2f)" % DESC_SEMANTIC_THRESHOLD)
-    parser.add_argument(
-        "--apply-fixes",
-        action="store_true",
-        help="turn ON the optional matching fixes (exclusive claims, pair on "
-        "name, round-2 tuple fix, bidirectional containment). Default is OFF so "
-        "numbers stay comparable to eval_multi_llm_article.py.",
-    )
-    parser.add_argument(
-        "--justification-mode",
-        choices=list(justification.CHOICES),
-        default=justification.LEGACY,
-        help="how Source Justification is graded. `legacy` (default) glues "
-        "every justification sharing a Name into one blob before comparing, "
-        "reproducing the historical numbers. `best-match` keeps them as a "
-        "list and scores the model's answer against each of the human's "
-        "separately, keeping the best. Blank-vs-blank counts as correct in "
-        "both. See SJ_Review_Proposal.md.",
-    )
-    parser.add_argument(
-        "--dump-comparisons",
-        action="store_true",
-        help="also write the per-pair comparison and tie-sample CSVs",
-    )
-    parser.add_argument(
-        "--sj-eval",
-        action="store_true",
-        help="also score Source Justification three ways (sj_eval package): "
-        "SJ_Source_Score, SJ_Placement_Score, SJ_Concat_Score. Additive -- no "
-        "existing metric changes. Meant for v60sj output (each SJ on its own row).",
-    )
-    parser.add_argument(
-        "--sj-margin",
-        type=int,
-        default=1,
-        help="named sources: statements of slack before an SJ counts as "
-        "misplaced (default %(default)s)",
-    )
-    parser.add_argument(
-        "--mismatch-log",
-        action="store_true",
-        help="also write mismatches.xlsx: one tab per score (statements, Type, "
-        "Name, Title, Descriptors, old Justification, and the SJ scores when "
-        "--sj-eval is on), one row per miss",
-    )
+    parser.add_argument("--sj-threshold", type=float, default=sj_eval.THRESHOLD,
+                        help="token F1 at or above which two SJ parts match (default %(default)s)")
+    parser.add_argument("--sj-margin", type=int, default=1,
+                        help="named sources: statements of slack before an SJ counts as misplaced")
+    parser.add_argument("--no-legacy", action="store_true",
+                        help="skip the legacy table (pre-v62 matching and Name/Title rules)")
     parser.add_argument("--tag", default="", help="suffix for the output filenames")
     return parser
+
+
+def find_gt(story, gt_dirs):
+    hits = [h for d in gt_dirs for h in glob.glob(os.path.join(d, "%d-*.csv" % story))]
+    return hits[0] if len(hits) == 1 else None, len(hits)
+
+
+V62_TABLE = [  # (column, label, kind) -- kind "pct" or "n"
+    ("Stmt_Recall", "Stmt recall", "pct"), ("Stmt_Precision", "Stmt prec", "pct"),
+    ("Stmt_Coverage_Recall", "Cover rec", "pct"), ("Type", "Type", "pct"),
+    ("Name_When_Named", "Name", "pct"), ("Title_Strict", "Title", "pct"), ("Title_Soft", "Title soft", "pct"),
+    ("SD_Strict_When_Present", "SD present", "pct"), ("SD_Added_When_Absent", "SD added", "pct"),
+    ("SJ_Source_Pass", "SJ source", "pct"), ("SJ_Placement_Pass", "SJ placed", "pct"),
+    ("SJ_Source_Precision_Pass", "SJ prec", "pct"), ("SJ_Unnamed_Precision_Pass", "SJ prec unn", "pct"),
+    ("Found_Untyped_Rows", "Untyped", "n"), ("SJ_Copies", "SJ copies", "n"),
+]
+LEGACY_TABLE = [("Statement_Match_Rate", "Stmt recall"), ("LLMStatement_Match_Precison", "Stmt prec"),
+                ("Type_Match_Rate", "Type"), ("Name_Match_Rate", "Name"), ("Title_Match_Rate", "Title")]
+
+
+def print_table(title, df, cols):
+    print(title)
+    header = "%-18s%5s" % ("model", "n") + "".join("%13s" % c[1] for c in cols)
+    print(header)
+    print("-" * len(header))
+    for model, row in df.iterrows():
+        cells = ""
+        for c in cols:
+            v = row.get(c[0], float("nan"))
+            kind = c[2] if len(c) > 2 else "pct"
+            cells += ("%13s" % "n/a") if pd.isna(v) else (("%12.1f%%" % (v * 100)) if kind == "pct" else "%13d" % v)
+        print("%-18s%5d%s" % (model, int(row["stories"]), cells))
+    print()
 
 
 def main():
     if hasattr(sys.stdout, "reconfigure"):
         sys.stdout.reconfigure(encoding="utf-8", errors="replace")
     args = build_parser().parse_args()
-
-    if args.apply_fixes:
-        fixes.enable_all()
-    justification.mode = args.justification_mode
-    if args.match_method:
-        eval_config.match_method = args.match_method
-    if args.threshold is not None:
-        eval_config.match_threshold[eval_config.match_method] = args.threshold
-    global DESC_FUZZY_THRESHOLD, DESC_SEMANTIC_THRESHOLD
-    if args.desc_fuzzy is not None:
-        DESC_FUZZY_THRESHOLD = args.desc_fuzzy
-    if args.desc_semantic is not None:
-        DESC_SEMANTIC_THRESHOLD = args.desc_semantic
+    import v62_scoring as v62
+    v62._semantic = semantic_match  # soft SD reuses the MiniLM model already loaded here
 
     pattern = re.compile(args.pred_regex)
     preds = []
@@ -1988,119 +1976,80 @@ def main():
             print("  skip (does not match --pred-regex): " + path)
             continue
         story, model = int(found.group("story")), found.group("model")
-        if args.stories and story not in args.stories:
-            continue
-        if args.models and model not in args.models:
+        if (args.stories and story not in args.stories) or (args.models and model not in args.models):
             continue
         preds.append((story, model, path))
-
     if not preds:
         sys.exit("No prediction files matched --pred-glob / filters.")
-
-    method = eval_config.match_method
-    print("schema=%s  match=%s > %s" % (args.schema, method, eval_config.match_threshold[method]))
-    print("fixes: " + fixes.describe())
-    print("justification: " + justification.describe())
-    print("scoring %d prediction files against %s" % (len(preds), args.gt_dir))
+    print("scoring %d prediction files against %s" % (len(preds), " + ".join(args.gt_dir)))
+    print("statements: sentence overlap (fuzzy >= %d); SJ: token F1 >= %.2f; legacy table: %s"
+          % (v62.SENT_MATCH, args.sj_threshold, "off" if args.no_legacy else "pre-v62 matching, fixes off"))
     print()
 
-    dump_dir = (
-        os.path.join(args.out_dir, "comparisons") if args.dump_comparisons else None
-    )
-    rows, sj_records, comparisons = [], [], []
+    per_story, legacy_rows, sj_records, details = [], [], [], []
+    counts, untyped = defaultdict(Counter), defaultdict(Counter)
     for story, model, path in preds:
-        hits = glob.glob(os.path.join(args.gt_dir, "%d-*.csv" % story))
-        if len(hits) != 1:
-            print("  story %d: expected 1 ground-truth file, found %d -- skipped"
-                  % (story, len(hits)))
+        gt_file, n_hits = find_gt(story, args.gt_dir)
+        if not gt_file:
+            print("  story %d: expected 1 ground-truth file, found %d -- skipped" % (story, n_hits))
             continue
-        label = "story%02d-%s" % (story, model)
-        metrics, gt_df, llm_df, result_df = score_one_frames(
-            hits[0], path, args.schema, dump_dir, label
-        )
+        gt, out = v62.load(gt_file, "gt"), v62.load(path, "model")
+        c, unt, detail, p = v62.score_story(gt, out)
+        counts[model] += c
+        untyped[model] += unt
+        gt_df, llm_df, result_df = v62.sj_frames(gt, out, p)
+        records = sj_eval.score_story(gt_df, llm_df, result_df, story, model, v62.token_f1,
+                                      threshold=args.sj_threshold, margin=args.sj_margin)
+        sj_records += records
         row = {"story": story, "model": model}
-        row.update({key: metrics[key] for key, _ in HEADLINE_METRICS})
-        row["Descr_GT_Present_Rows"] = metrics["Descriptors_GT_Present_Rows"]
-        if args.sj_eval:
-            records = sj_eval.score_story(gt_df, llm_df, result_df, story, model,
-                                          semantic_match, margin=args.sj_margin)
-            row.update(sj_eval.score_columns(records))
-            sj_records += records
-        if args.mismatch_log:
-            comparisons.append(result_df.assign(Story=story, Model=model))
-        rows.append(row)
-        print("  scored story %2d / %s" % (story, model))
+        row.update(v62.rates(c))
+        row.update(sj_eval.score_columns(records))
+        per_story.append(row)
+        details += [dict(d, story=story, model=model) for d in detail]
+        if not args.no_legacy:
+            try:
+                metrics = score_one(gt_file, path, "v59")
+                legacy_rows.append({"story": story, "model": model,
+                                    **{k: metrics[k] for k, _ in LEGACY_TABLE}})
+            except Exception as e:  # legacy loader rejects off-list types; v62 table is unaffected
+                print("  story %d / %s: legacy scoring skipped (%s)" % (story, model, str(e)[:80]))
+        print("  scored story %3d / %s" % (story, model))
 
-    df = pd.DataFrame(rows).sort_values(["model", "story"])
     os.makedirs(args.out_dir, exist_ok=True)
-    if args.tag:
-        suffix = "_" + args.tag
-    elif args.apply_fixes:
-        suffix = "_fixed"
-    else:
-        suffix = ""
-    per_story = os.path.join(args.out_dir, "v59_eval_per_story%s.csv" % suffix)
-    summary_path = os.path.join(args.out_dir, "v59_eval_summary%s.csv" % suffix)
-    df.to_csv(per_story, index=False)
-
-    keys = [key for key, _ in HEADLINE_METRICS]
-    agg = df.groupby("model")[keys].mean()
-    agg.insert(0, "stories", df.groupby("model")["story"].count())
-    if args.sj_eval:
-        # Pooled over every SJ of the model, not a mean of per-story scores.
-        agg = agg.join(sj_eval.model_summary(sj_records))
-        sj_detail_path = os.path.join(args.out_dir, "sj_eval_detail%s.csv" % suffix)
-        sj_eval.records_frame(sj_records).to_csv(
-            sj_detail_path, index=False, encoding="utf-8-sig"
-        )
-    agg.to_csv(summary_path)
+    suffix = "_" + args.tag if args.tag else ""
+    stories = pd.DataFrame(per_story).groupby("model")["story"].count()
+    # v62 table: pooled over every row of the model (counts summed), not a mean of story rates
+    summary = pd.DataFrame.from_dict({m: v62.rates(c) for m, c in counts.items()}, orient="index")
+    summary = summary.join(sj_eval.model_summary(sj_records))
+    summary.insert(0, "stories", stories)
+    summary.index.name = "model"
+    paths = {
+        "summary": os.path.join(args.out_dir, "v62_eval_summary%s.csv" % suffix),
+        "per_story": os.path.join(args.out_dir, "v62_eval_per_story%s.csv" % suffix),
+        "rows": os.path.join(args.out_dir, "v62_eval_rows%s.csv" % suffix),
+        "sj": os.path.join(args.out_dir, "v62_eval_sj_detail%s.csv" % suffix),
+        "untyped": os.path.join(args.out_dir, "v62_eval_untyped_by_gt_type%s.csv" % suffix),
+    }
+    summary.to_csv(paths["summary"])
+    pd.DataFrame(per_story).sort_values(["model", "story"]).to_csv(paths["per_story"], index=False)
+    pd.DataFrame(details).to_csv(paths["rows"], index=False, encoding="utf-8-sig")
+    sj_eval.records_frame(sj_records).to_csv(paths["sj"], index=False, encoding="utf-8-sig")
+    pd.DataFrame([{"model": m, "gt_type": t, "rows": n} for m, cnt in untyped.items()
+                  for t, n in cnt.items()]).to_csv(paths["untyped"], index=False)
 
     print()
-    print("Per-model means")
-    header = "%-16s%4s" % ("model", "n") + "".join(
-        "%16s" % label for _, label in HEADLINE_METRICS
-    )
-    print(header)
-    print("-" * len(header))
-    for model, row in agg.iterrows():
-        cells = "".join(
-            "             n/a"
-            if pd.isna(row[key])
-            else "%15.1f%%" % (row[key] * 100)
-            for key, _ in HEADLINE_METRICS
-        )
-        print("%-16s%4d%s" % (model, int(row["stories"]), cells))
-    if args.sj_eval:
-        print()
-        print("Source Justification (pooled; n = GT SJs scored)")
-        for model, row in agg.iterrows():
-            cells = "  ".join(
-                "%s %s (n=%d)" % (
-                    column.replace("SJ_", "").replace("_Score", ""),
-                    "n/a" if pd.isna(row[column]) else "%.3f" % row[column],
-                    row[sj_eval.count_column(column)],
-                )
-                for column in sj_eval.SCORE_COLUMNS
-            )
-            print("  %-16s%s" % (model, cells))
-    print()
+    print_table("v62 scores (pooled over all rows; SJ = pass rate at token F1 >= %.2f)" % args.sj_threshold,
+                summary, V62_TABLE)
+    if legacy_rows:
+        legacy = pd.DataFrame(legacy_rows).groupby("model")[[k for k, _ in LEGACY_TABLE]].mean()
+        legacy.insert(0, "stories", pd.DataFrame(legacy_rows).groupby("model")["story"].count())
+        paths["legacy"] = os.path.join(args.out_dir, "v62_eval_legacy_summary%s.csv" % suffix)
+        legacy.to_csv(paths["legacy"])
+        print_table("Legacy scores (pre-v62 statement matching and Name/Title rules; mean of stories; "
+                    "for comparison with earlier benchmarks only -- no legacy SJ)", legacy, LEGACY_TABLE)
     print("Wrote:")
-    print("  " + per_story)
-    print("  " + summary_path)
-    if args.sj_eval:
-        print("  " + sj_detail_path)
-    if args.mismatch_log:
-        workbook = os.path.join(args.out_dir, "mismatches%s.xlsx" % suffix)
-        counts = mismatch_log.write_workbook(
-            workbook,
-            pd.concat(comparisons, ignore_index=True),
-            sj_eval.records_frame(sj_records) if args.sj_eval else None,
-            agg,
-        )
-        print("  " + workbook)
-        print("    misses per tab: " + ", ".join("%s %d" % kv for kv in counts.items()))
-    if dump_dir:
-        print("  " + dump_dir + os.sep)
+    for k, v in paths.items():
+        print("  " + v)
 
 
 if __name__ == "__main__":

@@ -72,3 +72,26 @@ def score_unnamed(rows, ctx: StoryContext) -> list:
             records.append(ctx.record(METRIC, "unnamed", r.source_type, "(unnamed)",
                                       [r.gt_row], r.model_rows, gt_value=item.text, **values))
     return records
+
+
+PRECISION = "SJ_Unnamed_Precision"
+
+
+def score_unnamed_precision(rows, ctx: StoryContext) -> list:
+    """Unnamed sources, row by row: of the model's SJ parts on the rows paired to a
+    GT row, how many match that GT row's SJ parts? One record per model part."""
+    records = []
+    for r in rows:
+        if not r.model_rows:
+            continue
+        gt_items, model_items = row_items(r.gt_parts), row_items(r.model_parts)
+        chosen = assign(gt_items, model_items, ctx.score_fn, ctx.threshold)
+        by_model = {pair.model: pair for pair in chosen.values()}
+        for item in model_items:
+            pair = by_model.get(item)
+            values = (dict(gt_value=pair.gt.text, score=pair.score, passed=True, reason="matches this row's GT SJ")
+                      if pair else dict(gt_value="", score=0.0, passed=False,
+                                        reason="GT has no SJ on this row" if not gt_items else "does not match this row's GT SJ"))
+            records.append(ctx.record(PRECISION, "unnamed", r.source_type, "(unnamed)", [r.gt_row],
+                                      r.model_rows, model_value=item.text, **values))
+    return records
