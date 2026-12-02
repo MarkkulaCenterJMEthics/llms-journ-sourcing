@@ -8,8 +8,6 @@ Caption: Employees work inside a factory in Cartersville, Georgia, U.S. June 8, 
 ==================================================
 
 US factory production falls in August; outlook clouded by rising costs
-By Lucia Mutikani
-September 18, 2026 6:40 AM PDT · Updated September 18, 2026
 WASHINGTON, Sept 18 (Reuters) - US factory production unexpectedly fell in August and higher oil prices and rising interest rates could offset some of the support from an artificial intelligence buildout, likely keeping activity moderate for the rest of the year.
 The decline in output, reported by the Federal Reserve on Friday, followed seven straight months of increases. The US central bank on Wednesday raised interest rates for the first time in three years and flagged further increases in borrowing costs in the months ahead. Oil prices are hovering above $100 a barrel with no end in sight to the US-Israeli war with Iran.
 "Looking ahead, we think manufacturing output will rise a little further over coming months, but will fail to match the pace set in the first half of this year," said Samuel Tombs, chief US economist at Pantheon Macroeconomics. "Some manufacturers likely will find that demand softens as they pass on higher energy prices to consumers."
@@ -29,4 +27,3 @@ Mining production edged up 0.1% last month, matching the rise in July. Oil and g
 Overall industrial production was unchanged last month after gaining 0.2% in July. Industrial output advanced 1.4% on a year-over-year basis in August. Capacity utilization for the industrial sector, a measure of how fully firms are using their resources, was unchanged at 76.3% in August. It is 3.1 percentage points below its 1972–2025 average.
 The operating rate for the manufacturing sector fell 0.3 percentage points to 75.7%. It is 2.5 percentage points below its long-run average.
 "There is no evidence here that tariffs or anything are generating an influx of new jobs in manufacturing and industry," said Carl Weinberg, chief economist at High Frequency Economics.
-Reporting by Lucia Mutikani; Editing by Andrea Ricci and Paul Simao Our Standards: The Thomson Reuters Trust Principles.

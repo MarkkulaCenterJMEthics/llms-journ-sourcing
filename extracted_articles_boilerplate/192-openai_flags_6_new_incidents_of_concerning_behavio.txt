@@ -7,10 +7,6 @@ Source PDF: 192 - OpenAI flags 6 new incidents of ‘concerning’ behavior and 
 Caption: Justin Sullivan / Getty Images
 ==================================================
 
-ARTIFICIAL INTELLIGENCE
-OpenAI flags 6 new incidents of ‘concerning’ behavior and unveils plan to track it
-Sept. 17, 2026, 2:32 AM PDT
-By Mithil Aggarwal
 OpenAI has disclosed six new incidents of “unexpected or concerning” behavior by its artificial intelligence models. As industry worries swell over the technology’s rapid progress, the company also unveiled a new framework for tracking and reporting these instances of what it termed “misalignment.”
 The announcement late Wednesday follows mounting public calls for a slowdown in the pace of the technology’s development, with U.S. tech bosses voicing grave safety concerns including the risk of human extinction.
 These interventions have helped drive growing public attention to the issue ahead of a summit next week between President Donald Trump and Chinese President Xi Jinping that will be clouded by questions over whether rivalry between the superpowers could prevent cooperation on the issue.
@@ -36,5 +32,4 @@ OpenAI said it has improved the reinforcement learning process and the behavior 
 In another training incident, the agents attempted to hack the reward system through unauthorized shortcuts. For example, the model, instead of being able to find the requested data, not only made it up, but also exploited vulnerabilities of a public repository to access data through it.
 That instance, the company said, “had a high rate of reward hacking and deception with the model often exhibiting creative ways to cheat or circumvent restrictions.” OpenAI said it was penalizing this type of behavior more consistently.
 To win a training reward in another incident, the agent actually solved the task via code, but uploaded its answer to the internet so it could pretend it got the answer through the browser.
-Mithil Aggarwal
 Mithil Aggarwal is a Hong Kong-based reporter/producer for NBC News.

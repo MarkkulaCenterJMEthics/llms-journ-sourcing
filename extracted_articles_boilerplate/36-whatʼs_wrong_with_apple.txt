@@ -6,7 +6,6 @@ URL: https://www.nytimes.com/2025/04/11/technology/apple-issues-trump-tariffs.ht
 Caption: Apple’s chief executive, Tim Cook, at the company’s headquarters in Cupertino, Calif., last year. Justin Sullivan/Getty Images
 ==================================================
 
-April 11, 2025
 Even before President Trump’s tariffs threatened to upend Apple’s manufacturing business in China, the company’s struggle to make new products was leading some people inside its lavish Silicon Valley headquarters to wonder whether the company had somehow lost its magic.
 The tariffs, which were introduced April 2, caused Apple to lose $773 billion in market capitalization in four days and briefly lose its standing as the most valuable publicly traded company in the world. But investors had already started to sour on the company, sending its share price down 8 percent in the first four months of the year, double the S&P 500’s decline.
 Apple had hoped to revive its fortunes over the past year with a virtual reality headset, the Vision Pro, and an artificial intelligence system called Apple Intelligence. Sales of the headset have been a disappointment, however, and the signature features of the A.I. system have been postponed because it didn’t work as well as the company had expected.

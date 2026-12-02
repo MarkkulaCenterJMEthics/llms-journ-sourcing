@@ -5717,6 +5717,9 @@ Miliband rows -- no fix applied there, just a documented no-change call).]
   well-discussed standard corporate recusal.”"); `82` r16 hyphens -> the em
   dashes in the text ("...the gala — by, for example, ... vendors — is
   ultimately...").
+- **69 r2 spelling, 2026-12-02.** Sourced Statement "Prosecutors said the
+  man, Cole Thomas Allen, 31, ..." -> "Cole Tomas Allen", as the article
+  (and its PDF) spell it. Found when 69's text was re-flowed from the PDF.
 
 ### GT-I update
 

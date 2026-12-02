@@ -6,8 +6,6 @@ Caption: Construction workers paint a residential housing project during a heat 
 ==================================================
 
 US housing market remains under pressure in July; factory output rises
-By Reuters
-August 18, 2026 5:55 AM PDT · Updated August 18, 2026
 Aug 18 (Reuters) - U.S. single-family homebuilding fell sharply in July to the lowest in more than three-and-a-half-years and contract signings for purchases of existing homes also slid in the latest signal that the housing market remains under pressure from higher mortgage rates and economic uncertainty from the Iran war.
 The manufacturing sector, meanwhile, continues to ride the coattails of the artificial intelligence build out, with a Federal Reserve measure of factory output hitting its highest in more than four years last month, led by production gains for high-tech equipment and industrial and construction supplies.
 Single-family housing starts, which account for the bulk of homebuilding, dropped 9.9% last month to a seasonally adjusted annual rate of 808,000 units, the Commerce Department's Census Bureau said on Tuesday. That was the lowest since November 2022.
@@ -28,4 +26,3 @@ The Fed reported its manufacturing output index rose 0.2% in July on the heels o
 Business equipment production rose 0.8%, led by a 1.5% gain in information-processing equipment and a 1.4% gain in industrial supplies, which offset a decline in transit equipment output. Semiconductor output rose 2.4% and computer and peripheral tech gear production rose 1.8%.
 Oxford's Yaros expects the momentum to broaden out and lift other sectors beyond high tech. "AI is increasingly spilling over into other investment goods beyond information processing equipment," he said.
 Defense production also rose 1.8% amid continued high spending from the U.S.-led war with Iran. Motor vehicle assemblies slipped to 10.42 million on a seasonally adjusted annualized rate from 10.68 million in June. Heavy and medium truck production - an indicator of demand from trucking and delivery companies - fell to the lowest since March.
-Reporting By Dan Burns; Editing by Chizu Nomiyama

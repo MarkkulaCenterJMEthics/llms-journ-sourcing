@@ -4,7 +4,6 @@ Source PDF: #80_Quantum_Medicine.pdf
 ==================================================
 
 Quantum will supercharge medicine. IBM's milestone proves the future is near.
-Story by Mackenzie Tatananni
 The International Business Machines quantum computer at Cleveland Clinic. © COURTESY IBM
 As investors await a quantum revolution, researchers are already delivering the first tremors.
 Look no further than the latest study from International Business Machines, conducted alongside Riken and Cleveland Clinic. Scientists linked IBM quantum systems to two of the world's most powerful supercomputers: Fugaku at Riken and Miyabi-G, operated by the University of Tokyo and the University of Tsukuba.
