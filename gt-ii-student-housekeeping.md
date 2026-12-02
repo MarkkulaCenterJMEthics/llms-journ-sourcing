@@ -2807,6 +2807,14 @@ Miliband rows -- no fix applied there, just a documented no-change call).]
   Tuesday that was arranged by the White House said U.S." (the outlet's
   channel, v62 item 33; span ran into the statement). `198` r3 "a 38-page
   highly technical study from 2010" kept (user: scope).
+- **Item 67 (SS validity), 2026-12-01.** `210` r4 removed ("However, while
+  the Trump administration ad features the president in almost every
+  frame... none of the advertising from three prior administrations the
+  White House called similar featured any partisan messaging...") -- mostly
+  the reporter's comparison across ads (user); rows renumbered. Kept: `210`
+  r8 (reporter's framing leading into the ad's content), `157` "More hawkish
+  voices in Washington..." (user: the specificity comes from people/orgs
+  articulating it), `122-SZ` per-candidate rows.
 
 ### AV
 
@@ -5586,6 +5594,14 @@ Miliband rows -- no fix applied there, just a documented no-change call).]
   (Named Organization, EPA) -- the reporter describing a service, not an
   attributed statement (user). Was the last row; no renumbering. In the
   restore log.
+- **Item 67 (SS validity), 2026-12-01.** `167` r2 removed ("There's a theory
+  circulating on social media that “the New Orleans collective is passing
+  the same $20 around all the time.”" -- a theory, not people, is credited);
+  rows renumbered. Kept: `116` Interior Department "...citing an “urgency”
+  exemption" (the agencies' stated reason), `172` "Data suggests that nearly
+  99%..." (user: catch vague attributions as SS, flag downstream), `186`
+  Puma "Betty was still sleeping, he said.", `174` "From the Browns’
+  perspective...", `122-SJ_Climate.csv` per-candidate rows.
 
 ### GT-I update
 
@@ -6246,6 +6262,9 @@ Changes to the GT-I files (`benchmarking/GT data/GT-2026/`, stories 1-43) from P
   out." -> "three people familiar with the attempt to push Mr. Altman out"
   (attribution words dropped). Unchanged: 32 r5 (one person, Unnamed
   Person); 36 r3 (Anonymous Source, own disclosure).
+- **Item 67 (SS validity), GT-I, 2026-12-01.** Kept: 11 Steven Scott "He
+  sees the two-year wait period as...", 30 r3 "Over the course of 193 pages,
+  the report offers..." (the document's content).
 
 ### Checklist — Category 2 findings, to resolve during the normal Phase
 2.5 (Named Organization) pass on these specific files, not forgotten in
