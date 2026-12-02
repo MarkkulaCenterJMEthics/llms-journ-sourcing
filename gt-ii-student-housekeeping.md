@@ -2798,6 +2798,15 @@ Miliband rows -- no fix applied there, just a documented no-change call).]
   Stanford Institute for Economic Policy Research r7 SJ blank -> "an
   analysis by the Stanford Institute for Economic Policy Research performed
   for KQED".
+- **SJ sweep (item 58) B scans, 2026-12-01.** SJ -> blank (restore log):
+  `105` Tona Southards Naranjo r33 "she viewed her son Jon's body after he
+  died in prison" (her own account, v62 item 35); `105` lawsuit r29 "lawsuit
+  filed in April" (genre + date); `203` HHS r10 "report by the US Department
+  of Health and Human Services released earlier this year" (genre, producer,
+  date); `181` r25 "who briefed reporters during a conference call late
+  Tuesday that was arranged by the White House said U.S." (the outlet's
+  channel, v62 item 33; span ran into the statement). `198` r3 "a 38-page
+  highly technical study from 2010" kept (user: scope).
 
 ### AV
 
@@ -5570,6 +5579,13 @@ Miliband rows -- no fix applied there, just a documented no-change call).]
   `189` IMF r24 "the 2020 International Monetary Fund’s debt sustainability
   analysis on Cameroon"; `174` Center for Public Integrity r3 "a Center for
   Public Integrity analysis of recently released SBA data".
+- **Row removed (not a Sourced Statement), 2026-12-01.**
+  `68-Georgia_Wildfires_Spreading.csv` r12 "The AirNow website and app, run
+  by the Environmental Protection Agency, offers fire and smoke maps that
+  are informed by data from portable sensors that track smoke plumes."
+  (Named Organization, EPA) -- the reporter describing a service, not an
+  attributed statement (user). Was the last row; no renumbering. In the
+  restore log.
 
 ### GT-I update
 
