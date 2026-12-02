@@ -2790,6 +2790,10 @@ Miliband rows -- no fix applied there, just a documented no-change call).]
   r14, 113 r18, 108-AV r4) keep it.
 - **Form fix, 2026-12-01.** `181` r9 Sourced Statement: leading space
   removed.
+- **SJ sweep (item 58) B sample, 2026-12-01.** `164` Smithsonian r10 SJ "a
+  term chart on the Smithsonian website." -> blank (a public website is a
+  pathway, Note 22 / v62 item 33); `207` Mark Dixon r10 SJ trailing comma
+  dropped.
 
 ### AV
 
@@ -5550,6 +5554,10 @@ Miliband rows -- no fix applied there, just a documented no-change call).]
   r1, `174` r1, `185` r37, `54` r1, `82` r1, `170` r13. The 4 SJs whose ";"
   is the reporter's own (GT-I 13 r3, GT-I 3 r14, 113 r18, 108-AV r4) keep
   it.
+- **SJ sweep (item 58) B sample, 2026-12-01.** `50` r4 SJ "recent surveys by
+  Datum International and the Institute of Peruvian Studies" -> blank (genre
+  + who did it, item 36 pattern 4); `62` Jesus Rivas r24 SJ kept ("upon
+  learning of Mr. Burke's arrest, her father").
 
 ### GT-I update
 
@@ -6197,6 +6205,12 @@ Changes to the GT-I files (`benchmarking/GT data/GT-2026/`, stories 1-43) from P
   Multi-part SJs re-joined with " | " (each part unchanged): `2` r4, `11`
   r16, `11` r20, `31` r18, `13` r1. The 4 SJs whose ";" is the reporter's
   own (GT-I 13 r3, GT-I 3 r14, 113 r18, 108-AV r4) keep it.
+- **SJ sweep (item 58) B sample, GT-I, 2026-12-01.** 9 Ayesha Curry r7 SJ
+  "acknowledging she observes her own children’s learning styles and how
+  much she wants to support those without the same resources." -> blank (her
+  own account, v62 item 35). 4 United Airlines r5 SJ "The spokesperson
+  shared a corrected advisory" kept (borderline; user: don't split hairs).
+  33 DHS r9 held (org's own report as SJ -- decision pending).
 
 ### Checklist — Category 2 findings, to resolve during the normal Phase
 2.5 (Named Organization) pass on these specific files, not forgotten in
