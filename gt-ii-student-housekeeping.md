@@ -2846,6 +2846,27 @@ Miliband rows -- no fix applied there, just a documented no-change call).]
   material attribution to Iran, user); `201` State Department r8 whole (the
   official is talking about the deal -- "The deal has no end date, the
   official said" -- user; not split).
+- **Small typing items, 2026-12-01.** Added: `154` two Document rows (SD
+  "constitution"; user: constitutions are laws, so Documents), SS "South
+  Korea's constitution claims the entire peninsula as its own, and North
+  Korea’s newly amended constitution categorizes South Korea as a \"hostile
+  state.\"" (replicated, one per constitution); `201` Document (SD
+  "agreement") "Under a 1951 agreement with Denmark, the United States
+  government has broad power to install and maintain military equipment,
+  facilities and personnel on the island, the world's largest.";
+  `74-San_Ramon_Pride.csv` Document (SD "law") "Per state law, the San Ramon
+  councilmembers did not respond to any of the comments from the public, as
+  they are unable to discuss items that are not on the meeting agenda.";
+  `55-Chicago_Pentagon.csv` Named Organization / Southside Together "In late
+  2025, residents organizing under the name Southside Together gathered
+  signatures for a referendum that would have asked voters in three
+  precincts whether city and state officials should pause work on the campus
+  until concerns... were addressed." (petition test: the organizers wrote
+  the question). Removed (item 16 kind 5, refusal/silence toward others with
+  no speech): `177` CDU "The CDU and all other mainstream parties have
+  refused to be in coalition with the AfD in a government..."; `209` Overton
+  "Overton repeatedly declined to say Trump had been wrong on health
+  matters." Rows renumbered; removals in the restore log.
 
 ### AV
 
@@ -5652,6 +5673,21 @@ Miliband rows -- no fix applied there, just a documented no-change call).]
   together." -- narrated circumstance; SS now his estimate); `72` Moreno r18
   ("Community organizations have been monitoring construction since fall
   2025 and reporting findings to the IEPA.").
+- **Small typing items, 2026-12-01.** Added: `114` Document (SD "law")
+  "Under the law, doctors who provide those treatments to minors could lose
+  their licenses and be sued by patients or their parents.";
+  `74-AV_San_Ramon_Pride.csv` Document (SD "law") "Per state law, the San
+  Ramon councilmembers did not respond..." (as SZ); `55-Pentagon_Lab.csv`
+  Named Organization / Southside Together (as SZ); `174` Named Organization
+  / PayPal "PayPal declined to comment on the matter, saying it could not
+  speak about individual customer accounts." (item 16 kind 3: the reason is
+  given as speech). `113` Verisk r6 split by pathway (item 59): r6 "In a
+  written response to the Chronicle's questions, Verisk said..." (keeps the
+  SJ), new r7 "In a separate interview, Verisk executives said homeowners
+  are ultimately responsible for choosing how much coverage to buy." `173`
+  Prody Hazarika SD "resident" -> "Mountain View resident" (item 70; as
+  written). Kept: `82` Thornton Title "Influencer" (item 61). Rows
+  renumbered.
 
 ### GT-I update
 
@@ -6321,6 +6357,10 @@ Changes to the GT-I files (`benchmarking/GT data/GT-2026/`, stories 1-43) from P
   attributed rows; rows renumbered; all in the restore log.
   Steven Scott's SJ (its home row was the removed one) moved to his
   remaining row ("“You can’t harm society by voting,” he said...").
+- **Small typing items, GT-I, 2026-12-01.** 30: added Document (SD "law")
+  "Under state public records law, preliminary drafts must be released if
+  they are retained in the ordinary course of business, as this one has
+  been." (also r28's SJ, allowed by v62 item 35). Rows renumbered.
 
 ### Checklist — Category 2 findings, to resolve during the normal Phase
 2.5 (Named Organization) pass on these specific files, not forgotten in
