@@ -2815,6 +2815,16 @@ Miliband rows -- no fix applied there, just a documented no-change call).]
   r8 (reporter's framing leading into the ad's content), `157` "More hawkish
   voices in Washington..." (user: the specificity comes from people/orgs
   articulating it), `122-SZ` per-candidate rows.
+- **SS boundary: person + mental-state verb only -> removed (v62 item 21
+  revised), 2026-12-01.** `103` Graham Jones r38 "Jones, a longtime
+  trailrunner, is excited that his family will continu..."; `105` Robert
+  Hockley r7 "His first sight of the cotton field was something he felt in
+  his chest..."; `105` Robert Hockley r10 "That’s how he learned that heat
+  could be a punishment...."; `105` Robert Hockley r38 "Hockley suspects
+  that the lack of air conditioning was never an oversi..."; `194` Sergiu
+  Pașca r9 "The cells are among the first to die in frontotemporal dementia,
+  a rar...". Each person keeps other attributed rows; rows renumbered; all
+  in the restore log.
 
 ### AV
 
@@ -5602,6 +5612,16 @@ Miliband rows -- no fix applied there, just a documented no-change call).]
   99%..." (user: catch vague attributions as SS, flag downstream), `186`
   Puma "Betty was still sleeping, he said.", `174` "From the Browns’
   perspective...", `122-SJ_Climate.csv` per-candidate rows.
+- **SS boundary: person + mental-state verb only -> removed (v62 item 21
+  revised), 2026-12-01.** `173` Prody Hazarika r5 "Mountain View resident
+  Prody Hazarika supports Measure C, because he t..."; `173` Prody Hazarika
+  r7 "Hazarika believes that Measure C gives homeowners a voice...."; `174`
+  Katie Brown r47 "If Congress restarts the PPP, Katie Brown thinks they
+  would try again ..."; `188` Jasmine Rose Jones r4 "She heard similar fears
+  from other trans women serving with her...."; `190` Bryan Slaton r19
+  "Among the avenues under consideration, Slaton wants to require drag
+  qu...". Each person keeps other attributed rows; rows renumbered; all in
+  the restore log.
 
 ### GT-I update
 
@@ -6265,6 +6285,12 @@ Changes to the GT-I files (`benchmarking/GT data/GT-2026/`, stories 1-43) from P
 - **Item 67 (SS validity), GT-I, 2026-12-01.** Kept: 11 Steven Scott "He
   sees the two-year wait period as...", 30 r3 "Over the course of 193 pages,
   the report offers..." (the document's content).
+- **SS boundary: person + mental-state verb only -> removed (v62 item 21
+  revised), 2026-12-01.** `11` Steven Scott r20 "He sees the two-year wait
+  period as one link in a long chain of barrie...". Each person keeps other
+  attributed rows; rows renumbered; all in the restore log.
+  Steven Scott's SJ (its home row was the removed one) moved to his
+  remaining row ("“You can’t harm society by voting,” he said...").
 
 ### Checklist — Category 2 findings, to resolve during the normal Phase
 2.5 (Named Organization) pass on these specific files, not forgotten in
