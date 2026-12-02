@@ -2877,6 +2877,10 @@ Miliband rows -- no fix applied there, just a documented no-change call).]
   disclosure of a withheld detail, not a Sourced Statement).
 - **Final checks, 2026-12-01.** `181` 4 Sourced Statements had a stray
   leading/trailing space or line break; stripped.
+- **154 constitution rows named, 2026-12-01.** r13 Name of Source blank ->
+  "South Korea's constitution"; r14 blank -> "North Korea's constitution"
+  (the two replicated Document rows were otherwise identical; a constitution
+  is named by its country).
 
 ### AV
 
