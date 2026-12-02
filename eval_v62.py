@@ -1922,6 +1922,8 @@ def build_parser():
                         help="token F1 at or above which two SJ parts match (default %(default)s)")
     parser.add_argument("--sj-margin", type=int, default=1,
                         help="named sources: statements of slack before an SJ counts as misplaced")
+    parser.add_argument("--parked", default="benchmarking/GT data/parked-not-defined-rows.csv",
+                        help="parked GT rows (item 75): paired but never scored, reported separately")
     parser.add_argument("--no-legacy", action="store_true",
                         help="skip the legacy table (pre-v62 matching and Name/Title rules)")
     parser.add_argument("--tag", default="", help="suffix for the output filenames")
@@ -1941,6 +1943,7 @@ V62_TABLE = [  # (column, label, kind) -- kind "pct" or "n"
     ("SJ_Source_Pass", "SJ source", "pct"), ("SJ_Placement_Pass", "SJ placed", "pct"),
     ("SJ_Source_Precision_Pass", "SJ prec", "pct"), ("SJ_Unnamed_Precision_Pass", "SJ prec unn", "pct"),
     ("Found_Untyped_Rows", "Untyped", "n"), ("SJ_Copies", "SJ copies", "n"),
+    ("Parked_Found", "Parked found", "n"),
 ]
 LEGACY_TABLE = [("Statement_Match_Rate", "Stmt recall"), ("LLMStatement_Match_Precison", "Stmt prec"),
                 ("Type_Match_Rate", "Type"), ("Name_Match_Rate", "Name"), ("Title_Match_Rate", "Title")]
@@ -1968,6 +1971,7 @@ def main():
     import v62_scoring as v62
     v62._semantic = semantic_match  # soft SD reuses the MiniLM model already loaded here
 
+    parked = v62.load_parked(args.parked)
     pattern = re.compile(args.pred_regex)
     preds = []
     for path in sorted(glob.glob(args.pred_glob)):
@@ -1994,7 +1998,7 @@ def main():
             print("  story %d: expected 1 ground-truth file, found %d -- skipped" % (story, n_hits))
             continue
         gt, out = v62.load(gt_file, "gt"), v62.load(path, "model")
-        c, unt, detail, p = v62.score_story(gt, out)
+        c, unt, detail, p = v62.score_story(gt, out, parked.get(story, ()))
         counts[model] += c
         untyped[model] += unt
         gt_df, llm_df, result_df = v62.sj_frames(gt, out, p)

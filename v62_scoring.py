@@ -119,6 +119,27 @@ def load(path, side):
     return rows
 
 
+def load_parked(path):
+    """{story: [row]} from benchmarking/GT data/parked-not-defined-rows.csv. Parked rows
+    take part in the pairing but are never scored (dev-doc item 75)."""
+    import os
+    out = defaultdict(list)
+    if not path or not os.path.exists(path):
+        return out
+    with open(path, encoding="utf-8-sig", newline="") as f:
+        for d in csv.DictReader(f):
+            m = re.match(r"(\d+)-", d.get("file", ""))
+            if not m:
+                continue
+            row = {k: ("" if str(d.get(col, "")).strip().lower() in NULLISH else str(d.get(col, "")).strip())
+                   for col, k in GT_COLUMNS.items() if col in d}
+            row = {k: row.get(k, "") for k in FIELDS}
+            row["No"] = d.get("original_row_no", "")
+            row["parked"] = True
+            out[int(m.group(1))].append(row)
+    return out
+
+
 # ---------------------------------------------------------------- Type of Source
 
 CANON = ["Named Person", "Named Organization", "Document", "Anonymous Source",
@@ -393,17 +414,42 @@ def sj_frames(gt, model, p):
     return gt_df, llm_df, result_df
 
 
-def score_story(gt, model):
-    """Counts for one (story, model) and one detail record per GT row and per unpaired model row."""
-    p = pair(gt, model)
+def score_story(gt, model, parked=()):
+    """Counts for one (story, model) and one detail record per GT row and per unpaired model row.
+    `parked` rows (item 75) join the pairing as unscored GT rows: a model row paired to one
+    is reported (found, and how it was typed) but counts toward no score."""
+    n_gt = len(gt)
+    extra = []
+    for k, r in enumerate(parked):
+        r = dict(r, i=n_gt + k, Sents=sentences(r["SS"]))
+        r["TypeCanon"], r["TypeBucket"] = r["Type"], "Parked"
+        extra.append(r)
+    p = pair(gt + extra, model)
     c = Counter()
+    parked_model = set()
+    for r in extra:
+        j = p.model_for(r["i"])
+        c["parked_rows"] += 1
+        if j is not None:
+            parked_model.add(j)
+            c["parked_found"] += 1
+            m = model[j]
+            c["parked_typed_" + (m["TypeBucket"] or m["TypeCanon"])] += 1
+    for j, i in p.split.items():
+        if i >= n_gt:
+            parked_model.add(j)
+    for i, j in list(p.primary.items()) + list(p.merged.items()):
+        if i >= n_gt:
+            parked_model.add(j)
+    scored_model = [m for m in model if m["i"] not in parked_model]
     untyped_by_gt = Counter()
     detail = []
-    c["gt_rows"], c["model_rows"] = len(gt), len(model)
+    c["gt_rows"], c["model_rows"] = len(gt), len(scored_model)
     c["gt_found"] = sum(p.gt_found(g["i"]) for g in gt)
-    c["model_paired"] = sum(p.model_paired(m["i"]) for m in model)
-    c["gt_merged"], c["model_split"] = len(p.merged), len(p.split)
-    for m in model:
+    c["model_paired"] = sum(p.model_paired(m["i"]) for m in scored_model)
+    c["gt_merged"] = sum(1 for i in p.merged if i < n_gt)
+    c["model_split"] = sum(1 for j in p.split if j not in parked_model)
+    for m in scored_model:
         if m["TypeBucket"]:
             c["bucket_" + m["TypeBucket"]] += 1
     for g in gt:
@@ -481,6 +527,15 @@ def score_story(gt, model):
             for part in {norm(x).strip(" .,") for x in m["SJ"].split("|") if norm(x) not in NULLISH}:
                 parts_by_source[(m["TypeCanon"], norm(m["Name"]))][part] += 1
     c["sj_copies"] = sum(n - 1 for cnt in parts_by_source.values() for n in cnt.values() if n > 1)
+    for r in extra:
+        j = p.model_for(r["i"])
+        rec = {"gt_row": r.get("No"), "gt_ss": r["SS"], "gt_type": r["Type"], "gt_sd": r["SD"], "how": "parked (not scored)",
+               "found": j is not None}
+        if j is not None:
+            m = model[j]
+            rec.update(model_row=j + 1, model_ss=m["SS"], model_type=m["Type"], model_name=m["Name"],
+                       model_title=m["Title"], model_sd=m["SD"], model_sj=m["SJ"])
+        detail.append(rec)
     for m in model:
         if not p.model_paired(m["i"]):
             detail.append({"found": None, "how": "model only", "model_row": m["i"] + 1, "model_ss": m["SS"],
@@ -515,4 +570,8 @@ def rates(c):
         "SD_Soft_Precision": d("sd_model_soft_prec_sum", "sd_model_n"),
         "SD_Added_When_Absent": d("sd_added", "sd_absent_n"),
         "SJ_Copies": c["sj_copies"],
+        "Parked_Rows": c["parked_rows"],
+        "Parked_Found": c["parked_found"],
+        "Parked_Typed": "; ".join("%s %d" % (k[len("parked_typed_"):], v) for k, v in sorted(c.items())
+                                  if k.startswith("parked_typed_")),
     }
