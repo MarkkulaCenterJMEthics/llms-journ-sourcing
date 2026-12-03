@@ -508,7 +508,7 @@ def request_body(model: str, messages: list, max_tokens: int = MAX_TOKENS) -> di
     return body
 
 
-def call(api_key: str, model: str, messages: list, max_tokens: int = MAX_TOKENS) -> tuple:
+def call(api_key: str, model: str, messages: list, max_tokens: int = MAX_TOKENS, label: str = "") -> tuple:
     """POST to OpenRouter with retries. Returns (text, usage, seconds, meta),
     meta = finish_reason and the model/provider OpenRouter actually served."""
     headers = {"Authorization": f"Bearer {api_key}", "Content-Type": "application/json"}
@@ -533,7 +533,7 @@ def call(api_key: str, model: str, messages: list, max_tokens: int = MAX_TOKENS)
             return text, data.get("usage") or {}, time.time() - t0, meta
         except Exception as e:  # noqa: BLE001 -- any failure is retried, then reported
             last = e
-            print(f"    attempt {attempt} failed: {e}", flush=True)
+            print(f"    {label + ' ' if label else ''}attempt {attempt}/{MAX_ATTEMPTS} failed: {e}", flush=True)
             if "402" in str(e):  # out of credit: retrying won't help
                 break
             if attempt < MAX_ATTEMPTS:
@@ -618,7 +618,7 @@ def run_one(api_key: str, cfg: argparse.Namespace, tag: str, run: int, art: Arti
            "max_tokens": max_tokens, "reasoning_effort": REASONING_EFFORT, "seed": SEED, "body_chars": len(article_body(read(art.path)))}
     try:
         text, usage, secs, meta = call(api_key, MODELS[tag], build_messages(cfg.prompts, art.path, cfg.few_shot_bank, MODELS[tag]),
-                                       max_tokens)
+                                       max_tokens, who)
     except RuntimeError as e:
         print(f"  {who} FAILED: {e}", flush=True)
         log_usage(cfg.out_root, {**rec, "status": "FAILED", "error": str(e)[:200]})
