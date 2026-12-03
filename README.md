@@ -39,6 +39,7 @@ python -c "import nltk; nltk.download('punkt_tab')"
 | `benchmarking/GT data/story-tags.csv` | Tags per story (genre, solidarity_initiative, locality, ...) for score breakouts. |
 | `benchmarking/GT data/variance-subset.csv` | The 32 stories (~20% of GT rows, stratified) re-run as runs 2 and 3 to measure run-to-run variation. |
 | `BENCHMARK_RUN_v62.md` | The benchmark run: sequence, budgets, checks, hand-back, and a prompt for running it from Claude Code. |
+| `run_status.py` | Live status of a run from `usage_log.csv` (stories done per model and run, failures, spend). `--watch 10 --push` pushes `STATUS.md` to the branch `run-status` every 10 minutes without touching the working tree; check it with `git fetch -q origin run-status && git show origin/run-status:STATUS.md`. |
 | `development-of-v59.md` | Full decision log of the GT migration and prompt design (items 1-80). Item 80 is the launch punchlist. |
 | `prompt-revision-list.md` | Every prompt rule decided during the migration; "Prospective (v62)" lists items 1-41. |
 

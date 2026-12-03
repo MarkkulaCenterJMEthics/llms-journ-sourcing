@@ -31,6 +31,14 @@ The `--budget` values are hard caps per command (all models in that command toge
 VAR=$(tail -n +2 "benchmarking/GT data/variance-subset.csv" | tr '\n' ' ')
 ```
 
+**Live status** -- start this first, in a second terminal (or in the background), and leave it running for the whole run. Every 10 minutes it pushes a one-file `STATUS.md` (stories done per model and run, failures, spend) to the branch `run-status`; it never touches your working files or the `v59` branch:
+
+```bash
+python run_status.py --watch 10 --push
+```
+
+Anyone can check it with `git fetch -q origin run-status && git show origin/run-status:STATUS.md` (or open the `run-status` branch on GitHub). `python run_status.py` alone prints the status once.
+
 **Run 1 -- small tier**
 
 ```bash
@@ -66,4 +74,4 @@ python eval_v62.py --pred-glob "llm_results/v62_benchmark/run1/story*_v62.csv" -
 
 After `git pull` and the setup above, start Claude Code in the repo and give it this prompt:
 
-> Read README.md ("The v62 pipeline") and BENCHMARK_RUN_v62.md in this repo. Then run the v62 benchmark exactly as BENCHMARK_RUN_v62.md section (a) lays out: run 1 (commands 1a, 1b, 1c), then run 2 (2a, 2b, 2c), one command at a time, each in the background so you're notified when it finishes. Don't modify any code, prompts, GT files or the story texts. After each command, read llm_results/v62_benchmark/usage_log.csv and tell me: calls by status, spend so far, and any row_issues files; re-run the same command for FAILED/NO_ROWS/TRUNCATED as the doc says (at most 3 times per story), and stop and ask me before raising any --budget or if anything doesn't match the doc. When everything is done, give me the hand-back summary from the doc: spend per tier, stories that kept failing, row-issue counts per model, and anything unusual you saw in the log.
+> Read README.md ("The v62 pipeline") and BENCHMARK_RUN_v62.md in this repo. First start the live status watcher in the background (`python run_status.py --watch 10 --push`) and leave it running until the whole run is finished. Then run the v62 benchmark exactly as BENCHMARK_RUN_v62.md section (a) lays out: run 1 (commands 1a, 1b, 1c), then run 2 (2a, 2b, 2c), one command at a time, each in the background so you're notified when it finishes. Don't modify any code, prompts, GT files or the story texts. After each command, read llm_results/v62_benchmark/usage_log.csv and tell me: calls by status, spend so far, and any row_issues files; re-run the same command for FAILED/NO_ROWS/TRUNCATED as the doc says (at most 3 times per story), and stop and ask me before raising any --budget or if anything doesn't match the doc. When everything is done, give me the hand-back summary from the doc: spend per tier, stories that kept failing, row-issue counts per model, and anything unusual you saw in the log.
