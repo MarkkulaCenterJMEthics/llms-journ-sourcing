@@ -12,7 +12,7 @@ into a benchmark copy that replaces SZ's copy in GT-II; SZ's original is then ke
 here too (same file name as in GT-II), so both coders' copies stay unchanged for
 ICR. Every decision, with its class (technical miss / interpretive / rule gap /
 shared error) and reason, is in `adjudication-log.csv`. Done: 52, 55, 76, 98, 109,
-125 (batch 1).
+125 (batch 1); 70/67, 61, 94, 112 (batch 2).
 
 | Story | AV copy (here) | SZ copy (GT-II) |
 |---|---|---|

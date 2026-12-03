@@ -2909,6 +2909,18 @@ Miliband rows -- no fix applied there, just a documented no-change call).]
   Cook SJs (AV's), new Trump row (AV's), Ortberg Title "former CEO at
   aerospace manufacturer Rockwell Collins; CEO of Boeing" and SJ with both
   coders' parts joined by " | ". 109 and 125: SZ's copy kept as is.
+- **Dual-pair adjudication, batch 2, 2026-12-03 (70/67, 61, 94, 112).**
+  Adjudicated copies in GT-II; SZ's originals and AV's copies in
+  `inter_coder_reliability/2026/`; decisions in `adjudication-log.csv`.
+  `61`: new rows -- scientists (p2), Document "research" (all of p4),
+  scientists (p11 "However, a major weakening is now expected by
+  scientists..."); Rahmstorf SJ "who has studied the Amoc for 35 years"; p12
+  research row SS gains "The new research, published in the journal Science
+  Advances, explored four different ways...", SJ now "published in the
+  journal Science Advances". `94`: Bolton r7 SS without the lead "It's for
+  all those reasons that Bolton saw...". `112`: Kornfeld r3, r4 and Fitter
+  r15 SJs (AV's); CDC r9 SS without "US officials have said...", which is a
+  new Named Organization "US" row (r8). `70`: SZ's copy kept.
 
 ### AV
 

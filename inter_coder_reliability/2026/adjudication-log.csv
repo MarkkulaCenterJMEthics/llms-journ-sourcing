@@ -16,3 +16,20 @@ date,batch,story,item,kind,sz_row,av_row,field,decision,class,reason
 2026-12-03,1,98,98.3,field,5,6,Title,AV ('former CEO at aerospace manufacturer Rockwell Collins; CEO of Boeing'),technical miss (SZ),"v62 keeps every title the reporter gives, with 'former' (C1 rules 3, 6)"
 2026-12-03,1,98,98.3,field,5,6,SJ,"both, joined with ' | '",interpretive,each coder caught one justification
 2026-12-03,1,98,98.4,row,,4,row,AV (add Trump row),interpretive,'insisting' is a speech verb tying Trump to a stated position
+2026-12-03,2,70,70.1,field,1,1,Type/Name/Title/SD/SS,"SZ (Document 'Save Willy Act', second sentence only)",interpretive,the bill's content is a Document (item 39); the lead about Liccardo introducing it is the reporter's account (Note 12f)
+2026-12-03,2,70,70.2,field,11,11,SJ,SZ,interpretive,"the phrase adds the agency they work at, which the Title (credentialing word only, Note 8) does not carry"
+2026-12-03,2,70,70.3,row,12,,row,SZ (keep Document row),interpretive,"the bill's content, consistent with 70.1"
+2026-12-03,2,61,61.1,field,5,7,SJ,new value 'who has studied the Amoc for 35 years',"technical (span, both)","the full clause as written, as for Johnson in 55"
+2026-12-03,2,61,61.2,field,6,9,SS/SJ,AV's SS; SJ = 'published in the journal Science Advances',technical,"the lead sentence is the research's own content (Note 12f), so it cannot also be SJ (Note 23c)"
+2026-12-03,2,61,61.3,row,,2,row,AV (add),interpretive,"a specific finding credited to scientists, an expert group (Note 11a)"
+2026-12-03,2,61,61.4,row,,3,row,"new Document row (SD 'research'), all of p4",shared error,'they' is the research team; matches p12's Document row (B6)
+2026-12-03,2,61,61.5,row,,8,row,"AV (add), SS from 'However'",technical miss (SZ),'expected by scientists' is an expert group's assessment (Note 11a)
+2026-12-03,2,94,94.1,field,1,1,SS,SZ (keep 'remembers' sentence),technical miss (AV),'remembers' is a recounting verb (v62 Note 11a)
+2026-12-03,2,94,94.2,field,3,3,SJ,SZ,technical miss (AV),the reporter frames why her view matters
+2026-12-03,2,94,94.3,field,6,7,SS,SZ (keep 'As Williams pointed out...'),interpretive,Bolton is primary; Williams's agreement is nested (Note 12e; user 2026-11-19)
+2026-12-03,2,94,94.4,field,7,8,SS,AV (lead out),interpretive,"reporter's framing tied to Bolton only by 'saw' (Notes 11a, 12f)"
+2026-12-03,2,112,112.1,field,3,3,SJ,AV,technical miss (SZ),"his own situation, the reason he is speaking"
+2026-12-03,2,112,112.2,field,4,4,SJ,AV,technical miss (SZ),local: his quarantine
+2026-12-03,2,112,112.3,field,8,9,SS,AV's SS + new Named Organization 'US' row for the first sentence,shared error,'US officials have said' is a separate attribution (Note 8)
+2026-12-03,2,112,112.4,field,11,12,SJ,SZ (blank),interpretive,context about other countries does not involve the source (Example 6a)
+2026-12-03,2,112,112.5,field,14,15,SJ,AV,technical miss (SZ),the CDC's monitoring work; he is its incident manager (D5)
