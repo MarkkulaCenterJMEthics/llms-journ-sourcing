@@ -716,13 +716,15 @@ def parse_args() -> argparse.Namespace:
     ap.add_argument("--reserve", type=float, default=None,
                     help="worst-case cost of one call; no call starts unless spent + reserve <= budget")
     ap.add_argument("--dry-run", action="store_true", help="check inputs and print payload sizes; no API calls")
+    ap.add_argument("--missing", action="store_true",
+                    help="print how many model x story x run CSVs of this selection don't exist yet (MISSING n); no API calls")
     cfg = ap.parse_args()
     if cfg.models and cfg.tier:
         ap.error("use --models or --tier, not both")
     cfg.models = cfg.models or (sorted(MODEL_TIERS[cfg.tier]) if cfg.tier else sorted(MODELS))
     if cfg.reserve is None:  # worst-case cost of one call: $0.50, or $1.50 when a flagship model is in the run
         cfg.reserve = 1.50 if set(cfg.models) & set(MODEL_TIERS["flagship"]) else 0.50
-    if not cfg.dry_run and cfg.budget is None:
+    if not (cfg.dry_run or cfg.missing) and cfg.budget is None:
         ap.error("--budget is required unless --dry-run")
     if not PROMPT_VERSION_RE.match(cfg.prompt_version):
         ap.error(f"--prompt-version must look like v61 or v60sj, got {cfg.prompt_version!r}")
@@ -743,8 +745,16 @@ def main() -> None:
         cfg.few_shot_bank = load_few_shot(cfg.few_shot, cfg.few_shot_empty) if cfg.few_shot else None
         articles = resolve_articles(cfg)
     except (FileNotFoundError, ValueError) as e:
+        if cfg.missing and "no articles left" in str(e):  # an empty stage (e.g. no long stories selected)
+            print("MISSING 0")
+            return
         sys.exit(f"error: {e}")
     print(describe_setup(cfg), flush=True)
+    if cfg.missing:
+        n = sum(not os.path.exists(os.path.join(cfg.out_root, f"run{run}", f"{a.label}_{tag}_{cfg.prompts.version}.csv"))
+                for tag in cfg.models for run in cfg.runs for a in articles if f"{tag}:{a.story}" not in cfg.skip)
+        print(f"MISSING {n}")
+        return
     if cfg.dry_run:
         dry_run(cfg, articles)
         return
