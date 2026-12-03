@@ -23,8 +23,8 @@ python -c "import nltk; nltk.download('punkt_tab')"
 # v62 benchmark (current) -- full reference in README.md
 python run_v62.py --stories 54 58 --dry-run                               # check prompts/inputs, no API calls
 python run_v62.py --stories 54 58 --models sonnet-5-5 --budget 2          # small run
-python run_v62.py --all --max-chars 15000 --order shortest --budget 60    # benchmark stage 1 (151 shorter stories, 32k output)
-python run_v62.py --all --min-chars 15001 --max-tokens 64000 --budget 40  # benchmark stage 2 (14 long stories)
+python run_v62.py --tier small --all --max-chars 15000 --order shortest --budget 30   # benchmark: see BENCHMARK_RUN_v62.md
+python run_v62.py --tier small --all --min-chars 15001 --budget 15                    # (then --tier flagship; variance runs)
 python eval_v62.py --pred-glob "llm_results/v62_benchmark/run1/story*_v62.csv"
 # run_v62.py reads OPENROUTER_API_KEY from .env or the environment; prompts new_prompts/*_v62*, changelog new_prompts/v62-changelog.md
 

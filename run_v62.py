@@ -58,7 +58,7 @@ Prompt handling
 
 Request settings (every model): temperature 0.0, max_tokens 32000,
   reasoning {"exclude": true} (hides reasoning text; does NOT disable reasoning),
-  usage {"include": true}. Up to 3 attempts per call.
+  usage {"include": true}, seed 62, reasoning effort medium. Up to 5 attempts per call.
 
 API key: a line OPENROUTER_API_KEY=sk-or-... in .env next to this file
   (llms-journ-sourcing/.env, already in .gitignore). An exported
@@ -155,22 +155,64 @@ DEFAULT_TEXT_DIR = os.path.join(HERE, "extracted_articles_boilerplate")
 ENV_FILE = os.path.join(HERE, ".env")
 OPENROUTER_URL = "https://openrouter.ai/api/v1/chat/completions"
 
-MODELS = {
-    "sonnet-5-5": "anthropic/claude-sonnet-5.5",
-    "gpt-6-1-sol": "openai/gpt-6.1-sol",
-    "gemini-3-1-pro": "google/gemini-3.1-pro-preview",
-    "qwen3-7-max": "qwen/qwen3.7-max",
+# Benchmark models (dev-doc item 80, A6, user 2026-12-02): two tiers, one model per
+# provider in each. --tier picks a tier; --models picks tags.
+MODEL_TIERS = {
+    "small": {
+        "haiku-5-5": "anthropic/claude-haiku-5.5",
+        "gpt-6-luna": "openai/gpt-6-luna",
+        "gemini-3-8-flash": "google/gemini-3.8-flash",
+        "qwen3-8-flash": "qwen/qwen3.8-flash",
+        "deepseek-v4-1-flash": "deepseek/deepseek-v4.1-flash",
+    },
+    "flagship": {
+        "sonnet-5-5": "anthropic/claude-sonnet-5.5",
+        "gpt-6-1-sol": "openai/gpt-6.1-sol",
+        "gemini-4-hydrogen": "google/gemini-4-hydrogen",
+        "qwen4-max": "qwen/qwen4-max",
+        "deepseek-v4-pro": "deepseek/deepseek-v4-pro",
+    },
 }
-TEMPERATURE = 0.0
+MODELS = {tag: mid for tier in MODEL_TIERS.values() for tag, mid in tier.items()}
+# Prompt caching (2026-12-02): the system prompt and the fixed user prompt (~25k of ~32k
+# input tokens) are the same on every call. OpenAI, Gemini and DeepSeek cache a repeated
+# prefix automatically; Anthropic caches only at explicit cache_control breakpoints, and
+# Qwen4 Max lists an explicit cache-write price -- so those get breakpoints. Cached tokens
+# are logged per call (usage_log.csv: cached_tokens).
+EXPLICIT_CACHE_PREFIXES = ("anthropic/", "qwen/qwen4-max", "google/")
+# Open-weights models are served by many hosts at different precisions (some fp4); a host
+# switch also breaks the cache. Pin each to one host, no fallback (2026-12-02 cache check).
+# The served provider is logged on every call.
+PROVIDER_PIN = {
+    "deepseek/deepseek-v4.1-flash": {"order": ["DeepInfra"], "allow_fallbacks": False, "quantizations": ["fp8"]},
+    "deepseek/deepseek-v4-pro": {"order": ["DeepInfra"], "allow_fallbacks": False, "quantizations": ["fp8"]},
+    "qwen/qwen3.8-flash": {"order": ["Alibaba"], "allow_fallbacks": False},
+    "qwen/qwen4-max": {"order": ["Alibaba"], "allow_fallbacks": False},
+    # Gemini: same model on either Google host, but a switch breaks the cache -- prefer AI Studio
+    "google/gemini-3.8-flash": {"order": ["Google AI Studio"], "allow_fallbacks": True},
+    "google/gemini-4-hydrogen": {"order": ["Google AI Studio"], "allow_fallbacks": True},
+}
+# Output cap per model: you pay only for tokens produced, so each model gets its own
+# maximum (reasoning can use 25k+ tokens even on a short story). Gemini 3.8 Flash's hard cap is 65,536.
+MODEL_MAX_TOKENS = {"google/gemini-3.8-flash": 65536}
+DEFAULT_MODEL_MAX_TOKENS = 128000
+
+
+def model_max_tokens(model: str, override: int = None) -> int:
+    cap = next((v for k, v in MODEL_MAX_TOKENS.items() if model.startswith(k)), DEFAULT_MODEL_MAX_TOKENS)
+    return min(override, cap) if override else cap
+TEMPERATURE = 0.0          # ignored by models that don't take it (current Claude and GPT-6 models)
+REASONING_EFFORT = "medium"  # sent to every model; ignored by models without the setting (Qwen3.8 Flash)
+SEED = 62                  # best-effort repeatability where supported
 MAX_TOKENS = 32000
-MAX_ATTEMPTS = 3
+MAX_ATTEMPTS = 5   # with waits of 15, 30, 45, 60 s -- rides out short upstream timeouts (504s)
 REQUEST_TIMEOUT_S = 900
 
 HEADER = ["Sourced Statement", "Type of Source", "Name of Source",
           "Title of Source", "Source Descriptors", "Source Justification"]
 EMPTY_FIELD = {"null": "null", "blank": ""}
 LOG_FIELDS = ["ts", "model", "run", "story", "status", "rows", "issues", "finish_reason",
-              "prompt_tokens", "completion_tokens", "cost_usd", "seconds", "served_model",
+              "prompt_tokens", "cached_tokens", "completion_tokens", "reasoning_tokens", "reasoning_effort", "seed", "cost_usd", "seconds", "served_model",
               "provider", "system_sha", "user_sha", "max_tokens", "body_chars", "warnings", "error"]
 # Type of Source values the prompt allows: the six types + Unresolved (step 2).
 # Anything else is kept as written and listed in the row-issues file.
@@ -429,11 +471,19 @@ def load_few_shot(path: str, empty: str = "null") -> FewShot:
     return FewShot(path, len(single), len(full), empty, tuple(turns))
 
 
-def build_messages(prompts: Prompts, article_file: str, few_shot: FewShot = None) -> list:
+def build_messages(prompts: Prompts, article_file: str, few_shot: FewShot = None, model: str = "") -> list:
+    """System prompt, any few-shot turns, then the user prompt + article. For models that
+    cache only at explicit breakpoints, the system prompt and the fixed user-prompt text are
+    marked as cacheable blocks and the article follows as its own block (same text sent)."""
     examples = list(few_shot.messages) if few_shot else []
-    return ([{"role": "system", "content": prompts.system}]
-            + examples
-            + [{"role": "user", "content": prompts.user + "\n\nArticle:\n" + article_body(read(article_file))}])
+    fixed, article = prompts.user + "\n\nArticle:\n", article_body(read(article_file))
+    if model.startswith(EXPLICIT_CACHE_PREFIXES):
+        mark = {"cache_control": {"type": "ephemeral"}}
+        system = [{"type": "text", "text": prompts.system, **mark}]
+        user = [{"type": "text", "text": fixed, **mark}, {"type": "text", "text": article}]
+    else:
+        system, user = prompts.system, fixed + article
+    return [{"role": "system", "content": system}] + examples + [{"role": "user", "content": user}]
 
 
 def message_text(message: dict) -> str:
@@ -444,14 +494,18 @@ def message_text(message: dict) -> str:
 # ---------------------------------------------------------------- API
 
 def request_body(model: str, messages: list, max_tokens: int = MAX_TOKENS) -> dict:
-    return {
+    body = {
         "model": model,
         "messages": messages,
         "temperature": TEMPERATURE,
+        "seed": SEED,
         "max_tokens": max_tokens,
-        "reasoning": {"exclude": True},
+        "reasoning": {"exclude": True, "effort": REASONING_EFFORT},
         "usage": {"include": True},
     }
+    if model in PROVIDER_PIN:
+        body["provider"] = PROVIDER_PIN[model]
+    return body
 
 
 def call(api_key: str, model: str, messages: list, max_tokens: int = MAX_TOKENS) -> tuple:
@@ -482,7 +536,8 @@ def call(api_key: str, model: str, messages: list, max_tokens: int = MAX_TOKENS)
             print(f"    attempt {attempt} failed: {e}", flush=True)
             if "402" in str(e):  # out of credit: retrying won't help
                 break
-            time.sleep(5 * attempt)
+            if attempt < MAX_ATTEMPTS:
+                time.sleep(15 * attempt)
     raise RuntimeError(f"call failed: {last}")
 
 
@@ -557,12 +612,13 @@ def run_one(api_key: str, cfg: argparse.Namespace, tag: str, run: int, art: Arti
     if not budget.can_start():
         print(f"  {who} skipped: budget cap ${budget.cap:.2f} reached", flush=True)
         return
+    max_tokens = model_max_tokens(MODELS[tag], cfg.max_tokens)
     rec = {"ts": datetime.now(timezone.utc).isoformat(), "model": tag, "run": run, "story": art.story,
            "system_sha": short_hash(cfg.prompts.system), "user_sha": short_hash(cfg.prompts.user),
-           "max_tokens": cfg.max_tokens, "body_chars": len(article_body(read(art.path)))}
+           "max_tokens": max_tokens, "reasoning_effort": REASONING_EFFORT, "seed": SEED, "body_chars": len(article_body(read(art.path)))}
     try:
-        text, usage, secs, meta = call(api_key, MODELS[tag], build_messages(cfg.prompts, art.path, cfg.few_shot_bank),
-                                       cfg.max_tokens)
+        text, usage, secs, meta = call(api_key, MODELS[tag], build_messages(cfg.prompts, art.path, cfg.few_shot_bank, MODELS[tag]),
+                                       max_tokens)
     except RuntimeError as e:
         print(f"  {who} FAILED: {e}", flush=True)
         log_usage(cfg.out_root, {**rec, "status": "FAILED", "error": str(e)[:200]})
@@ -574,7 +630,7 @@ def run_one(api_key: str, cfg: argparse.Namespace, tag: str, run: int, art: Arti
     if truncated:
         # R3/R7: a cut-off table is kept for inspection but not as the .csv,
         # so a resumed run retries this story instead of skipping it
-        warnings.insert(0, f"TRUNCATED at max_tokens={cfg.max_tokens}")
+        warnings.insert(0, f"TRUNCATED at max_tokens={max_tokens}")
         if rows:
             write_csv(base + "_TRUNCATED.csv", rows)
     elif rows:
@@ -589,6 +645,8 @@ def run_one(api_key: str, cfg: argparse.Namespace, tag: str, run: int, art: Arti
     spent = budget.add(cost)
     log_usage(cfg.out_root, {**rec, **meta, "status": status, "rows": len(rows or []), "issues": len(issues),
                              "prompt_tokens": usage.get("prompt_tokens"),
+                             "cached_tokens": (usage.get("prompt_tokens_details") or {}).get("cached_tokens"),
+                             "reasoning_tokens": (usage.get("completion_tokens_details") or {}).get("reasoning_tokens"),
                              "completion_tokens": usage.get("completion_tokens"),
                              "cost_usd": cost, "seconds": round(secs, 1),
                              "warnings": "; ".join(warnings)})
@@ -638,10 +696,13 @@ def parse_args() -> argparse.Namespace:
                          "default: zero-shot")
     ap.add_argument("--few-shot-empty", choices=sorted(EMPTY_FIELD), default="null",
                     help="how empty fields appear in the example answers (default %(default)s)")
-    ap.add_argument("--models", nargs="+", choices=sorted(MODELS), default=sorted(MODELS))
+    ap.add_argument("--models", nargs="+", choices=sorted(MODELS),
+                    help="model tags (default: every model in --tier, or all models)")
+    ap.add_argument("--tier", choices=sorted(MODEL_TIERS), help="run every model of one tier (small / flagship)")
     ap.add_argument("--runs", nargs="+", type=int, default=[1])
-    ap.add_argument("--max-tokens", type=int, default=MAX_TOKENS,
-                    help="output cap per call, reasoning included for some providers (default %(default)s)")
+    ap.add_argument("--max-tokens", type=int, default=None,
+                    help="optional lower output cap per call (default: each model's own maximum -- 128000, "
+                         "Gemini 65536; you pay only for tokens produced)")
     ap.add_argument("--order", choices=["number", "shortest", "longest"], default="number",
                     help="article order by body length (default: by story number)")
     ap.add_argument("--min-chars", type=int, help="only articles whose body is at least this many characters")
@@ -652,10 +713,15 @@ def parse_args() -> argparse.Namespace:
     ap.add_argument("--skip", nargs="*", default=[], help="model:story pairs not to run, e.g. qwen3-7-max:206")
     ap.add_argument("--workers", type=int, default=3, help="concurrent calls per model")
     ap.add_argument("--budget", type=float, help="hard spend cap in USD for this invocation (required unless --dry-run)")
-    ap.add_argument("--reserve", type=float, default=0.50,
+    ap.add_argument("--reserve", type=float, default=None,
                     help="worst-case cost of one call; no call starts unless spent + reserve <= budget")
     ap.add_argument("--dry-run", action="store_true", help="check inputs and print payload sizes; no API calls")
     cfg = ap.parse_args()
+    if cfg.models and cfg.tier:
+        ap.error("use --models or --tier, not both")
+    cfg.models = cfg.models or (sorted(MODEL_TIERS[cfg.tier]) if cfg.tier else sorted(MODELS))
+    if cfg.reserve is None:  # worst-case cost of one call: $0.50, or $1.50 when a flagship model is in the run
+        cfg.reserve = 1.50 if set(cfg.models) & set(MODEL_TIERS["flagship"]) else 0.50
     if not cfg.dry_run and cfg.budget is None:
         ap.error("--budget is required unless --dry-run")
     if not PROMPT_VERSION_RE.match(cfg.prompt_version):

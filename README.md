@@ -37,6 +37,8 @@ python -c "import nltk; nltk.download('punkt_tab')"
 | `benchmarking/GT data/GT-II/` | GT for the other 122 stories. For the 12 stories coded by two annotators, this folder holds SZ's copy; AV's copies are in `inter_coder_reliability/2026/`. |
 | `benchmarking/GT data/parked-not-defined-rows.csv` | 3 GT rows whose source type the schema does not define yet. The evaluator pairs them but never scores them (see below). |
 | `benchmarking/GT data/story-tags.csv` | Tags per story (genre, solidarity_initiative, locality, ...) for score breakouts. |
+| `benchmarking/GT data/variance-subset.csv` | The 32 stories (~20% of GT rows, stratified) re-run as runs 2 and 3 to measure run-to-run variation. |
+| `BENCHMARK_RUN_v62.md` | The benchmark run: sequence, budgets, checks, hand-back, and a prompt for running it from Claude Code. |
 | `development-of-v59.md` | Full decision log of the GT migration and prompt design (items 1-80). Item 80 is the launch punchlist. |
 | `prompt-revision-list.md` | Every prompt rule decided during the migration; "Prospective (v62)" lists items 1-41. |
 
@@ -55,11 +57,11 @@ Options:
 | Option | Meaning |
 |---|---|
 | `--stories N ...` / `--files PATH ...` / `--all` | Which articles (one of the three is required). `--all` = every `{N}-*.txt` in `extracted_articles_boilerplate/` (the 165 benchmark stories). |
-| `--models TAG ...` | Model tags from the `MODELS` dict at the top of `run_v62.py` (default: all of them). To add a model, add a `tag: "openrouter/model-id"` line there. |
+| `--tier small\|flagship` / `--models TAG ...` | A whole tier, or model tags (default: all models). The tiers and tags are in `MODEL_TIERS` at the top of `run_v62.py`: small = haiku-5-5, gpt-6-luna, gemini-3-8-flash, qwen3-8-flash, deepseek-v4-1-flash; flagship = sonnet-5-5, gpt-6-1-sol, gemini-4-hydrogen, qwen4-max, deepseek-v4-pro. |
 | `--prompt-version V` | Default `v62`: `new_prompts/system_prompt_v62.txt` + `user_prompt_v62_csv.txt`. Also the output file suffix. |
 | `--system-prompt PATH`, `--user-prompt PATH` | Use specific prompt files instead. |
-| `--budget USD` | Hard spend cap for the invocation (required unless `--dry-run`). A call only starts while spent + `--reserve` (default $0.50) stays under the cap. |
-| `--max-tokens N` | Output cap per call (default 32000). Reasoning tokens count against it for some providers. Use 64000 for long stories. |
+| `--budget USD` | Hard spend cap for the invocation, all its models together (required unless `--dry-run`). A call only starts while spent + `--reserve` stays under the cap (reserve: $0.50, or $1.50 when a flagship model is in the run). |
+| `--max-tokens N` | Optional lower output cap. Default: each model's own maximum (128,000; Gemini 3.8 Flash 65,536) -- you pay only for tokens produced, and reasoning can use 25k+ tokens even on a short story. |
 | `--order number\|shortest\|longest`, `--min-chars N`, `--max-chars N` | Order and filter articles by body length (characters after the header is dropped). |
 | `--runs R ...` | Run numbers (default `1`); each run writes to its own `run{R}/` folder. |
 | `--workers N` | Concurrent calls per model (default 3). |
@@ -68,7 +70,7 @@ Options:
 | `--few-shot BANK.json` | Few-shot examples. **Not for the benchmark:** the banks in `few_shot_examples/` were written under v60 rules (they copy SJ onto later rows, which v62 forbids). The benchmark is zero-shot. |
 | `--dry-run` | Check everything and print payload sizes; no API calls. |
 
-Settings for every call: temperature 0.0, `reasoning: {"exclude": true}` (hides reasoning text; does not turn reasoning off), up to 3 attempts. The user prompt's "downloadable CSV file" ending is swapped at load time for "print the CSV in a code block" (the API cannot attach files); if that wording ever changes, the runner stops before any spend.
+Settings for every call: temperature 0.0 (current Claude and GPT-6 models ignore it), seed 62 (where supported), reasoning effort `medium` (each model still decides how much to reason; reasoning tokens are logged), `reasoning: {"exclude": true}` (hides reasoning text), up to 5 attempts with 15-60 s waits. Open-weights models are pinned to one host so every call runs at the same precision: DeepSeek to DeepInfra (fp8), Qwen to Alibaba; Gemini prefers Google AI Studio. Prompt caching: the system prompt and the fixed user prompt (~25k of ~32k input tokens) are sent as cacheable blocks to Claude, Qwen4 Max and Gemini; OpenAI and Qwen3.8 Flash cache automatically; `cached_tokens` is logged. The user prompt's "downloadable CSV file" ending is swapped at load time for "print the CSV in a code block" (the API cannot attach files); if that wording ever changes, the runner stops before any spend.
 
 What the model sees: the article's title and body only. `article_body()` drops the metadata header (Title/Author/Date/URL, or Headline/Subtitle/Date/Publisher) -- the GT annotates the body only.
 
@@ -80,7 +82,7 @@ What the model sees: the article's title and body only. `article_body()` drops t
 | `story{NN}_{model}_v62_raw.txt` | The full model response, always saved. |
 | `story{NN}_{model}_v62_TRUNCATED.csv` | Rows parsed from a response that hit `--max-tokens` (`finish_reason` = length). Not used for scoring. |
 | `story{NN}_{model}_v62_row_issues.csv` | Rows set aside (not 6 fields, with the raw text) and rows kept but flagged (Type of Source blank or not one of the six types / Unresolved). |
-| `{out-root}/usage_log.csv` | One line per call: time, model, run, story, status (`ok`, `TRUNCATED`, `NO_ROWS`, `FAILED`), rows, issues, finish_reason, prompt/completion tokens, cost, seconds, the model and provider OpenRouter actually served, a short hash of each prompt file, max_tokens, body length, warnings, error. |
+| `{out-root}/usage_log.csv` | One line per call: time, model, run, story, status (`ok`, `TRUNCATED`, `NO_ROWS`, `FAILED`), rows, issues, finish_reason, prompt / cached / completion / reasoning tokens, reasoning effort, seed, cost, seconds, the model and provider OpenRouter actually served, a short hash of each prompt file, max_tokens, body length, warnings, error. |
 
 **Resuming and redoing:** a story whose `.csv` exists is skipped, so an interrupted run resumes by re-running the same command. TRUNCATED, NO_ROWS and FAILED calls write no `.csv`, so the same command retries them; for TRUNCATED, raise `--max-tokens`. To redo a story that did produce a `.csv`, delete or move that file first.
 
@@ -122,19 +124,7 @@ Options:
 
 ### The benchmark run
 
-1. **Stage 1 -- the 151 shorter stories** (body <= 15,000 characters), output cap 32k:
-   ```bash
-   python run_v62.py --all --max-chars 15000 --order shortest --models <tags> --budget <cap>
-   ```
-2. **Stage 2 -- the 14 long stories**, output cap 64k (story 113 needed ~47k output tokens in testing):
-   ```bash
-   python run_v62.py --all --min-chars 15001 --max-tokens 64000 --models <tags> --budget <cap>
-   ```
-3. **Redo**: check `usage_log.csv` for anything not `ok`; re-run the same commands (TRUNCATED with a higher `--max-tokens`). Look at every `_row_issues.csv`.
-4. **Hand back**: the whole `llm_results/v62_benchmark/` folder (CSVs, `_raw.txt`, `_row_issues.csv`, `_TRUNCATED.csv`, `usage_log.csv`).
-5. **Scoring** happens after the GT for the 12 double-coded stories is adjudicated (punchlist item 80, step D).
-
-The model list for the run is set in `MODELS` in `run_v62.py` (punchlist item 80, A6).
+The run sequence, budgets, checks and hand-back (and a prompt for running it from Claude Code) are in **`BENCHMARK_RUN_v62.md`**. In short: two tiers of five models (`--tier small`, then `--tier flagship`); for each, stage 1 (`--all --max-chars 15000`), stage 2 (`--all --min-chars 15001`), then variance runs 2 and 3 on the 32 stories in `benchmarking/GT data/variance-subset.csv`. Official scoring happens after the GT for the 12 double-coded stories is adjudicated (punchlist item 80, step D).
 
 ---
 
