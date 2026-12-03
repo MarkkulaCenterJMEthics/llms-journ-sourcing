@@ -7,9 +7,12 @@ reliability. Both copies went through the full migration and compliance
 passes (technical misses fixed in both, item 60), so their remaining
 differences are interpretive.
 
-Planned next (user): adjudicate each pair into a benchmark copy (option A)
-while the extraction run is going, and swap it into GT-II before the eval
-scoring run. The ICR redesign uses these pairs.
+Adjudication (from 2026-12-03): each pair is adjudicated difference by difference
+into a benchmark copy that replaces SZ's copy in GT-II; SZ's original is then kept
+here too (same file name as in GT-II), so both coders' copies stay unchanged for
+ICR. Every decision, with its class (technical miss / interpretive / rule gap /
+shared error) and reason, is in `adjudication-log.csv`. Done: 52, 55, 76, 98, 109,
+125 (batch 1).
 
 | Story | AV copy (here) | SZ copy (GT-II) |
 |---|---|---|

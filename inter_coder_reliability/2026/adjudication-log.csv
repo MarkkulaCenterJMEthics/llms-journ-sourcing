@@ -1,0 +1,18 @@
+date,batch,story,item,kind,sz_row,av_row,field,decision,class,reason
+2026-12-03,1,52,52.1,field,3,3,SJ,SZ,technical miss (AV),reporter's lead-in up to her name + 'of Hayward' is SJ (item 35; same as Valentine)
+2026-12-03,1,52,52.2,field,12,12,SJ,AV,technical miss (SZ),"p15 states the committee's role in the story (D5, the organization's work)"
+2026-12-03,1,52,52.x,shared,2,2,SJ,new value (blank),shared error,"r2's SJ repeated r1's SJ plus her own statement -- copy and self-justification (capture-once, Note 23c)"
+2026-12-03,1,55,55.1,field,27,27,SJ,"AV, verbatim ('who campaigned on fighting environmental racism')",technical miss (SZ),reporter's appositive inside his sentence (Note 23c); AV's capital C not in the text
+2026-12-03,1,109,109.1,field,6,6,SS,SZ (keep DMV/CPUC sentence),interpretive,"the sentence carries on what he learned (content test, Note 12a); alternative: reporter's explanation"
+2026-12-03,1,109,109.2,field,14,14,SJ,SZ,technical miss (AV),her city's SV Hopper program is the basis for her comment (D5)
+2026-12-03,1,125,125.1,row,4,,row,SZ (keep row),technical miss (AV),'with some reporting queues' attributes to climbers
+2026-12-03,1,76,76.1,row,1,,row,SZ (keep row),technical miss (AV),joint credit for the announcement (Note 12): Embrace Real Estate
+2026-12-03,1,76,76.2,row,2,,row,SZ (keep row),technical miss (AV),joint credit for the announcement (Note 12): 1823 Partners
+2026-12-03,1,76,76.3,field,4,2,SS,AV (add 'Those talks were widened...'),interpretive,the second sentence carries on the sources' account
+2026-12-03,1,76,76.4,row,5,,row,SZ row + new Document row (SD 'press releases'),technical miss (AV) + shared miss,the sentence credits press releases and interviews with Bhalla (Note 12d)
+2026-12-03,1,76,76.5,field,6,3,SJ,AV,technical miss (SZ),"JAB's work, where Bhalla holds a title (D5)"
+2026-12-03,1,98,98.1,field,2,2,SJ,AV,technical miss (SZ),his history with Trump is why he is in the story
+2026-12-03,1,98,98.2,field,3,3,SJ,AV,technical miss (SZ),"p10, Cook's political diplomacy with Trump"
+2026-12-03,1,98,98.3,field,5,6,Title,AV ('former CEO at aerospace manufacturer Rockwell Collins; CEO of Boeing'),technical miss (SZ),"v62 keeps every title the reporter gives, with 'former' (C1 rules 3, 6)"
+2026-12-03,1,98,98.3,field,5,6,SJ,"both, joined with ' | '",interpretive,each coder caught one justification
+2026-12-03,1,98,98.4,row,,4,row,AV (add Trump row),interpretive,'insisting' is a speech verb tying Trump to a stated position

@@ -2897,6 +2897,18 @@ Miliband rows -- no fix applied there, just a documented no-change call).]
   Organization / California Department of Insurance (new v62 Note 13
   sentence: a definite reference repeating the just-named organization's
   institution word is that organization).
+- **Dual-pair adjudication, batch 1, 2026-12-03 (52, 55, 76, 98, 109,
+  125).** The benchmark copy in GT-II is now the adjudicated one (SZ's
+  original and AV's copy are both in `inter_coder_reliability/2026/`; every
+  decision is in `adjudication-log.csv`). Changes: `52` r12 House Ethics SJ
+  added (AV's), r2 Valentine SJ blanked (copy + self-justification, both
+  coders); `55` r27 Johnson SJ "who campaigned on fighting environmental
+  racism"; `76` r4 "sources" SS extended with "Those talks were widened to
+  include 1823 Partners...", new Document row (SD "press releases") for the
+  press-releases sentence, Bhalla r7 SJ (JAB's work, AV's); `98` Musk and
+  Cook SJs (AV's), new Trump row (AV's), Ortberg Title "former CEO at
+  aerospace manufacturer Rockwell Collins; CEO of Boeing" and SJ with both
+  coders' parts joined by " | ". 109 and 125: SZ's copy kept as is.
 
 ### AV
 
