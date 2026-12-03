@@ -106,7 +106,7 @@ Options:
 | `--no-legacy` | Skip the legacy table (faster). |
 | `--out-dir`, `--tag` | Output folder (default `benchmarking/metrics/v62/`) and a filename suffix. |
 
-**What it prints:**
+**What it prints** (exact definitions and formulas: [Score reference](#score-reference)):
 
 1. **v62 scores** per model, pooled over all of the model's rows:
    - *Statements:* recall (GT rows found), precision (model rows that match a GT row), coverage (share of each row's sentences matched). Statements are paired by **sentence overlap**: a GT row and a model row pair when they share at least one whole sentence (fuzzy >= 90); one-to-one, most shared sentences first, then by Name (for rows that repeat the same sentence for different sources). A model row that joins two GT statements, or splits one, is paired without penalty.
@@ -122,6 +122,88 @@ Options:
 **Files written** (in `--out-dir`): `v62_eval_summary.csv` (per model), `v62_eval_per_story.csv`, `v62_eval_by_tag.csv`, `v62_eval_rows.csv` (every GT row with its paired model row and the verdict per field, plus model-only rows -- the place to look up any miss), `v62_eval_sj_detail.csv` (every SJ comparison with its F1 and reason), `v62_eval_untyped_by_gt_type.csv`, `v62_eval_legacy_summary.csv`.
 
 **Self-test (identity):** score the GT against itself -- every v62 figure must be 100%. Write each GT CSV as `story{N}_identity_v62.csv` (header `Sourced Statement,Type of Source,Name of Source,Title of Source,Source Descriptors,Source Justification`, `null` for empty fields) into a folder and run `eval_v62.py --pred-glob "that/folder/story*_v62.csv" --no-legacy`. Passed on all 165 stories on 2026-12-02.
+
+### Score reference
+
+Every score in `v62_eval_summary.csv`, `v62_eval_per_story.csv` and `v62_eval_by_tag.csv`. "Printed" is the column label in the table `eval_v62.py` prints; the CSV has all columns, the printed table a selection.
+
+**Units and pooling.** A *GT row* is one row of the GT CSV; a *model row* one row of the model's CSV. A GT row is *found* when it is paired with a model row (see Statements). The summary and the tag breakouts **pool** counts over every row of a model (sum of numerators / sum of denominators), so a story with many rows weighs more than a short one; `v62_eval_per_story.csv` has the same scores per story. Parked rows (`parked-not-defined-rows.csv`) and the model rows paired to them are left out of every score below except the Parked counts. Matching thresholds: same sentence = fuzzy ratio >= 90 after lowercasing and straightening quotes; same Name = fuzzy ratio > 80; SJ parts match at token F1 >= 0.5; SJ placement margin = 1 statement.
+
+**Statements**
+
+| Printed | CSV column | Meaning | Formula |
+|---|---|---|---|
+| Stmt recall | `Stmt_Recall` | Share of GT rows the model found | GT rows found / GT rows. Found = paired one-to-one with a model row that shares at least one whole sentence, or (when the model joined two GT statements into one row) sharing sentences with a model row already paired to a *different* statement. Identical-text GT rows (joint credit) each need their own model row. |
+| Stmt prec | `Stmt_Precision` | Share of model rows that match a GT row | model rows paired / model rows. A model row that is part of a GT statement the model split in two counts as paired. |
+| Cover rec | `Stmt_Coverage_Recall` | How much of each GT statement the paired model row covers | mean over one-to-one pairs of (GT row's sentences matched in the model row / GT row's sentences) |
+| -- | `Stmt_Coverage_Precision` | How much of each model statement is in the GT row | mean over one-to-one pairs of (model row's sentences matched in the GT row / model row's sentences) |
+
+**Type of Source** -- graded on found GT rows only (the GT row and its paired model row).
+
+| Printed | CSV column | Meaning | Formula |
+|---|---|---|---|
+| Type | `Type` | Type correct | found rows where the model's type, mapped to the six v62 types (case/plural/underscore variants only), equals GT / found rows. Unresolved, blank and off-list types count as wrong. |
+| -- | `Unresolved_Rows` | Model rows typed `Unresolved` | count, over all model rows |
+| -- | `Missing_Type_Rows` | Model rows with a blank type | count, over all model rows |
+| -- | `Unmapped_Type_Rows` | Model rows with any other type name | count, over all model rows (the names are in `v62_eval_rows.csv`) |
+| Untyped | `Found_Untyped_Rows` | Statements the model found but did not type | found rows whose model type is Unresolved, blank or off-list; `v62_eval_untyped_by_gt_type.csv` breaks them down by the GT type |
+
+**Name of Source** -- found rows.
+
+| Printed | CSV column | Meaning | Formula |
+|---|---|---|---|
+| Name | `Name_When_Named` | Name correct where GT has one | found rows with a GT Name and model Name fuzzy ratio > 80 / found rows with a GT Name |
+| -- | `Name_Added_When_Absent` | Name written where GT has none | found rows with no GT Name where the model wrote one / found rows with no GT Name |
+
+**Title of Source** -- found rows. Titles are compared after lowercasing, dropping articles and the possessive "'s", and expanding standard abbreviations (CEO, Rep., Sen., Gov., ...); several titles (joined with "; ") are aligned one-to-one. *Strict* pair: the same words in any order (token-sort ratio >= 90) and the same status word if either has one (former, retired, then, incoming, interim, acting, outgoing, emeritus). *Soft* pair: strict, or one title's words all inside the other's with the same status, or a listed synonym (attorney/lawyer, spokesperson/spokesman/spokeswoman). Blank vs blank is correct; blank vs a value is wrong.
+
+| Printed | CSV column | Meaning | Formula |
+|---|---|---|---|
+| Title | `Title_Strict` | Title correct (strict) | found rows where every GT title has a strict match and there are no extra model titles (or both blank) / found rows |
+| Title soft | `Title_Soft` | Title partly correct | mean over found rows of 2 x soft-matched titles / (GT titles + model titles); 1.0 for blank vs blank |
+| -- | `Title_Strict_When_Present`, `Title_Soft_When_Present` | The same, on found rows where GT has a Title | as above, denominator = found rows with a GT Title |
+| -- | `Title_Added_When_Absent` | Title written where GT has none | found rows with no GT Title where the model wrote one / found rows with no GT Title |
+
+**Source Descriptors** -- found rows. An SD cell is a set of labels (split on commas, lowercased; "null" = empty).
+
+| Printed | CSV column | Meaning | Formula |
+|---|---|---|---|
+| -- | `SD_Strict` | Same label set | found rows where the GT and model sets are identical (both empty counts) / found rows |
+| SD present | `SD_Strict_When_Present` | Same label set, where GT has a descriptor | found rows with a GT SD and identical sets / found rows with a GT SD |
+| -- | `SD_Soft_Recall_When_Present` | Partial credit for GT labels | mean over found rows with a GT SD of (GT labels matched / GT labels). A label pair matches if identical, one is a whole word inside the other, fuzzy ratio >= 80, or MiniLM similarity >= 0.65; one-to-one. |
+| -- | `SD_Soft_Precision` | Partial credit for model labels | mean over found rows where the model wrote an SD of (model labels matched / model labels) |
+| SD added | `SD_Added_When_Absent` | SD written where GT has none | found rows with no GT SD where the model wrote one / found rows with no GT SD |
+
+**Source Justification** (`sj_eval/`). An SJ cell is split into parts on " | ". Two parts match when their token F1 >= 0.5 (token F1 = word overlap: 2 x shared words / (words in A + words in B)); GT and model parts are paired one-to-one, best F1 first. *Named sources* = Named Person / Named Organization rows with a Name, grouped by type + Name; a source's model parts are the SJs on the model rows paired to that source's GT rows (plus unpaired model rows with the same Name). *Unnamed* = every other GT row, scored row by row against the model rows paired to it. Each score is reported three ways: `_Pass` (share of items at or above the threshold -- the printed figure), `_Score` (mean token F1, misses = 0) and `_Exact` (share with identical spans, F1 = 1.0), with `_N` = the number of items. Rows where neither GT nor model has an SJ are not items (they are not counted as correct).
+
+| Printed | CSV columns | Meaning | Items (the denominator) and pass rule |
+|---|---|---|---|
+| SJ source | `SJ_Source_*` | The GT's SJ found anywhere for the source | each distinct GT SJ part of a named source; passes if it matches one of that source's model SJ parts, wherever it sits |
+| SJ placed | `SJ_Placement_*` (and `SJ_Placement_Named_*`, `SJ_Placement_Unnamed_*`) | The GT's SJ found on the right row | named: as SJ source, but the model part must sit within 1 of the source's own statements of where the GT has it; unnamed: each GT SJ part of the row, matched against the parts on the model rows paired to that row |
+| -- | `SJ_Concat_*` | Multi-part SJs: share of parts found | each GT SJ with 2+ parts; `_Score` = parts found / parts, `_Pass` = all parts found |
+| SJ prec | `SJ_Source_Precision_*` | Model SJs that are right, named sources | each distinct model SJ part of a named source; passes if it matches one of that source's GT SJ parts |
+| SJ prec unn | `SJ_Unnamed_Precision_*` | Model SJs that are right, unnamed sources | each model SJ part on the model rows paired to an unnamed GT row; passes if it matches that row's GT SJ parts |
+| SJ copies | `SJ_Copies` | SJs repeated across a source's rows | over the model's named sources: for each SJ part written on k > 1 rows of one source, k - 1 copies are counted (v62 captures each SJ once; Anonymous Source disclosures are exempt and Anonymous Sources are not named, so they never count) |
+
+**Parked rows**
+
+| Printed | CSV column | Meaning |
+|---|---|---|
+| -- | `Parked_Rows` | Parked GT rows for the scored stories |
+| Parked found | `Parked_Found` | Parked rows whose statement the model annotated (paired as if they were GT rows) |
+| -- | `Parked_Typed` | How the model typed them, e.g. "Unresolved 1; Missing 1; Unnamed Group of People 1" |
+
+**Breakouts** (`v62_eval_by_tag.csv`): the same columns per value of each tag in `story-tags.csv`, pooled over that cluster's rows, plus `gt_rows`, `stories` and `small_n` (fewer than `--min-cluster-rows` GT rows, default 150; marked `*` when printed).
+
+**Legacy table** (`v62_eval_legacy_summary.csv`) -- for comparison with earlier benchmarks only; **mean of per-story rates**, not pooled. Statements are matched by the pre-v62 rule: split at sentence and comma boundaries, best fuzzy ratio > 70 between any two pieces, one model row may serve several GT rows (the v2 matching fixes are off).
+
+| Printed | CSV column | Formula |
+|---|---|---|
+| Stmt recall | `Statement_Match_Rate` | GT rows matched / GT rows |
+| Stmt prec | `LLMStatement_Match_Precison` | GT rows matched / result rows with a model statement |
+| Type | `Type_Match_Rate` | type equal (legacy name map) / matched rows |
+| Name | `Name_Match_Rate` | Name fuzzy ratio > 80 / matched rows (blank vs blank counts as a match) |
+| Title | `Title_Match_Rate` | MiniLM similarity > 0.55 on comma/sentence pieces, or (when the Name matches) one title inside the other, or similarity > 0.55 to the GT SJ + Title / matched rows |
 
 ### The benchmark run
 
