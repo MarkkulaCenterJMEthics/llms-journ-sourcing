@@ -370,3 +370,6 @@ Paragraph numbers below are positions in the model's input (title = p1) before t
 ## 212
 - p2 [byline/date] By Menna Alaaeldin and Parisa Hafezi
 - p3 [byline/date] September 25, 2026 6:59 PM PDT · Updated 4 hours ago
+
+## 206 (added 2026-12-03, found during benchmark run 1)
+- p2 [dateline + video caption, PDF artifact: every letter repeated 9 times; missed by the first scan, which only looked at short lines] September 23, 2026 10:02 PM PDT · Updated 14 hours ago Xi Jinping is at the White House for his fififififififififirst visit to United States in three years and talks with President T TTTTTTTTrump over major issues in the U.S.-Chin
