@@ -1,6 +1,6 @@
 # Benchmark run status
 
-Updated 2026-12-03 21:22 UTC -- 842 calls logged, total spend $8.73.
+Updated 2026-12-03 21:32 UTC -- 845 calls logged, total spend $8.81.
 
 | model | run 1 done | not ok (open) | spend | last call (UTC) |
 |---|---|---|---|---|
@@ -8,6 +8,6 @@ Updated 2026-12-03 21:22 UTC -- 842 calls logged, total spend $8.73.
 | gemini-3-8-flash | 165/165 | FAILED 5, NO_ROWS 1 (0) | $2.96 | 2026-12-03 21:05 |
 | gpt-6-luna | 165/165 | - (0) | $0.63 | 2026-12-03 21:07 |
 | haiku-5-5 | 165/165 | FAILED 1 (0) | $1.32 | 2026-12-03 21:13 |
-| qwen3-8-flash | 157/165 | NO_ROWS 3 (0) | $2.59 | 2026-12-03 21:14 |
+| qwen3-8-flash | 160/165 | NO_ROWS 3 (0) | $2.67 | 2026-12-03 21:21 |
 
 "not ok (open)": FAILED / NO_ROWS / TRUNCATED calls, and in brackets how many of those stories have not succeeded on a later try (re-running the same command retries them).
