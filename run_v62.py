@@ -794,7 +794,8 @@ def reparse_all(out_root: str) -> None:
     """--reparse: rebuild each story x model .csv and row-issues file from its saved raw response."""
     log = os.path.join(out_root, "reparse_log.csv")
     fields = ["ts", "file", "rows_before", "rows_after", "issues_before", "issues_after", "warnings"]
-    count = lambda p: max(0, sum(1 for _ in open(p, encoding="utf-8")) - 1) if os.path.exists(p) else 0
+    # CSV rows, not physical lines (fields can contain line breaks)
+    count = lambda p: len(list(csv.DictReader(open(p, encoding="utf-8", newline="")))) if os.path.exists(p) else 0
     tot = {"files": 0, "rows_before": 0, "rows_after": 0, "issues_before": 0, "issues_after": 0, "skipped_truncated": 0}
     new = not os.path.exists(log)
     with open(log, "a", newline="", encoding="utf-8") as fh:
