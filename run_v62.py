@@ -550,18 +550,28 @@ def extract_csv_rows(response_text: str) -> tuple:
     its raw text, and parsing continues. A row whose Type of Source is not
     one of VALID_TYPES is kept as written and also listed in `issues` (R5)."""
     text = response_text.replace("\r\n", "\n")
-    for m in re.finditer(r"```(?:csv)?\s*\n(.*?)\n?```", text, flags=re.DOTALL):
-        if "Sourced Statement" in m.group(1):
-            text = m.group(1)
+    blocks = re.findall(r"```(?:csv)?\s*\n(.*?)\n?```", text, flags=re.DOTALL)
+    for b in blocks:
+        if "Sourced Statement" in b:
+            text = b
             break
     else:
-        text = re.sub(r"```(?:csv)?", "", text)
-    m = re.search(r'^"?Sourced Statement"?\s*,', text, flags=re.MULTILINE)
-    if not m:
-        return None, ["no CSV header found"], []
+        text = blocks[0] if blocks else re.sub(r"```(?:csv)?", "", text)
     rows, warnings, issues = [], [], []
-    for i, row in enumerate(csv.reader(io.StringIO(text[m.start():].strip()))):
-        if i == 0 or not any(f.strip() for f in row):
+    m = re.search(r'^\s*"?Sourced Statement"?\s*,', text, flags=re.MULTILINE)
+    if m:
+        body, skip_first = text[m.start():].strip(), True
+    else:
+        # (2026-12-03) a table without its header line: accept it if its rows have 6 fields
+        body, skip_first = text.strip(), False
+        probe = [r for r in csv.reader(io.StringIO(body), skipinitialspace=True) if any(f.strip() for f in r)]
+        if not probe or sum(len(r) == len(HEADER) for r in probe) < max(1, len(probe) // 2):
+            return None, ["no CSV header found"], []
+        warnings.append("no CSV header line; table read without it")
+    # skipinitialspace (2026-12-03): models that write '", "' between fields (GPT-6 Luna) produce
+    # valid CSV that is read wrongly without it -- quoted fields split at their inner commas.
+    for i, row in enumerate(csv.reader(io.StringIO(body), skipinitialspace=True)):
+        if (skip_first and i == 0) or not any(f.strip() for f in row):
             continue
         if len(row) != len(HEADER):
             issues.append({"row_in_table": i, "issue": f"{len(row)} fields, not {len(HEADER)}",
@@ -580,6 +590,29 @@ def extract_csv_rows(response_text: str) -> tuple:
     off = len(issues) - bad
     if off:
         warnings.append(f"{off} row(s) with an off-list Type of Source")
+    return rows, warnings, issues
+
+
+def write_issues(base: str, issues: list) -> None:
+    """Write (or remove) the row-issues side file for one story x model."""
+    path = base + "_row_issues.csv"
+    if not issues:
+        if os.path.exists(path):
+            os.remove(path)
+        return
+    with open(path, "w", newline="", encoding="utf-8") as f:
+        w = csv.DictWriter(f, fieldnames=ISSUE_FIELDS, extrasaction="ignore", quoting=csv.QUOTE_ALL)
+        w.writeheader()
+        w.writerows(issues)
+
+
+def reparse_raw(base: str) -> tuple:
+    """Re-read a saved raw response with the current parser and rewrite its .csv and
+    row-issues file (no API call). Not for TRUNCATED responses. Returns (rows, warnings, issues)."""
+    rows, warnings, issues = extract_csv_rows(read(base + "_raw.txt"))
+    if rows:
+        write_csv(base + ".csv", rows)
+    write_issues(base, issues)
     return rows, warnings, issues
 
 
@@ -609,6 +642,16 @@ def run_one(api_key: str, cfg: argparse.Namespace, tag: str, run: int, art: Arti
     if os.path.exists(base + ".csv"):
         print(f"  {who} exists, skipped", flush=True)
         return
+    if os.path.exists(base + "_raw.txt") and not os.path.exists(base + "_TRUNCATED.csv"):
+        # a saved response that gave no rows before (e.g. no header line): try the current parser
+        # on it first -- no API call, and no second, different answer from the model
+        rows, warnings, issues = reparse_raw(base)
+        if rows:
+            log_usage(cfg.out_root, {"ts": datetime.now(timezone.utc).isoformat(), "model": tag, "run": run,
+                                     "story": art.story, "status": "ok", "rows": len(rows), "issues": len(issues),
+                                     "cost_usd": 0, "warnings": "; ".join(["reparsed from saved raw response, no API call"] + warnings)})
+            print(f"  {who} ok {len(rows)} rows | reparsed from saved response (no API call)", flush=True)
+            return
     if not budget.can_start():
         print(f"  {who} skipped: budget cap ${budget.cap:.2f} reached", flush=True)
         return
@@ -635,11 +678,7 @@ def run_one(api_key: str, cfg: argparse.Namespace, tag: str, run: int, art: Arti
             write_csv(base + "_TRUNCATED.csv", rows)
     elif rows:
         write_csv(base + ".csv", rows)
-    if issues:
-        with open(base + "_row_issues.csv", "w", newline="", encoding="utf-8") as f:
-            w = csv.DictWriter(f, fieldnames=ISSUE_FIELDS, extrasaction="ignore", quoting=csv.QUOTE_ALL)
-            w.writeheader()
-            w.writerows(issues)
+    write_issues(base, issues)
     status = "TRUNCATED" if truncated else ("ok" if rows else "NO_ROWS")
     cost = usage.get("cost") or 0.0
     spent = budget.add(cost)
@@ -716,6 +755,9 @@ def parse_args() -> argparse.Namespace:
     ap.add_argument("--reserve", type=float, default=None,
                     help="worst-case cost of one call; no call starts unless spent + reserve <= budget")
     ap.add_argument("--dry-run", action="store_true", help="check inputs and print payload sizes; no API calls")
+    ap.add_argument("--reparse", action="store_true",
+                    help="rebuild every .csv / _row_issues.csv under --out-root from the saved _raw.txt responses with the "
+                         "current parser (no API calls; TRUNCATED responses left alone); logs to reparse_log.csv")
     ap.add_argument("--missing", action="store_true",
                     help="print how many model x story x run CSVs of this selection don't exist yet (MISSING n); no API calls")
     cfg = ap.parse_args()
@@ -724,7 +766,7 @@ def parse_args() -> argparse.Namespace:
     cfg.models = cfg.models or (sorted(MODEL_TIERS[cfg.tier]) if cfg.tier else sorted(MODELS))
     if cfg.reserve is None:  # worst-case cost of one call: $0.50, or $1.50 when a flagship model is in the run
         cfg.reserve = 1.50 if set(cfg.models) & set(MODEL_TIERS["flagship"]) else 0.50
-    if not (cfg.dry_run or cfg.missing) and cfg.budget is None:
+    if not (cfg.dry_run or cfg.missing or cfg.reparse) and cfg.budget is None:
         ap.error("--budget is required unless --dry-run")
     if not PROMPT_VERSION_RE.match(cfg.prompt_version):
         ap.error(f"--prompt-version must look like v61 or v60sj, got {cfg.prompt_version!r}")
@@ -736,10 +778,42 @@ def parse_args() -> argparse.Namespace:
     return cfg
 
 
+def reparse_all(out_root: str) -> None:
+    """--reparse: rebuild each story x model .csv and row-issues file from its saved raw response."""
+    log = os.path.join(out_root, "reparse_log.csv")
+    fields = ["ts", "file", "rows_before", "rows_after", "issues_before", "issues_after", "warnings"]
+    count = lambda p: max(0, sum(1 for _ in open(p, encoding="utf-8")) - 1) if os.path.exists(p) else 0
+    tot = {"files": 0, "rows_before": 0, "rows_after": 0, "issues_before": 0, "issues_after": 0, "skipped_truncated": 0}
+    new = not os.path.exists(log)
+    with open(log, "a", newline="", encoding="utf-8") as fh:
+        w = csv.DictWriter(fh, fieldnames=fields)
+        if new:
+            w.writeheader()
+        for raw in sorted(glob.glob(os.path.join(out_root, "run*", "*_raw.txt"))):
+            base = raw[:-len("_raw.txt")]
+            if os.path.exists(base + "_TRUNCATED.csv"):
+                tot["skipped_truncated"] += 1
+                continue
+            rb, ib = count(base + ".csv"), count(base + "_row_issues.csv")
+            rows, warnings, issues = reparse_raw(base)
+            ra, ia = len(rows or []), len(issues)
+            for k, v in (("files", 1), ("rows_before", rb), ("rows_after", ra), ("issues_before", ib), ("issues_after", ia)):
+                tot[k] += v
+            if (rb, ib) != (ra, ia):
+                w.writerow({"ts": datetime.now(timezone.utc).isoformat(), "file": os.path.relpath(base, out_root),
+                            "rows_before": rb, "rows_after": ra, "issues_before": ib, "issues_after": ia,
+                            "warnings": "; ".join(warnings)})
+    print("reparsed %(files)d responses: rows %(rows_before)d -> %(rows_after)d, row issues %(issues_before)d -> "
+          "%(issues_after)d (TRUNCATED left alone: %(skipped_truncated)d); changes in reparse_log.csv" % tot)
+
+
 def main() -> None:
     if hasattr(sys.stdout, "reconfigure"):
         sys.stdout.reconfigure(encoding="utf-8", errors="replace")
     cfg = parse_args()
+    if cfg.reparse:
+        reparse_all(cfg.out_root)
+        return
     try:  # fail fast on bad input before spending anything
         cfg.prompts = load_prompts(cfg.prompt_version, cfg.system_prompt, cfg.user_prompt)
         cfg.few_shot_bank = load_few_shot(cfg.few_shot, cfg.few_shot_empty) if cfg.few_shot else None

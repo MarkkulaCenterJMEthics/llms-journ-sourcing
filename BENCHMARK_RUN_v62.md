@@ -47,6 +47,12 @@ nohup ./run_benchmark.sh flagship > llm_results/v62_benchmark/run_flagship.log 2
 2. Look at any `*_row_issues.csv` files (rows with the wrong number of fields, or an off-list Type of Source). Don't fix them; note how many.
 3. A budget stop ("skipped: budget cap reached") in the log: report the spend before going further. Budget caps per pass are set in `run_benchmark.sh` (small: 30 / 15 / 20 USD for the three stages; flagship: 130 / 60 / 80) -- well above the estimates; a retry pass can spend up to its cap again, so watch the spend in `STATUS.md`.
 
+**Then re-read the saved responses with the current parser** (no API calls -- recovers rows an older parser version misread; see reparse_log.csv):
+
+```bash
+python run_v62.py --all --reparse
+```
+
 **Optional check after run 1** (not the official scores -- the GT for 12 stories is still being adjudicated):
 
 ```bash
