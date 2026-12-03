@@ -172,6 +172,13 @@ MODEL_TIERS = {
         "qwen4-max": "qwen/qwen4-max",
         "deepseek-v4-pro": "deepseek/deepseek-v4-pro",
     },
+    # possible run 3 (2026-12-03): tested, not yet decided
+    "candidates": {
+        "nemotron-3-ultra": "nvidia/nemotron-3-ultra-550b-a55b",
+        "gpt-oss-120b": "openai/gpt-oss-120b",
+        "llama-4-maverick": "meta-llama/llama-4-maverick",
+        "mistral-large-4": "mistralai/mistral-large-4-0",
+    },
 }
 MODELS = {tag: mid for tier in MODEL_TIERS.values() for tag, mid in tier.items()}
 # Prompt caching (2026-12-02): the system prompt and the fixed user prompt (~25k of ~32k
@@ -191,10 +198,15 @@ PROVIDER_PIN = {
     # Gemini: same model on either Google host, but a switch breaks the cache -- prefer AI Studio
     "google/gemini-3.8-flash": {"order": ["Google AI Studio"], "allow_fallbacks": True},
     "google/gemini-4-hydrogen": {"order": ["Google AI Studio"], "allow_fallbacks": True},
+    # run-3 candidates: one full-precision host each
+    "nvidia/nemotron-3-ultra-550b-a55b": {"order": ["CoreWeave"], "allow_fallbacks": False, "quantizations": ["bf16"]},
+    "openai/gpt-oss-120b": {"order": ["DeepInfra"], "allow_fallbacks": False, "quantizations": ["bf16"]},
+    "meta-llama/llama-4-maverick": {"order": ["Parasail"], "allow_fallbacks": False, "quantizations": ["fp8"]},
+    "mistralai/mistral-large-4-0": {"order": ["Mistral"], "allow_fallbacks": False},
 }
 # Output cap per model: you pay only for tokens produced, so each model gets its own
 # maximum (reasoning can use 25k+ tokens even on a short story). Gemini 3.8 Flash's hard cap is 65,536.
-MODEL_MAX_TOKENS = {"google/gemini-3.8-flash": 65536}
+MODEL_MAX_TOKENS = {"google/gemini-3.8-flash": 65536, "meta-llama/llama-4-maverick": 32768}
 DEFAULT_MODEL_MAX_TOKENS = 128000
 
 
@@ -765,7 +777,7 @@ def parse_args() -> argparse.Namespace:
         ap.error("use --models or --tier, not both")
     cfg.models = cfg.models or (sorted(MODEL_TIERS[cfg.tier]) if cfg.tier else sorted(MODELS))
     if cfg.reserve is None:  # worst-case cost of one call: $0.50, or $1.50 when a flagship model is in the run
-        cfg.reserve = 1.50 if set(cfg.models) & set(MODEL_TIERS["flagship"]) else 0.50
+        cfg.reserve = 1.50 if set(cfg.models) & (set(MODEL_TIERS["flagship"]) | set(MODEL_TIERS["candidates"])) else 0.50
     if not (cfg.dry_run or cfg.missing or cfg.reparse) and cfg.budget is None:
         ap.error("--budget is required unless --dry-run")
     if not PROMPT_VERSION_RE.match(cfg.prompt_version):
