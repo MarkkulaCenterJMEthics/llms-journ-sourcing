@@ -1,6 +1,6 @@
 # Benchmark run status
 
-Updated 2026-12-04 22:11 UTC -- 2763 calls logged, total spend $104.16.
+Updated 2026-12-04 22:21 UTC -- 2773 calls logged, total spend $104.71.
 
 | model | run 1 done | run 2 done | run 3 done | not ok (open) | spend | last call (UTC) |
 |---|---|---|---|---|---|---|
@@ -11,7 +11,7 @@ Updated 2026-12-04 22:11 UTC -- 2763 calls logged, total spend $104.16.
 | gpt-6-1-sol | 165/165 | 32/32 | 32/32 | - (0) | $9.30 | 2026-12-04 07:45 |
 | gpt-6-luna | 165/165 | 32/32 | 32/32 | - (0) | $0.86 | 2026-12-03 21:57 |
 | haiku-5-5 | 165/165 | 32/32 | 32/32 | FAILED 1 (0) | $1.83 | 2026-12-03 22:04 |
-| mistral-large-4 | 165/165 | 32/32 | 7/32 | - (0) | $10.64 | 2026-12-04 22:08 |
+| mistral-large-4 | 165/165 | 32/32 | 17/32 | - (0) | $11.19 | 2026-12-04 22:17 |
 | nemotron-3-ultra | 165/165 | 32/32 | 32/32 | NO_ROWS 2 (0) | $9.87 | 2026-12-04 21:51 |
 | qwen3-8-flash | 165/165 | 32/32 | 32/32 | FAILED 1, NO_ROWS 3 (0) | $4.00 | 2026-12-04 01:39 |
 | qwen4-max | 162/165 | 31/32 | 31/32 | FAILED 17 (15) | $12.65 | 2026-12-04 09:50 |
