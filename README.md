@@ -126,6 +126,8 @@ Options:
 
 **Self-test (identity):** score the GT against itself -- every v62 figure must be 100%. Write each GT CSV as `story{N}_identity_v62.csv` (header `Sourced Statement,Type of Source,Name of Source,Title of Source,Source Descriptors,Source Justification`, `null` for empty fields) into a folder and run `eval_v62.py --pred-glob "that/folder/story*_v62.csv" --no-legacy`. Passed on all 165 stories on 2026-12-02.
 
+**Format-repaired view (`v62_repair.py`, 2026-12-04):** rows set aside as malformed (CSV quoting errors) count as missed in the main scores. `python3 v62_repair.py` builds a second set of CSVs, `llm_results/v62_benchmark/repaired/run{R}/`, by applying one deterministic quoting repair to every model's saved raw response (no API calls; rows the main parser kept are unchanged; ambiguous rows stay unrepaired and are listed in `repaired/repair_log.csv`, totals in `repaired/SUMMARY.txt`). Score it with `--pred-glob "llm_results/v62_benchmark/repaired/run1/story*_v62.csv"`; the variance runs are compared on this view. `python3 v62_repair.py --selftest` checks the repair on the error kinds found. The reasons for both choices are in `benchmarking/v62-methods-decisions.md`.
+
 ### Score reference
 
 Every score in `v62_eval_summary.csv`, `v62_eval_per_story.csv` and `v62_eval_by_tag.csv`. "Printed" is the column label in the table `eval_v62.py` prints; the CSV has all columns, the printed table a selection.
