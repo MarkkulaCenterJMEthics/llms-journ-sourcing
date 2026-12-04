@@ -219,7 +219,14 @@ SEED = 62                  # best-effort repeatability where supported
 MAX_TOKENS = 32000
 MAX_ATTEMPTS = 5   # with waits of 15, 30, 45, 60 s -- rides out short upstream timeouts (504s)
 REQUEST_TIMEOUT_S = 900
-CALL_WALL_CAP_S = 45 * 60  # per attempt; DeepSeek V4 Pro's longest expected story is ~22 min
+CALL_WALL_CAP_S = 30 * 60  # per attempt (user, 2026-12-03); slowest non-DeepSeek flagship story ~7 min
+# per-model exceptions, keyed by OpenRouter ID prefix: DeepSeek V4 Pro's longest stories (113, 175, 186)
+# are expected at 17-22 min and ran up to ~1.9x slower between identical calls in tests
+MODEL_WALL_CAP_S = {"deepseek/deepseek-v4-pro": 45 * 60}
+
+
+def wall_cap_s(model: str) -> int:
+    return next((v for k, v in MODEL_WALL_CAP_S.items() if model.startswith(k)), CALL_WALL_CAP_S)
 
 HEADER = ["Sourced Statement", "Type of Source", "Name of Source",
           "Title of Source", "Source Descriptors", "Source Justification"]
@@ -527,6 +534,7 @@ def call(api_key: str, model: str, messages: list, max_tokens: int = MAX_TOKENS,
     headers = {"Authorization": f"Bearer {api_key}", "Content-Type": "application/json"}
     last = None
     timeouts = 0
+    cap = wall_cap_s(model)
     for attempt in range(1, MAX_ATTEMPTS + 1):
         try:
             t0 = time.time()
@@ -539,8 +547,8 @@ def call(api_key: str, model: str, messages: list, max_tokens: int = MAX_TOKENS,
                 chunks = []
                 for chunk in r.iter_content(chunk_size=8192):
                     chunks.append(chunk)
-                    if time.time() - t0 > CALL_WALL_CAP_S:
-                        raise TimeoutError(f"no complete response after {CALL_WALL_CAP_S // 60} min (wall-clock cap)")
+                    if time.time() - t0 > cap:
+                        raise TimeoutError(f"no complete response after {cap // 60} min (wall-clock cap)")
             data = json.loads(b"".join(chunks).decode("utf-8"))
             if "error" in data and not data.get("choices"):
                 raise ValueError(str(data["error"]))
