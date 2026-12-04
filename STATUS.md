@@ -1,11 +1,11 @@
 # Benchmark run status
 
-Updated 2026-12-04 03:57 UTC -- 1840 calls logged, total spend $47.72.
+Updated 2026-12-04 04:07 UTC -- 1849 calls logged, total spend $48.48.
 
 | model | run 1 done | run 2 done | run 3 done | not ok (open) | spend | last call (UTC) |
 |---|---|---|---|---|---|---|
 | deepseek-v4-1-flash | 165/165 | 32/32 | 32/32 | NO_ROWS 13 (0) | $1.73 | 2026-12-03 22:59 |
-| deepseek-v4-pro | 65/165 | 0/32 | 0/32 | - (0) | $4.45 | 2026-12-04 03:48 |
+| deepseek-v4-pro | 74/165 | 0/32 | 0/32 | - (0) | $5.21 | 2026-12-04 04:03 |
 | gemini-3-8-flash | 165/165 | 32/32 | 32/32 | FAILED 5, NO_ROWS 1 (0) | $4.97 | 2026-12-03 22:03 |
 | gemini-4-hydrogen | 151/165 | 0/32 | 0/32 | - (0) | $13.30 | 2026-12-04 02:54 |
 | gpt-6-1-sol | 151/165 | 0/32 | 0/32 | - (0) | $5.75 | 2026-12-04 02:38 |
