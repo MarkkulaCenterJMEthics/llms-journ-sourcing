@@ -2921,6 +2921,20 @@ Miliband rows -- no fix applied there, just a documented no-change call).]
   all those reasons that Bolton saw...". `112`: Kornfeld r3, r4 and Fitter
   r15 SJs (AV's); CDC r9 SS without "US officials have said...", which is a
   new Named Organization "US" row (r8). `70`: SZ's copy kept.
+- **Dual-pair adjudication, batch 3, 2026-12-03 (108, 122).** Adjudicated
+  copies in GT-II; SZ's originals and AV's copies in
+  `inter_coder_reliability/2026/`; decisions in `adjudication-log.csv`
+  (first batch checked for all four classes, incl. a scan of rows both
+  coders share). `108`: Feinstein r4 SJ (AV's lead-in); new Named
+  Organization YVA row r12 (Points of Unity, AV's); Norr r15 SJ gains p26's
+  first sentence ("Youth vs. Apocalypse has developed a downloadable climate
+  justice curriculum tool kit...") before "a former teacher who cofounded
+  YVA"; Estrada r19 SJ "Amid the rising climate anxiety..."; Bilal r21 SJ
+  "As YVA builds youth power..." | "an organizer with Youth Climate Strike
+  in Los Angeles" (the affiliation phrase is a shared miss). Jong, Aniya
+  r20 and Sonali keep SZ's SJs. `122`: SZ's copy kept (leaders, inventory
+  and residents-pushback rows stay; the pushback case is a v63 item).
+  Hennessy keeps Title "serial entrepreneur" (settled in the migration).
 
 ### AV
 

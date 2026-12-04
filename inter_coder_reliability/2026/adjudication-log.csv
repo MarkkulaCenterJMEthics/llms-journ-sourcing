@@ -33,3 +33,19 @@ date,batch,story,item,kind,sz_row,av_row,field,decision,class,reason
 2026-12-03,2,112,112.3,field,8,9,SS,AV's SS + new Named Organization 'US' row for the first sentence,shared error,'US officials have said' is a separate attribution (Note 8)
 2026-12-03,2,112,112.4,field,11,12,SJ,SZ (blank),interpretive,context about other countries does not involve the source (Example 6a)
 2026-12-03,2,112,112.5,field,14,15,SJ,AV,technical miss (SZ),the CDC's monitoring work; he is its incident manager (D5)
+2026-12-03,3,108,108.1,field,4,4,SJ,AV,technical miss (SZ),reporter's lead-in inside her own sentence (Note 23c; item 35 kept case)
+2026-12-03,3,108,108.2,field,12,13,SJ,SZ (blank),interpretive,"biographical lead-in (subject, school) does not intersect the section's point; p23 already SJ on r13 (user 2026-12-03)"
+2026-12-03,3,108,108.3,field,14,15,SJ,SZ ('a former teacher who cofounded YVA'),technical (AV),'and serves as its program director' only restates the Title (Note 23c)
+2026-12-03,3,108,108.4,field,16,17,SJ,SZ,technical (AV),AV's first sentence only restates the Title (Note 23c)
+2026-12-03,3,108,108.5,field,18,19,SJ,AV,technical miss (SZ),"YVA's work, for a person in a titled role there, in her own paragraph (SJ def.)"
+2026-12-03,3,108,108.6,field,19,20,SJ,SZ (blank),technical (AV),p33 context sits in Estrada's paragraph and does not refer to Aniya (user 2026-12-03)
+2026-12-03,3,108,108.7,field,20,21,SJ,AV,interpretive,why an LA organizer is in the story; alternative: lead sentence into SS (Note 12f)
+2026-12-03,3,108,108.8,field,21,22,SJ,SZ,interpretive,"speaking at a public strike is acting in her role, not the pathway (Note 22)"
+2026-12-03,3,108,108.9,row,,12,row,AV (add Named Organization YVA row),technical miss (SZ),YVA named as producer of its Points of Unity (Name of Source def.)
+2026-12-03,3,108,108.10,shared,20,21,SJ,new value: + 'an organizer with Youth Climate Strike in Los Angeles',shared error,no Title + affiliation phrase is SJ (SJ def.)
+2026-12-03,3,108,108.11,shared,14,15,SJ,new value: + p26 first sentence (YVA curriculum tool kit),shared error,"YVA's work, same paragraph, she co-founded and directs YVA (SJ def.)"
+2026-12-03,3,122,122.1,row,13,,row,SZ (keep leaders row),technical miss (AV),'acknowledged' is a speech verb; 'leader' valid Title
+2026-12-03,3,122,122.2,row,14,,row,SZ (keep Named Organization San Jose row),technical miss (AV),city named as producer of the greenhouse gas inventory
+2026-12-03,3,122,122.3,row,20,,row,SZ (keep residents row),interpretive,'pushback' as voiced opposition; v63 candidate (prompt-revision-list.md Prospective v63 item 1)
+2026-12-03,3,122,122.4,field,24,21,SJ,SZ,interpretive,her role at the forum and her school; names/titles in span stay (Note 23c)
+2026-12-03,3,122,122.5,field,25,22,SJ,SZ,technical miss (AV),membership in the group that organized the forum (Note 23b)
