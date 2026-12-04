@@ -1,0 +1,85 @@
+story,item,side,correction,class
+52,52.1,sz,set SJ to adjudicated GT,technical miss (AV)
+52,52.1,av,set SJ to adjudicated GT,technical miss (AV)
+52,52.2,sz,set SJ to adjudicated GT,technical miss (SZ)
+52,52.2,av,set SJ to adjudicated GT,technical miss (SZ)
+52,52.x,sz,set SJ to adjudicated GT,shared error
+52,52.x,av,set SJ to adjudicated GT,shared error
+55,55.1,sz,set SJ to adjudicated GT,technical miss (SZ)
+55,55.1,av,set SJ to adjudicated GT,technical miss (SZ)
+61,61.1,sz,set SJ to adjudicated GT,"technical (span, both)"
+61,61.1,av,set SJ to adjudicated GT,"technical (span, both)"
+61,61.2,sz,set SS/SJ to adjudicated GT,technical
+61,61.2,av,set SS/SJ to adjudicated GT,technical
+61,61.4,sz,row added from adjudicated GT,shared error
+61,61.4,av,row aligned to adjudicated GT: SS/Type/Title/SD,shared error
+61,61.5,sz,row added from adjudicated GT,technical miss (SZ)
+74,74.1,sz,set SJ to adjudicated GT,technical miss (AV)
+74,74.1,av,set SJ to adjudicated GT,technical miss (AV)
+74,74.3,sz,set Name to adjudicated GT,technical (AV)
+74,74.3,av,set Name to adjudicated GT,technical (AV)
+74,74.4,sz,set SD to adjudicated GT,technical miss (SZ)
+74,74.4,av,set SD to adjudicated GT,technical miss (SZ)
+74,74.5,av,row removed,technical (AV)
+74,74.6,sz,row added from adjudicated GT,technical miss (SZ)
+74,74.7,sz,row added from adjudicated GT,technical miss (SZ)
+74,74.7,av,row aligned to adjudicated GT: SD,technical miss (SZ)
+74,74.10,sz,row added from adjudicated GT,technical miss (SZ)
+74,74.11,sz,row added from adjudicated GT,technical miss (SZ)
+74,74.12,sz,row added from adjudicated GT,technical miss (SZ)
+74,74.12,av,row aligned to adjudicated GT: SD,technical miss (SZ)
+74,74.14,sz,row added from adjudicated GT,technical miss (SZ)
+74,74.14,av,row aligned to adjudicated GT: SJ,technical miss (SZ)
+74,74.17,sz,set SD to adjudicated GT,shared error
+74,74.17,av,set SD to adjudicated GT,shared error
+74,74.18,sz,set SJ to adjudicated GT,shared error
+74,74.18,av,set SJ to adjudicated GT,shared error
+76,76.1,av,row added from adjudicated GT,technical miss (AV)
+76,76.2,av,row added from adjudicated GT,technical miss (AV)
+76,76.4,av,row added from adjudicated GT,technical miss (AV) + shared miss
+76,76.5,sz,set SJ to adjudicated GT,technical miss (SZ)
+76,76.5,av,set SJ to adjudicated GT,technical miss (SZ)
+76,(new row),sz,"adjudicated GT row added (coder had none): While 1823 Partners is an independent company, press release",shared error / new row
+76,(new row),av,"adjudicated GT row added (coder had none): While 1823 Partners is an independent company, press release",shared error / new row
+94,94.1,sz,set SS to adjudicated GT,technical miss (AV)
+94,94.1,av,set SS to adjudicated GT,technical miss (AV)
+94,94.2,sz,set SJ to adjudicated GT,technical miss (AV)
+94,94.2,av,set SJ to adjudicated GT,technical miss (AV)
+98,98.1,sz,set SJ to adjudicated GT,technical miss (SZ)
+98,98.1,av,set SJ to adjudicated GT,technical miss (SZ)
+98,98.2,sz,set SJ to adjudicated GT,technical miss (SZ)
+98,98.2,av,set SJ to adjudicated GT,technical miss (SZ)
+98,98.3,sz,set Title to adjudicated GT,technical miss (SZ)
+98,98.3,av,set Title to adjudicated GT,technical miss (SZ)
+108,108.1,sz,set SJ to adjudicated GT,technical miss (SZ)
+108,108.1,av,set SJ to adjudicated GT,technical miss (SZ)
+108,108.3,sz,set SJ to adjudicated GT,technical (AV)
+108,108.3,av,set SJ to adjudicated GT,technical (AV)
+108,108.4,sz,set SJ to adjudicated GT,technical (AV)
+108,108.4,av,set SJ to adjudicated GT,technical (AV)
+108,108.5,sz,set SJ to adjudicated GT,technical miss (SZ)
+108,108.5,av,set SJ to adjudicated GT,technical miss (SZ)
+108,108.6,sz,set SJ to adjudicated GT,technical (AV)
+108,108.6,av,set SJ to adjudicated GT,technical (AV)
+108,108.9,sz,row added from adjudicated GT,technical miss (SZ)
+108,108.10,sz,left as coded (field has an interpretive item): SJ,shared error
+108,108.10,av,left as coded (field has an interpretive item): SJ,shared error
+108,108.11,sz,set SJ to adjudicated GT,shared error
+108,108.11,av,set SJ to adjudicated GT,shared error
+109,109.2,sz,set SJ to adjudicated GT,technical miss (AV)
+109,109.2,av,set SJ to adjudicated GT,technical miss (AV)
+112,112.1,sz,set SJ to adjudicated GT,technical miss (SZ)
+112,112.1,av,set SJ to adjudicated GT,technical miss (SZ)
+112,112.2,sz,set SJ to adjudicated GT,technical miss (SZ)
+112,112.2,av,set SJ to adjudicated GT,technical miss (SZ)
+112,112.3,sz,set SS to adjudicated GT,shared error
+112,112.3,av,set SS to adjudicated GT,shared error
+112,112.5,sz,set SJ to adjudicated GT,technical miss (SZ)
+112,112.5,av,set SJ to adjudicated GT,technical miss (SZ)
+112,(new row),sz,adjudicated GT row added (coder had none): US officials have said Hondius passengers may be able to ret,shared error / new row
+112,(new row),av,row with this statement aligned to adjudicated GT: US officials have said Hondius passengers may be able to ret,shared error / new row
+122,122.1,av,row added from adjudicated GT,technical miss (AV)
+122,122.2,av,row added from adjudicated GT,technical miss (AV)
+122,122.5,sz,set SJ to adjudicated GT,technical miss (AV)
+122,122.5,av,set SJ to adjudicated GT,technical miss (AV)
+125,125.1,av,row added from adjudicated GT,technical miss (AV)

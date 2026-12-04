@@ -1,69 +1,69 @@
-date,batch,story,item,kind,sz_row,av_row,field,decision,class,reason
-2026-12-03,1,52,52.1,field,3,3,SJ,SZ,technical miss (AV),reporter's lead-in up to her name + 'of Hayward' is SJ (item 35; same as Valentine)
-2026-12-03,1,52,52.2,field,12,12,SJ,AV,technical miss (SZ),"p15 states the committee's role in the story (D5, the organization's work)"
-2026-12-03,1,52,52.x,shared,2,2,SJ,new value (blank),shared error,"r2's SJ repeated r1's SJ plus her own statement -- copy and self-justification (capture-once, Note 23c)"
-2026-12-03,1,55,55.1,field,27,27,SJ,"AV, verbatim ('who campaigned on fighting environmental racism')",technical miss (SZ),reporter's appositive inside his sentence (Note 23c); AV's capital C not in the text
-2026-12-03,1,109,109.1,field,6,6,SS,SZ (keep DMV/CPUC sentence),interpretive,"the sentence carries on what he learned (content test, Note 12a); alternative: reporter's explanation"
-2026-12-03,1,109,109.2,field,14,14,SJ,SZ,technical miss (AV),her city's SV Hopper program is the basis for her comment (D5)
-2026-12-03,1,125,125.1,row,4,,row,SZ (keep row),technical miss (AV),'with some reporting queues' attributes to climbers
-2026-12-03,1,76,76.1,row,1,,row,SZ (keep row),technical miss (AV),joint credit for the announcement (Note 12): Embrace Real Estate
-2026-12-03,1,76,76.2,row,2,,row,SZ (keep row),technical miss (AV),joint credit for the announcement (Note 12): 1823 Partners
-2026-12-03,1,76,76.3,field,4,2,SS,AV (add 'Those talks were widened...'),interpretive,the second sentence carries on the sources' account
-2026-12-03,1,76,76.4,row,5,,row,SZ row + new Document row (SD 'press releases'),technical miss (AV) + shared miss,the sentence credits press releases and interviews with Bhalla (Note 12d)
-2026-12-03,1,76,76.5,field,6,3,SJ,AV,technical miss (SZ),"JAB's work, where Bhalla holds a title (D5)"
-2026-12-03,1,98,98.1,field,2,2,SJ,AV,technical miss (SZ),his history with Trump is why he is in the story
-2026-12-03,1,98,98.2,field,3,3,SJ,AV,technical miss (SZ),"p10, Cook's political diplomacy with Trump"
-2026-12-03,1,98,98.3,field,5,6,Title,AV ('former CEO at aerospace manufacturer Rockwell Collins; CEO of Boeing'),technical miss (SZ),"v62 keeps every title the reporter gives, with 'former' (C1 rules 3, 6)"
-2026-12-03,1,98,98.3,field,5,6,SJ,"both, joined with ' | '",interpretive,each coder caught one justification
-2026-12-03,1,98,98.4,row,,4,row,AV (add Trump row),interpretive,'insisting' is a speech verb tying Trump to a stated position
-2026-12-03,2,70,70.1,field,1,1,Type/Name/Title/SD/SS,"SZ (Document 'Save Willy Act', second sentence only)",interpretive,the bill's content is a Document (item 39); the lead about Liccardo introducing it is the reporter's account (Note 12f)
-2026-12-03,2,70,70.2,field,11,11,SJ,SZ,interpretive,"the phrase adds the agency they work at, which the Title (credentialing word only, Note 8) does not carry"
-2026-12-03,2,70,70.3,row,12,,row,SZ (keep Document row),interpretive,"the bill's content, consistent with 70.1"
-2026-12-03,2,61,61.1,field,5,7,SJ,new value 'who has studied the Amoc for 35 years',"technical (span, both)","the full clause as written, as for Johnson in 55"
-2026-12-03,2,61,61.2,field,6,9,SS/SJ,AV's SS; SJ = 'published in the journal Science Advances',technical,"the lead sentence is the research's own content (Note 12f), so it cannot also be SJ (Note 23c)"
-2026-12-03,2,61,61.3,row,,2,row,AV (add),interpretive,"a specific finding credited to scientists, an expert group (Note 11a)"
-2026-12-03,2,61,61.4,row,,3,row,"new Document row (SD 'research'), all of p4",shared error,'they' is the research team; matches p12's Document row (B6)
-2026-12-03,2,61,61.5,row,,8,row,"AV (add), SS from 'However'",technical miss (SZ),'expected by scientists' is an expert group's assessment (Note 11a)
-2026-12-03,2,94,94.1,field,1,1,SS,SZ (keep 'remembers' sentence),technical miss (AV),'remembers' is a recounting verb (v62 Note 11a)
-2026-12-03,2,94,94.2,field,3,3,SJ,SZ,technical miss (AV),the reporter frames why her view matters
-2026-12-03,2,94,94.3,field,6,7,SS,SZ (keep 'As Williams pointed out...'),interpretive,Bolton is primary; Williams's agreement is nested (Note 12e; user 2026-11-19)
-2026-12-03,2,94,94.4,field,7,8,SS,AV (lead out),interpretive,"reporter's framing tied to Bolton only by 'saw' (Notes 11a, 12f)"
-2026-12-03,2,112,112.1,field,3,3,SJ,AV,technical miss (SZ),"his own situation, the reason he is speaking"
-2026-12-03,2,112,112.2,field,4,4,SJ,AV,technical miss (SZ),local: his quarantine
-2026-12-03,2,112,112.3,field,8,9,SS,AV's SS + new Named Organization 'US' row for the first sentence,shared error,'US officials have said' is a separate attribution (Note 8)
-2026-12-03,2,112,112.4,field,11,12,SJ,SZ (blank),interpretive,context about other countries does not involve the source (Example 6a)
-2026-12-03,2,112,112.5,field,14,15,SJ,AV,technical miss (SZ),the CDC's monitoring work; he is its incident manager (D5)
-2026-12-03,3,108,108.1,field,4,4,SJ,AV,technical miss (SZ),reporter's lead-in inside her own sentence (Note 23c; item 35 kept case)
-2026-12-03,3,108,108.2,field,12,13,SJ,SZ (blank),interpretive,"biographical lead-in (subject, school) does not intersect the section's point; p23 already SJ on r13 (user 2026-12-03)"
-2026-12-03,3,108,108.3,field,14,15,SJ,SZ ('a former teacher who cofounded YVA'),technical (AV),'and serves as its program director' only restates the Title (Note 23c)
-2026-12-03,3,108,108.4,field,16,17,SJ,SZ,technical (AV),AV's first sentence only restates the Title (Note 23c)
-2026-12-03,3,108,108.5,field,18,19,SJ,AV,technical miss (SZ),"YVA's work, for a person in a titled role there, in her own paragraph (SJ def.)"
-2026-12-03,3,108,108.6,field,19,20,SJ,SZ (blank),technical (AV),p33 context sits in Estrada's paragraph and does not refer to Aniya (user 2026-12-03)
-2026-12-03,3,108,108.7,field,20,21,SJ,AV,interpretive,why an LA organizer is in the story; alternative: lead sentence into SS (Note 12f)
-2026-12-03,3,108,108.8,field,21,22,SJ,SZ,interpretive,"speaking at a public strike is acting in her role, not the pathway (Note 22)"
-2026-12-03,3,108,108.9,row,,12,row,AV (add Named Organization YVA row),technical miss (SZ),YVA named as producer of its Points of Unity (Name of Source def.)
-2026-12-03,3,108,108.10,shared,20,21,SJ,new value: + 'an organizer with Youth Climate Strike in Los Angeles',shared error,no Title + affiliation phrase is SJ (SJ def.)
-2026-12-03,3,108,108.11,shared,14,15,SJ,new value: + p26 first sentence (YVA curriculum tool kit),shared error,"YVA's work, same paragraph, she co-founded and directs YVA (SJ def.)"
-2026-12-03,3,122,122.1,row,13,,row,SZ (keep leaders row),technical miss (AV),'acknowledged' is a speech verb; 'leader' valid Title
-2026-12-03,3,122,122.2,row,14,,row,SZ (keep Named Organization San Jose row),technical miss (AV),city named as producer of the greenhouse gas inventory
-2026-12-03,3,122,122.3,row,20,,row,SZ (keep residents row),interpretive,'pushback' as voiced opposition; v63 candidate (prompt-revision-list.md Prospective v63 item 1)
-2026-12-03,3,122,122.4,field,24,21,SJ,SZ,interpretive,her role at the forum and her school; names/titles in span stay (Note 23c)
-2026-12-03,3,122,122.5,field,25,22,SJ,SZ,technical miss (AV),membership in the group that organized the forum (Note 23b)
-2026-12-03,4,74,74.1,field,4,9,SJ,SZ ('a longtime resident of San Ramon'),technical miss (AV),resident of the affected city (Note 23b); 'longtime' left out of SD stays in SJ
-2026-12-03,4,74,74.2,field,5,15,SJ,"AV ('speaker, a student at Gale Ranch Middle School')",interpretive,"her role as a meeting speaker (Example 10, Note 23b)"
-2026-12-03,4,74,74.3,field,8,19,Name,SZ ('U.S. Department of the Interior'),technical (AV),name as written
-2026-12-03,4,74,74.4,field,10,22,SD,AV ('speaker'),technical miss (SZ),'one of the first speakers' -> singular (Forming SD rule 3)
-2026-12-03,4,74,74.5,row,,1,row,SZ (leave out p1 'members of the public addressed the city council'),technical (AV),"says they spoke, no content attributed"
-2026-12-03,4,74,74.6,row,,3,row,AV (add p5 speakers row),technical miss (SZ),"'state their support', 'voice concern' attribute stated positions"
-2026-12-03,4,74,74.7,row,,4,row,AV (add p6 policy Document row) + SD 'policy',technical miss (SZ),terms of a policy (Note 12g); Name = policy's own title (Note 14)
-2026-12-03,4,74,74.8,row,,6,row,no row; p8 as SJ on Gupta r4 (SZ r2),interpretive,reporter's gloss of her quote; explains why she says it (SJ def.)
-2026-12-03,4,74,74.9,row,,7,row,no row; p9 s1 as SJ on the p13 speakers row,interpretive,who the speakers are (Note 23b); AV's SJ = own SS (Note 23c); housekeeping item 6 borderline case
-2026-12-03,4,74,74.10,row,,10,row,AV (add Greg Carr),technical miss (SZ),'spoke in opposition' (Note 12 joint credit)
-2026-12-03,4,74,74.11,row,,11,row,AV (add Susie Ferris-Inderkum),technical miss (SZ),'spoke in opposition' (Note 12 joint credit)
-2026-12-03,4,74,74.12,row,,12,row,AV (add Unnamed Person) + SD 'citizen',technical miss (SZ),'spoke in opposition' (Note 12 joint credit); non-credentialing word -> SD
-2026-12-03,4,74,74.13,row,,13,row,AV (add Jweinat),interpretive,motion voices a position ('echoing ... that only ... should be flown'); alternative: an action
-2026-12-03,4,74,74.14,row,,14,row,"AV (add p13 speakers row), SJ = p9 s1 | speakers",technical miss (SZ),speakers' view; SJ marked by user as example of a SEMANTICALLY SUPERFLUOUS part ('speakers' adds nothing to part 1) -- v63 item 2
-2026-12-03,4,74,74.15,row,,17,row,AV (add Bay Area Reporter),interpretive,outlet credited for its own earlier reporting (Source def.); alternative: reporter's context (12f)
-2026-12-03,4,74,74.16,row,,20,row,SZ (leave out Philz p18),interpretive,no attribution; stated as fact
-2026-12-03,4,74,74.17,shared,5,15,SD,"new value 'speaker, student'",shared error,"'One speaker' -> 'speaker' (rule 3, as 74.4)"
-2026-12-03,4,74,74.18,shared,6,16,SJ,new value 'a teacher in San Ramon',shared error,"blanked 11-28 as Title restatement; Title cut to 'teacher' 11-30, so the place phrase is SJ (Title rule 4, Note 23b)"
+date,batch,story,item,kind,sz_row,av_row,field,decision,class,reason,interp_kind
+2026-12-03,1,52,52.1,field,3,3,SJ,SZ,technical miss (AV),reporter's lead-in up to her name + 'of Hayward' is SJ (item 35; same as Valentine),
+2026-12-03,1,52,52.2,field,12,12,SJ,AV,technical miss (SZ),"p15 states the committee's role in the story (D5, the organization's work)",
+2026-12-03,1,52,52.x,shared,2,2,SJ,new value (blank),shared error,"r2's SJ repeated r1's SJ plus her own statement -- copy and self-justification (capture-once, Note 23c)",
+2026-12-03,1,55,55.1,field,27,27,SJ,"AV, verbatim ('who campaigned on fighting environmental racism')",technical miss (SZ),reporter's appositive inside his sentence (Note 23c); AV's capital C not in the text,
+2026-12-03,1,109,109.1,field,6,6,SS,SZ (keep DMV/CPUC sentence),interpretive,"the sentence carries on what he learned (content test, Note 12a); alternative: reporter's explanation",
+2026-12-03,1,109,109.2,field,14,14,SJ,SZ,technical miss (AV),her city's SV Hopper program is the basis for her comment (D5),
+2026-12-03,1,125,125.1,row,4,,row,SZ (keep row),technical miss (AV),'with some reporting queues' attributes to climbers,
+2026-12-03,1,76,76.1,row,1,,row,SZ (keep row),technical miss (AV),joint credit for the announcement (Note 12): Embrace Real Estate,
+2026-12-03,1,76,76.2,row,2,,row,SZ (keep row),technical miss (AV),joint credit for the announcement (Note 12): 1823 Partners,
+2026-12-03,1,76,76.3,field,4,2,SS,AV (add 'Those talks were widened...'),interpretive,the second sentence carries on the sources' account,
+2026-12-03,1,76,76.4,row,5,,row,SZ row + new Document row (SD 'press releases'),technical miss (AV) + shared miss,the sentence credits press releases and interviews with Bhalla (Note 12d),
+2026-12-03,1,76,76.5,field,6,3,SJ,AV,technical miss (SZ),"JAB's work, where Bhalla holds a title (D5)",
+2026-12-03,1,98,98.1,field,2,2,SJ,AV,technical miss (SZ),his history with Trump is why he is in the story,
+2026-12-03,1,98,98.2,field,3,3,SJ,AV,technical miss (SZ),"p10, Cook's political diplomacy with Trump",
+2026-12-03,1,98,98.3,field,5,6,Title,AV ('former CEO at aerospace manufacturer Rockwell Collins; CEO of Boeing'),technical miss (SZ),"v62 keeps every title the reporter gives, with 'former' (C1 rules 3, 6)",
+2026-12-03,1,98,98.3,field,5,6,SJ,"both, joined with ' | '",interpretive,each coder caught one justification,
+2026-12-03,1,98,98.4,row,,4,row,AV (add Trump row),interpretive,'insisting' is a speech verb tying Trump to a stated position,
+2026-12-03,2,70,70.1,field,1,1,Type/Name/Title/SD/SS,"SZ (Document 'Save Willy Act', second sentence only)",interpretive,the bill's content is a Document (item 39); the lead about Liccardo introducing it is the reporter's account (Note 12f),
+2026-12-03,2,70,70.2,field,11,11,SJ,SZ,interpretive,"the phrase adds the agency they work at, which the Title (credentialing word only, Note 8) does not carry",
+2026-12-03,2,70,70.3,row,12,,row,SZ (keep Document row),interpretive,"the bill's content, consistent with 70.1",
+2026-12-03,2,61,61.1,field,5,7,SJ,new value 'who has studied the Amoc for 35 years',"technical (span, both)","the full clause as written, as for Johnson in 55",
+2026-12-03,2,61,61.2,field,6,9,SS/SJ,AV's SS; SJ = 'published in the journal Science Advances',technical,"the lead sentence is the research's own content (Note 12f), so it cannot also be SJ (Note 23c)",
+2026-12-03,2,61,61.3,row,,2,row,AV (add),interpretive,"a specific finding credited to scientists, an expert group (Note 11a)",
+2026-12-03,2,61,61.4,row,,3,row,"new Document row (SD 'research'), all of p4",shared error,'they' is the research team; matches p12's Document row (B6),
+2026-12-03,2,61,61.5,row,,8,row,"AV (add), SS from 'However'",technical miss (SZ),'expected by scientists' is an expert group's assessment (Note 11a),
+2026-12-03,2,94,94.1,field,1,1,SS,SZ (keep 'remembers' sentence),technical miss (AV),'remembers' is a recounting verb (v62 Note 11a),
+2026-12-03,2,94,94.2,field,3,3,SJ,SZ,technical miss (AV),the reporter frames why her view matters,
+2026-12-03,2,94,94.3,field,6,7,SS,SZ (keep 'As Williams pointed out...'),interpretive,Bolton is primary; Williams's agreement is nested (Note 12e; user 2026-11-19),
+2026-12-03,2,94,94.4,field,7,8,SS,AV (lead out),interpretive,"reporter's framing tied to Bolton only by 'saw' (Notes 11a, 12f)",
+2026-12-03,2,112,112.1,field,3,3,SJ,AV,technical miss (SZ),"his own situation, the reason he is speaking",
+2026-12-03,2,112,112.2,field,4,4,SJ,AV,technical miss (SZ),local: his quarantine,
+2026-12-03,2,112,112.3,field,8,9,SS,AV's SS + new Named Organization 'US' row for the first sentence,shared error,'US officials have said' is a separate attribution (Note 8),
+2026-12-03,2,112,112.4,field,11,12,SJ,SZ (blank),interpretive,context about other countries does not involve the source (Example 6a),
+2026-12-03,2,112,112.5,field,14,15,SJ,AV,technical miss (SZ),the CDC's monitoring work; he is its incident manager (D5),
+2026-12-03,3,108,108.1,field,4,4,SJ,AV,technical miss (SZ),reporter's lead-in inside her own sentence (Note 23c; item 35 kept case),
+2026-12-03,3,108,108.2,field,12,13,SJ,SZ (blank),interpretive,"biographical lead-in (subject, school) does not intersect the section's point; p23 already SJ on r13 (user 2026-12-03)",
+2026-12-03,3,108,108.3,field,14,15,SJ,SZ ('a former teacher who cofounded YVA'),technical (AV),'and serves as its program director' only restates the Title (Note 23c),
+2026-12-03,3,108,108.4,field,16,17,SJ,SZ,technical (AV),AV's first sentence only restates the Title (Note 23c),
+2026-12-03,3,108,108.5,field,18,19,SJ,AV,technical miss (SZ),"YVA's work, for a person in a titled role there, in her own paragraph (SJ def.)",
+2026-12-03,3,108,108.6,field,19,20,SJ,SZ (blank),technical (AV),p33 context sits in Estrada's paragraph and does not refer to Aniya (user 2026-12-03),
+2026-12-03,3,108,108.7,field,20,21,SJ,AV,interpretive,why an LA organizer is in the story; alternative: lead sentence into SS (Note 12f),
+2026-12-03,3,108,108.8,field,21,22,SJ,SZ,interpretive,"speaking at a public strike is acting in her role, not the pathway (Note 22)",
+2026-12-03,3,108,108.9,row,,12,row,AV (add Named Organization YVA row),technical miss (SZ),YVA named as producer of its Points of Unity (Name of Source def.),
+2026-12-03,3,108,108.10,shared,20,21,SJ,new value: + 'an organizer with Youth Climate Strike in Los Angeles',shared error,no Title + affiliation phrase is SJ (SJ def.),
+2026-12-03,3,108,108.11,shared,14,15,SJ,new value: + p26 first sentence (YVA curriculum tool kit),shared error,"YVA's work, same paragraph, she co-founded and directs YVA (SJ def.)",
+2026-12-03,3,122,122.1,row,13,,row,SZ (keep leaders row),technical miss (AV),'acknowledged' is a speech verb; 'leader' valid Title,
+2026-12-03,3,122,122.2,row,14,,row,SZ (keep Named Organization San Jose row),technical miss (AV),city named as producer of the greenhouse gas inventory,
+2026-12-03,3,122,122.3,row,20,,row,SZ (keep residents row),interpretive,'pushback' as voiced opposition; v63 candidate (prompt-revision-list.md Prospective v63 item 1),
+2026-12-03,3,122,122.4,field,24,21,SJ,SZ,interpretive,her role at the forum and her school; names/titles in span stay (Note 23c),
+2026-12-03,3,122,122.5,field,25,22,SJ,SZ,technical miss (AV),membership in the group that organized the forum (Note 23b),
+2026-12-03,4,74,74.1,field,4,9,SJ,SZ ('a longtime resident of San Ramon'),technical miss (AV),resident of the affected city (Note 23b); 'longtime' left out of SD stays in SJ,
+2026-12-03,4,74,74.2,field,5,15,SJ,"AV ('speaker, a student at Gale Ranch Middle School')",interpretive,"her role as a meeting speaker (Example 10, Note 23b)",
+2026-12-03,4,74,74.3,field,8,19,Name,SZ ('U.S. Department of the Interior'),technical (AV),name as written,
+2026-12-03,4,74,74.4,field,10,22,SD,AV ('speaker'),technical miss (SZ),'one of the first speakers' -> singular (Forming SD rule 3),
+2026-12-03,4,74,74.5,row,,1,row,SZ (leave out p1 'members of the public addressed the city council'),technical (AV),"says they spoke, no content attributed",
+2026-12-03,4,74,74.6,row,,3,row,AV (add p5 speakers row),technical miss (SZ),"'state their support', 'voice concern' attribute stated positions",
+2026-12-03,4,74,74.7,row,,4,row,AV (add p6 policy Document row) + SD 'policy',technical miss (SZ),terms of a policy (Note 12g); Name = policy's own title (Note 14),
+2026-12-03,4,74,74.8,row,,6,row,no row; p8 as SJ on Gupta r4 (SZ r2),interpretive,reporter's gloss of her quote; explains why she says it (SJ def.),
+2026-12-03,4,74,74.9,row,,7,row,no row; p9 s1 as SJ on the p13 speakers row,interpretive,who the speakers are (Note 23b); AV's SJ = own SS (Note 23c); housekeeping item 6 borderline case,
+2026-12-03,4,74,74.10,row,,10,row,AV (add Greg Carr),technical miss (SZ),'spoke in opposition' (Note 12 joint credit),
+2026-12-03,4,74,74.11,row,,11,row,AV (add Susie Ferris-Inderkum),technical miss (SZ),'spoke in opposition' (Note 12 joint credit),
+2026-12-03,4,74,74.12,row,,12,row,AV (add Unnamed Person) + SD 'citizen',technical miss (SZ),'spoke in opposition' (Note 12 joint credit); non-credentialing word -> SD,
+2026-12-03,4,74,74.13,row,,13,row,AV (add Jweinat),interpretive,motion voices a position ('echoing ... that only ... should be flown'); alternative: an action,
+2026-12-03,4,74,74.14,row,,14,row,"AV (add p13 speakers row), SJ = p9 s1 | speakers",technical miss (SZ),speakers' view; SJ marked by user as example of a SEMANTICALLY SUPERFLUOUS part ('speakers' adds nothing to part 1) -- v63 item 2,
+2026-12-03,4,74,74.15,row,,17,row,AV (add Bay Area Reporter),interpretive,outlet credited for its own earlier reporting (Source def.); alternative: reporter's context (12f),
+2026-12-03,4,74,74.16,row,,20,row,SZ (leave out Philz p18),interpretive,no attribution; stated as fact,
+2026-12-03,4,74,74.17,shared,5,15,SD,"new value 'speaker, student'",shared error,"'One speaker' -> 'speaker' (rule 3, as 74.4)",
+2026-12-03,4,74,74.18,shared,6,16,SJ,new value 'a teacher in San Ramon',shared error,"blanked 11-28 as Title restatement; Title cut to 'teacher' 11-30, so the place phrase is SJ (Title rule 4, Note 23b)",
