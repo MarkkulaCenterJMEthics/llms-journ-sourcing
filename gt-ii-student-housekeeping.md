@@ -2935,6 +2935,22 @@ Miliband rows -- no fix applied there, just a documented no-change call).]
   r20 and Sonali keep SZ's SJs. `122`: SZ's copy kept (leaders, inventory
   and residents-pushback rows stay; the pushback case is a v63 item).
   Hennessy keeps Title "serial entrepreneur" (settled in the migration).
+- **Dual-pair adjudication, batch 4, 2026-12-03 (74), the last GT-II pair.**
+  `74-San_Ramon_Pride.csv` 10 -> 18 rows; SZ's original and AV's copy in
+  `inter_coder_reliability/2026/`; 18 decisions in `adjudication-log.csv`.
+  New rows (from AV's copy): p5 speakers (Unnamed Group of People); p6 Use
+  of City Flag Poles and Flag Display Policy (Document, SD "policy" added);
+  p11 Greg Carr, Susie Ferris-Inderkum, and the citizen calling themself
+  "Make San Ramon Great Again" (Unnamed Person, SD "citizen" added); p12
+  Jweinat; p13 several of the speakers (SJ: p9's self-description |
+  speakers -- the worked example for v63 item 2, superfluous SJ parts); p15
+  Bay Area Reporter. Not added: AV's p1 "members of the public", p8 Gupta
+  gloss (now SJ on Gupta's email row), p9 self-description (now SJ on the
+  p13 speakers row; housekeeping item 6's borderline case), p18 Philz.
+  Changed: student SD "speaker, student", SJ "speaker, a student at Gale
+  Ranch Middle School"; Gardner SJ "a teacher in San Ramon" restored (blanked
+  11-28 as a Title repeat; her Title became "teacher" 11-30); Hixon SD
+  "speaker".
 
 ### AV
 

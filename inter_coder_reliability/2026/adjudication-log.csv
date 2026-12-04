@@ -49,3 +49,21 @@ date,batch,story,item,kind,sz_row,av_row,field,decision,class,reason
 2026-12-03,3,122,122.3,row,20,,row,SZ (keep residents row),interpretive,'pushback' as voiced opposition; v63 candidate (prompt-revision-list.md Prospective v63 item 1)
 2026-12-03,3,122,122.4,field,24,21,SJ,SZ,interpretive,her role at the forum and her school; names/titles in span stay (Note 23c)
 2026-12-03,3,122,122.5,field,25,22,SJ,SZ,technical miss (AV),membership in the group that organized the forum (Note 23b)
+2026-12-03,4,74,74.1,field,4,9,SJ,SZ ('a longtime resident of San Ramon'),technical miss (AV),resident of the affected city (Note 23b); 'longtime' left out of SD stays in SJ
+2026-12-03,4,74,74.2,field,5,15,SJ,"AV ('speaker, a student at Gale Ranch Middle School')",interpretive,"her role as a meeting speaker (Example 10, Note 23b)"
+2026-12-03,4,74,74.3,field,8,19,Name,SZ ('U.S. Department of the Interior'),technical (AV),name as written
+2026-12-03,4,74,74.4,field,10,22,SD,AV ('speaker'),technical miss (SZ),'one of the first speakers' -> singular (Forming SD rule 3)
+2026-12-03,4,74,74.5,row,,1,row,SZ (leave out p1 'members of the public addressed the city council'),technical (AV),"says they spoke, no content attributed"
+2026-12-03,4,74,74.6,row,,3,row,AV (add p5 speakers row),technical miss (SZ),"'state their support', 'voice concern' attribute stated positions"
+2026-12-03,4,74,74.7,row,,4,row,AV (add p6 policy Document row) + SD 'policy',technical miss (SZ),terms of a policy (Note 12g); Name = policy's own title (Note 14)
+2026-12-03,4,74,74.8,row,,6,row,no row; p8 as SJ on Gupta r4 (SZ r2),interpretive,reporter's gloss of her quote; explains why she says it (SJ def.)
+2026-12-03,4,74,74.9,row,,7,row,no row; p9 s1 as SJ on the p13 speakers row,interpretive,who the speakers are (Note 23b); AV's SJ = own SS (Note 23c); housekeeping item 6 borderline case
+2026-12-03,4,74,74.10,row,,10,row,AV (add Greg Carr),technical miss (SZ),'spoke in opposition' (Note 12 joint credit)
+2026-12-03,4,74,74.11,row,,11,row,AV (add Susie Ferris-Inderkum),technical miss (SZ),'spoke in opposition' (Note 12 joint credit)
+2026-12-03,4,74,74.12,row,,12,row,AV (add Unnamed Person) + SD 'citizen',technical miss (SZ),'spoke in opposition' (Note 12 joint credit); non-credentialing word -> SD
+2026-12-03,4,74,74.13,row,,13,row,AV (add Jweinat),interpretive,motion voices a position ('echoing ... that only ... should be flown'); alternative: an action
+2026-12-03,4,74,74.14,row,,14,row,"AV (add p13 speakers row), SJ = p9 s1 | speakers",technical miss (SZ),speakers' view; SJ marked by user as example of a SEMANTICALLY SUPERFLUOUS part ('speakers' adds nothing to part 1) -- v63 item 2
+2026-12-03,4,74,74.15,row,,17,row,AV (add Bay Area Reporter),interpretive,outlet credited for its own earlier reporting (Source def.); alternative: reporter's context (12f)
+2026-12-03,4,74,74.16,row,,20,row,SZ (leave out Philz p18),interpretive,no attribution; stated as fact
+2026-12-03,4,74,74.17,shared,5,15,SD,"new value 'speaker, student'",shared error,"'One speaker' -> 'speaker' (rule 3, as 74.4)"
+2026-12-03,4,74,74.18,shared,6,16,SJ,new value 'a teacher in San Ramon',shared error,"blanked 11-28 as Title restatement; Title cut to 'teacher' 11-30, so the place phrase is SJ (Title rule 4, Note 23b)"
