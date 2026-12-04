@@ -219,6 +219,7 @@ SEED = 62                  # best-effort repeatability where supported
 MAX_TOKENS = 32000
 MAX_ATTEMPTS = 5   # with waits of 15, 30, 45, 60 s -- rides out short upstream timeouts (504s)
 REQUEST_TIMEOUT_S = 900
+CALL_WALL_CAP_S = 45 * 60  # per attempt; DeepSeek V4 Pro's longest expected story is ~22 min
 
 HEADER = ["Sourced Statement", "Type of Source", "Name of Source",
           "Title of Source", "Source Descriptors", "Source Justification"]
@@ -525,19 +526,33 @@ def call(api_key: str, model: str, messages: list, max_tokens: int = MAX_TOKENS,
     meta = finish_reason and the model/provider OpenRouter actually served."""
     headers = {"Authorization": f"Bearer {api_key}", "Content-Type": "application/json"}
     last = None
+    timeouts = 0
     for attempt in range(1, MAX_ATTEMPTS + 1):
         try:
             t0 = time.time()
-            r = requests.post(OPENROUTER_URL, headers=headers, json=request_body(model, messages, max_tokens),
-                              timeout=REQUEST_TIMEOUT_S)
-            r.raise_for_status()
-            data = r.json()
+            # stream the body so a wall-clock cap can be enforced: OpenRouter sends keep-alive
+            # bytes while a model works, so the read timeout alone never fires on a hung call
+            # (seen 2026-12-03: Qwen3.8 Flash on story 160, 26+ min with no result)
+            with requests.post(OPENROUTER_URL, headers=headers, json=request_body(model, messages, max_tokens),
+                               timeout=REQUEST_TIMEOUT_S, stream=True) as r:
+                r.raise_for_status()
+                chunks = []
+                for chunk in r.iter_content(chunk_size=8192):
+                    chunks.append(chunk)
+                    if time.time() - t0 > CALL_WALL_CAP_S:
+                        raise TimeoutError(f"no complete response after {CALL_WALL_CAP_S // 60} min (wall-clock cap)")
+            data = json.loads(b"".join(chunks).decode("utf-8"))
             if "error" in data and not data.get("choices"):
                 raise ValueError(str(data["error"]))
             text = data["choices"][0]["message"]["content"] or ""
             if len(text.strip()) < 10:
                 raise ValueError("response too short (finish_reason=%s)" % data["choices"][0].get("finish_reason"))
             choice = data["choices"][0]
+            # a provider error mid-stream ends the response with finish_reason "error"
+            # (seen 2026-12-03: Qwen3.8 Flash cut off mid-row, $0): partial table, so
+            # retry like any other failure instead of saving it as ok
+            if choice.get("finish_reason") == "error":
+                raise ValueError("provider error mid-response (finish_reason=error)")
             # OpenRouter normalizes finish_reason ("stop", "length", ...); the
             # provider's own value is native_finish_reason
             meta = {"finish_reason": choice.get("finish_reason") or choice.get("native_finish_reason") or "",
@@ -548,6 +563,10 @@ def call(api_key: str, model: str, messages: list, max_tokens: int = MAX_TOKENS,
             print(f"    {label + ' ' if label else ''}attempt {attempt}/{MAX_ATTEMPTS} failed: {e}", flush=True)
             if "402" in str(e):  # out of credit: retrying won't help
                 break
+            if isinstance(e, TimeoutError):  # wall-clock cap: a second hang ends the call
+                timeouts += 1
+                if timeouts >= 2:
+                    break
             if attempt < MAX_ATTEMPTS:
                 time.sleep(15 * attempt)
     raise RuntimeError(f"call failed: {last}")
