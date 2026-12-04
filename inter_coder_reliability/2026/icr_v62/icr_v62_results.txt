@@ -1,0 +1,27 @@
+ICR, v62 schema: 13 adjudicated GT-II dual-coded pairs (SZ vs AV)
+
+V1 = interpretive + technical (copies as coded); V2 = interpretive only (technical misses and
+shared errors corrected from adjudication-log.csv). Items = aligned row pairs; a row only one coder
+has counts against Sourced Statements and is left out of the other fields (the SS gate).
+
+V1: 201 items, 25 with a row from only one coder
+V2: 201 items, 9 with a row from only one coder
+
+Krippendorff's alpha              V1        V2
+  Sourced Statements               0.8510    0.9451
+  Type of Source                   0.9752    0.9898
+  Name of Source                   0.9816    0.9901
+  Title of Source                  0.9777    0.9877
+  Source Descriptors               0.9792    0.9910
+  Source Justification             0.6627    0.9185
+  Type of Source: Gwet AC1         0.9877    0.9943
+
+Plain agreement (benchmark matching rules)   V1              V2
+  (SS: identical statement, over all items; other fields: over items both coded;
+   Name fuzzy >= 90; Title same wording; SD same descriptor set; SJ token F1 >= 0.5)
+  Sourced Statements             166/201 =  82.6%  186/201 =  92.5%
+  Type of Source                 174/176 =  98.9%  191/192 =  99.5%
+  Name of Source                 173/176 =  98.3%  190/192 =  99.0%
+  Title of Source                172/176 =  97.7%  190/192 =  99.0%
+  Source Descriptors             174/176 =  98.9%  191/192 =  99.5%
+  Source Justification           153/176 =  86.9%  185/192 =  96.4%

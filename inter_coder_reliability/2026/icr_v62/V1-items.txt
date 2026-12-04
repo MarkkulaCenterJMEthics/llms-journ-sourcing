@@ -1,0 +1,4638 @@
+
+============================================================
+Calculating ICR for column: Sourced Statements
+============================================================
+
+Distances for all 201 items:
+--------------------------------------------------------------------------------
+Item 1: Distance = 0.0000
+  Annotator1: Speaking at Stoneridge Shopping Center in Pleasanton on Sunday, hours before Swalwell dropped out, J...
+  Annotator2: Speaking at Stoneridge Shopping Center in Pleasanton on Sunday, hours before Swalwell dropped out, J...
+
+Item 2: Distance = 0.0000
+  Annotator1: “It just seems a little too opportunistic that it happens at this moment,” she said. “I think that t...
+  Annotator2: “It just seems a little too opportunistic that it happens at this moment,” she said. “I think that t...
+
+Item 3: Distance = -0.0000
+  Annotator1: At the same location, Melissa Estepa of Hayward said she felt let down by a candidate she had once v...
+  Annotator2: At the same location, Melissa Estepa of Hayward said she felt let down by a candidate she had once v...
+
+Item 4: Distance = -0.0000
+  Annotator1: “I was really excited about him and thought he would be the prime candidate,” she said. “It’s just a...
+  Annotator2: “I was really excited about him and thought he would be the prime candidate,” she said. “It’s just a...
+
+Item 5: Distance = 0.0000
+  Annotator1: Swalwell announced Sunday that he was dropping out of the governor’s race as pressure mounted from f...
+  Annotator2: Swalwell announced Sunday that he was dropping out of the governor’s race as pressure mounted from f...
+
+Item 6: Distance = -0.0000
+  Annotator1: The swift political downfall accelerated Friday after the San Francisco Chronicle published intervie...
+  Annotator2: The swift political downfall accelerated Friday after the San Francisco Chronicle published intervie...
+
+Item 7: Distance = -0.0000
+  Annotator1: Later Friday, CNN aired an interview with the same woman and reported that three additional women al...
+  Annotator2: Later Friday, CNN aired an interview with the same woman and reported that three additional women al...
+
+Item 8: Distance = 0.0000
+  Annotator1: Swalwell has denied the allegations, calling them “flat false,” and said in a video posted Friday th...
+  Annotator2: Swalwell has denied the allegations, calling them “flat false,” and said in a video posted Friday th...
+
+Item 9: Distance = 0.0000
+  Annotator1: “I will fight them with everything that I have,” he said.
+  Annotator2: “I will fight them with everything that I have,” he said.
+
+Item 10: Distance = 0.0000
+  Annotator1: The Alameda County District Attorney’s Office said it is evaluating whether any alleged criminal con...
+  Annotator2: The Alameda County District Attorney’s Office said it is evaluating whether any alleged criminal con...
+
+Item 11: Distance = 0.0000
+  Annotator1: The Manhattan District Attorney’s Office has also reportedly opened an investigation into the 2024 a...
+  Annotator2: The Manhattan District Attorney’s Office has also reportedly opened an investigation into the 2024 a...
+
+Item 12: Distance = 0.0000
+  Annotator1: “The committee has begun an investigation and will gather additional information regarding whether R...
+  Annotator2: “The committee has begun an investigation and will gather additional information regarding whether R...
+
+Item 13: Distance = -0.0000
+  Annotator1: Rep. Ro Khanna, D-Santa Clara, said he supports ethics and law enforcement investigations, telling F...
+  Annotator2: Rep. Ro Khanna, D-Santa Clara, said he supports ethics and law enforcement investigations, telling F...
+
+Item 14: Distance = 0.0000
+  Annotator1: Rep. Sam Liccardo, D-San José, said credible claims require a full investigation and that Swalwell s...
+  Annotator2: Rep. Sam Liccardo, D-San José, said credible claims require a full investigation and that Swalwell s...
+
+Item 15: Distance = -0.0000
+  Annotator1: Rep. Jared Huffman, D-California, said he would support expelling Swalwell from Congress if he does ...
+  Annotator2: Rep. Jared Huffman, D-California, said he would support expelling Swalwell from Congress if he does ...
+
+Item 16: Distance = 0.0000
+  Annotator1: More than 50 former staffers of Swalwell issued a public letter calling the allegations “serious” an...
+  Annotator2: More than 50 former staffers of Swalwell issued a public letter calling the allegations “serious” an...
+
+Item 17: Distance = 0.0000
+  Annotator1: “We believe her,” the letter said, adding that the allegations “cannot be dismissed or deflected” an...
+  Annotator2: “We believe her,” the letter said, adding that the allegations “cannot be dismissed or deflected” an...
+
+Item 18: Distance = -0.0000
+  Annotator1: He didn’t learn about “Quantum City” from the governor or the mayor, but from a teach-in at his loca...
+  Annotator2: He didn’t learn about “Quantum City” from the governor or the mayor, but from a teach-in at his loca...
+
+Item 19: Distance = 0.0000
+  Annotator1: “Why is there $9 billion for something nobody understands, for something people didn’t ask for,” Whi...
+  Annotator2: “Why is there $9 billion for something nobody understands, for something people didn’t ask for,” Whi...
+
+Item 20: Distance = -0.0000
+  Annotator1: Since then, they have committed hundreds of millions in taxpayer money in partnership with the Penta...
+  Annotator2: Since then, they have committed hundreds of millions in taxpayer money in partnership with the Penta...
+
+Item 21: Distance = 0.0000
+  Annotator1: Residents told Capital B that their fight is less about opposing new technology than questioning why...
+  Annotator2: Residents told Capital B that their fight is less about opposing new technology than questioning why...
+
+Item 22: Distance = 0.0000
+  Annotator1: “We deserve resources, and we also, most importantly, deserve autonomy over our own communities,” sa...
+  Annotator2: “We deserve resources, and we also, most importantly, deserve autonomy over our own communities,” sa...
+
+Item 23: Distance = -0.0000
+  Annotator1: Eliza Glezer, assistant deputy director for the Illinois Department of Commerce and Economic Opportu...
+  Annotator2: Eliza Glezer, assistant deputy director for the Illinois Department of Commerce and Economic Opportu...
+
+Item 24: Distance = -0.0000
+  Annotator1: “This process ensures residents have a real voice in shaping how neighborhood revitalization happens...
+  Annotator2: “This process ensures residents have a real voice in shaping how neighborhood revitalization happens...
+
+Item 25: Distance = 0.0000
+  Annotator1: “If we lose this battle to our rivals in the world, and I’m speaking specifically for example, China...
+  Annotator2: “If we lose this battle to our rivals in the world, and I’m speaking specifically for example, China...
+
+Item 26: Distance = 0.0000
+  Annotator1: The state’s quantum bet is also about jobs, and supporters say the federal subsidies are necessary.
+  Annotator2: The state’s quantum bet is also about jobs, and supporters say the federal subsidies are necessary.
+
+Item 27: Distance = -0.0000
+  Annotator1: Residents said the numbers are small — and lopsided.
+  Annotator2: Residents said the numbers are small — and lopsided.
+
+Item 28: Distance = -0.0000
+  Annotator1: According to state records and company announcements, the supercomputer complex will employ roughly ...
+  Annotator2: According to state records and company announcements, the supercomputer complex will employ roughly ...
+
+Item 29: Distance = -0.0000
+  Annotator1: According to state records and company announcements, the supercomputer complex will employ roughly ...
+  Annotator2: According to state records and company announcements, the supercomputer complex will employ roughly ...
+
+Item 30: Distance = 0.0000
+  Annotator1: However, Glezer, the state official, told Capital B that “once the campus is up and running,” invest...
+  Annotator2: However, Glezer, the state official, told Capital B that “once the campus is up and running,” invest...
+
+Item 31: Distance = -0.0000
+  Annotator1: Whirley said he has heard that kind of language before but is still not exactly sure what quantum co...
+  Annotator2: Whirley said he has heard that kind of language before but is still not exactly sure what quantum co...
+
+Item 32: Distance = 0.0000
+  Annotator1: Scholars note that quantum tools could theoretically help tackle health care access, climate resilie...
+  Annotator2: Scholars note that quantum tools could theoretically help tackle health care access, climate resilie...
+
+Item 33: Distance = 0.0000
+  Annotator1: Simply giving communities access to advanced computing does not deliver justice, experts said.
+  Annotator2: Simply giving communities access to advanced computing does not deliver justice, experts said.
+
+Item 34: Distance = 0.0000
+  Annotator1: “I am all for advancement, but Americans are sloppy,” resident Stephanie Williams said. “Everybody w...
+  Annotator2: “I am all for advancement, but Americans are sloppy,” resident Stephanie Williams said. “Everybody w...
+
+Item 35: Distance = 0.0000
+  Annotator1: “People deserve to have agency in their homes. We’re the folks that make up this place,” said Andrew...
+  Annotator2: “People deserve to have agency in their homes. We’re the folks that make up this place,” said Andrew...
+
+Item 36: Distance = 0.0000
+  Annotator1: Torrence also spoke to what he said were larger politics at play.
+  Annotator2: Torrence also spoke to what he said were larger politics at play.
+
+Item 37: Distance = 0.0000
+  Annotator1: “You have Black and brown folks — immigrants — right now shuttered in their homes because they’re af...
+  Annotator2: “You have Black and brown folks — immigrants — right now shuttered in their homes because they’re af...
+
+Item 38: Distance = -0.0000
+  Annotator1: “I think that people need to know that the people that they will be displacing aren’t going to have ...
+  Annotator2: “I think that people need to know that the people that they will be displacing aren’t going to have ...
+
+Item 39: Distance = 0.0000
+  Annotator1: All of which, advocates argue, are being concentrated in already overburdened communities.
+  Annotator2: All of which, advocates argue, are being concentrated in already overburdened communities.
+
+Item 40: Distance = 0.0000
+  Annotator1: “We are living in a sick environment,” Williams added. “We should be leading the champion fight on e...
+  Annotator2: “We are living in a sick environment,” Williams added. “We should be leading the champion fight on e...
+
+Item 41: Distance = -0.0000
+  Annotator1: In late 2025, residents organizing under the name Southside Together gathered signatures for a refer...
+  Annotator2: In late 2025, residents organizing under the name Southside Together gathered signatures for a refer...
+
+Item 42: Distance = 0.0000
+  Annotator1: The petition met the signature threshold, but in January the Chicago Board of Elections voted to str...
+  Annotator2: The petition met the signature threshold, but in January the Chicago Board of Elections voted to str...
+
+Item 43: Distance = -0.0000
+  Annotator1: “We did everything we’re told is ‘how you participate,’” McGruder said. “And then they basically sai...
+  Annotator2: “We did everything we’re told is ‘how you participate,’” McGruder said. “And then they basically sai...
+
+Item 44: Distance = -0.0000
+  Annotator1: Mayor Johnson, who campaigned on fighting environmental racism, has promised the machine will “revol...
+  Annotator2: Mayor Johnson, who campaigned on fighting environmental racism, has promised the machine will “revol...
+
+Item 45: Distance = 0.0000
+  Annotator1: “If you say you’re for Black and brown communities and for the environment, your actions have to mat...
+  Annotator2: “If you say you’re for Black and brown communities and for the environment, your actions have to mat...
+
+Item 46: Distance = 0.0000
+  Annotator1: Residents told Capital B they want funding funneled into increasing access to nutritious food and me...
+  Annotator2: Residents told Capital B they want funding funneled into increasing access to nutritious food and me...
+
+Item 47: Distance = 0.0000
+  Annotator1: He said he doesn’t know if his community will win, but the momentum is growing — even in his own hom...
+  Annotator2: He said he doesn’t know if his community will win, but the momentum is growing — even in his own hom...
+
+Item 48: Distance = 0.0000
+  Annotator1: McGruder said it is simple: “We just need them to stop deciding for us. Once you build something lik...
+  Annotator2: McGruder said it is simple: “We just need them to stop deciding for us. Once you build something lik...
+
+Item 49: Distance = -0.0000
+  Annotator1: Scientists called the new finding “very concerning” as a collapse would have catastrophic consequenc...
+  Annotator2: Scientists called the new finding “very concerning” as a collapse would have catastrophic consequenc...
+
+Item 50: Distance = 0.0000
+  Annotator1: Dr Valentin Portmann, at the Inria Centre de recherche Bordeaux Sud-Ouest in France and who led the ...
+  Annotator2: Dr Valentin Portmann, at the Inria Centre de recherche Bordeaux Sud-Ouest in France and who led the ...
+
+Item 51: Distance = 0.0000
+  Annotator1: Prof Stefan Rahmstorf, at the Potsdam Institute for Climate Impact Research in Germany, said: “This ...
+  Annotator2: Prof Stefan Rahmstorf, at the Potsdam Institute for Climate Impact Research in Germany, said: “This ...
+
+Item 52: Distance = 0.0000
+  Annotator1: He added: “I now am increasingly worried that we may well pass that Amoc shutdown tipping point, whe...
+  Annotator2: He added: “I now am increasingly worried that we may well pass that Amoc shutdown tipping point, whe...
+
+Item 53: Distance = 0.0000
+  Annotator1: Rahmstorf, who has studied the Amoc for 35 years, has said a collapse must be avoided “at all costs”...
+  Annotator2: Rahmstorf, who has studied the Amoc for 35 years, has said a collapse must be avoided “at all costs”...
+
+Item 54: Distance = 0.1862
+  Annotator1: They found a method called ridge regression, which had been little used in climate science before no...
+  Annotator2: The new research, published in the journal Science Advances, explored four different ways of using r...
+
+Item 55: Distance = 0.0000
+  Annotator1: This makes the work “very credible”, said Rahmstorf.
+  Annotator2: This makes the work “very credible”, said Rahmstorf.
+
+Item 56: Distance = -0.0000
+  Annotator1: Rahmstorf said Amoc slowdown in 2100 may be even greater than in the new, pessimistic assessment. Th...
+  Annotator2: Rahmstorf said Amoc slowdown in 2100 may be even greater than in the new, pessimistic assessment. Th...
+
+Item 57: Distance = 1.0000
+  Annotator1: MISSING_VALUE
+  Annotator2: Scientists spotted warning signs of a tipping point in 2021 and know that the Amoc has collapsed in ...
+
+Item 58: Distance = 1.0000
+  Annotator1: MISSING_VALUE
+  Annotator2: They found an estimated slowdown of 42% to 58% in 2100, a level almost certain to end in collapse.
+
+Item 59: Distance = 1.0000
+  Annotator1: MISSING_VALUE
+  Annotator2: However, a major weakening is now expected by scientists and that alone could have serious impacts i...
+
+Item 60: Distance = 0.1523
+  Annotator1: His Save Willy Act would establish a “whale desk” at San Francisco’s Coast Guard station, creating a...
+  Annotator2: Meanwhile, South Bay Rep. Sam Liccardo is also introducing federal legislation on Wednesday with par...
+
+Item 61: Distance = 0.0000
+  Annotator1: Also, last year, U.S. government scientists reported gray whale numbers were not bouncing back from ...
+  Annotator2: Also, last year, U.S. government scientists reported gray whale numbers were not bouncing back from ...
+
+Item 62: Distance = 0.0000
+  Annotator1: “It’s a really big and positive step forward in maximizing whale protection in California,” said Jes...
+  Annotator2: “It’s a really big and positive step forward in maximizing whale protection in California,” said Jes...
+
+Item 63: Distance = -0.0000
+  Annotator1: Researchers estimate it has reduced the risk of death by ship strike for whales in the area by 40%.
+  Annotator2: Researchers estimate it has reduced the risk of death by ship strike for whales in the area by 40%.
+
+Item 64: Distance = -0.0000
+  Annotator1: “It’s been really exciting to see the conservation wins we’ve been able to achieve in specific areas...
+  Annotator2: “It’s been really exciting to see the conservation wins we’ve been able to achieve in specific areas...
+
+Item 65: Distance = 0.0000
+  Annotator1: But, Morten said, studying the problem of whale-ship collisions also highlighted that “the way we ha...
+  Annotator2: But, Morten said, studying the problem of whale-ship collisions also highlighted that “the way we ha...
+
+Item 66: Distance = 0.0000
+  Annotator1: That, she said, is why Wednesday’s expansion of the program is so important.
+  Annotator2: That, she said, is why Wednesday’s expansion of the program is so important.
+
+Item 67: Distance = -0.0000
+  Annotator1: Morten describes industry reaction to the statewide expansion of Blue Whales Blue Skies as “mixed.” ...
+  Annotator2: Morten describes industry reaction to the statewide expansion of Blue Whales Blue Skies as “mixed.” ...
+
+Item 68: Distance = -0.0000
+  Annotator1: “There’s basically nowhere else on Earth where you can almost guarantee that if you’re out on a boat...
+  Annotator2: “There’s basically nowhere else on Earth where you can almost guarantee that if you’re out on a boat...
+
+Item 69: Distance = 0.0000
+  Annotator1: Recent research out of Sonoma State University and the Marine Mammal Center in Sausalito estimates t...
+  Annotator2: Recent research out of Sonoma State University and the Marine Mammal Center in Sausalito estimates t...
+
+Item 70: Distance = 0.0000
+  Annotator1: Federal scientists at the National Oceanic and Atmospheric Administration believe changes in gray wh...
+  Annotator2: Federal scientists at the National Oceanic and Atmospheric Administration believe changes in gray wh...
+
+Item 71: Distance = 1.0000
+  Annotator1: The legislation introduced Wednesday by Sam Liccardo would seek to help whales by directing the Coas...
+  Annotator2: MISSING_VALUE
+
+Item 72: Distance = 0.0000
+  Annotator1: “Researchers track these whales daily, but we can scale their impact by crowd-sourcing data from the...
+  Annotator2: “Researchers track these whales daily, but we can scale their impact by crowd-sourcing data from the...
+
+Item 73: Distance = 0.0000
+  Annotator1: The San Ramon City Council voted 3-1 April 14 to fly the Progress Pride flag this year, with Council...
+  Annotator2: The San Ramon City Council voted 3-1 April 14 to fly the Progress Pride flag this year, with Council...
+
+Item 74: Distance = -0.0000
+  Annotator1: Anuradha Gupta, the chapter president of PFLAG Danville-San Ramon Valley, wrote in an email, “We are...
+  Annotator2: Anuradha Gupta, the chapter president of PFLAG Danville-San Ramon Valley, wrote in an email, “We are...
+
+Item 75: Distance = -0.0000
+  Annotator1: Gupta wrote in an email that members from the local groups PFLAG Danville-San Ramon Valley and San R...
+  Annotator2: Gupta wrote in an email that members from the local groups PFLAG Danville-San Ramon Valley and San R...
+
+Item 76: Distance = -0.0000
+  Annotator1: “I was really happy to hear that this year, too, the Progressive flag will fly,” said Shailaja Dixit...
+  Annotator2: “I was really happy to hear that this year, too, the Progressive flag will fly,” said Shailaja Dixit...
+
+Item 77: Distance = 0.0000
+  Annotator1: One speaker, a student at Gale Ranch Middle School, said that the Pride flag shows that San Ramon is...
+  Annotator2: One speaker, a student at Gale Ranch Middle School, said that the Pride flag shows that San Ramon is...
+
+Item 78: Distance = -0.0000
+  Annotator1: Allison Gardner, a teacher in San Ramon, said, “We deserve much more than to have our fight with the...
+  Annotator2: Allison Gardner, a teacher in San Ramon, said, “We deserve much more than to have our fight with the...
+
+Item 79: Distance = 0.0000
+  Annotator1: Taking the opposite tact from San Ramon, the Petaluma City Schools Board of Education recently voted...
+  Annotator2: Taking the opposite tact from San Ramon, the Petaluma City Schools Board of Education recently voted...
+
+Item 80: Distance = 0.0000
+  Annotator1: The U.S. Department of the Interior recently announced its intention to return the Pride flag to the...
+  Annotator2: The U.S. Department of the Interior recently announced its intention to return the Pride flag to the...
+
+Item 81: Distance = 0.0000
+  Annotator1: Per state law, the San Ramon councilmembers did not respond to any of the comments from the public, ...
+  Annotator2: Per state law, the San Ramon councilmembers did not respond to any of the comments from the public, ...
+
+Item 82: Distance = -0.0000
+  Annotator1: “Minority interest recognition allows a community to adapt to changing interests over time, and for ...
+  Annotator2: “Minority interest recognition allows a community to adapt to changing interests over time, and for ...
+
+Item 83: Distance = 1.0000
+  Annotator1: MISSING_VALUE
+  Annotator2: On Tuesday, members of the public addressed the city council ahead of it considering the fate of com...
+
+Item 84: Distance = 1.0000
+  Annotator1: MISSING_VALUE
+  Annotator2: Nineteen of the 24 speakers came to state their support for the raising of the Pride flag and to voi...
+
+Item 85: Distance = 1.0000
+  Annotator1: MISSING_VALUE
+  Annotator2: The resolution called into question is the Use of City Flag Poles and Flag Display Policy created in...
+
+Item 86: Distance = 1.0000
+  Annotator1: MISSING_VALUE
+  Annotator2: Gupta was referring to policies by President Donald Trump and his administration that, among other t...
+
+Item 87: Distance = 1.0000
+  Annotator1: MISSING_VALUE
+  Annotator2: Some speakers were concerned parents of LGBTQ youth and many described themselves as long-term San R...
+
+Item 88: Distance = 1.0000
+  Annotator1: MISSING_VALUE
+  Annotator2: During the April 14 City Council meeting, the routine procedure of passing the resolution for raisin...
+
+Item 89: Distance = 1.0000
+  Annotator1: MISSING_VALUE
+  Annotator2: During the April 14 City Council meeting, the routine procedure of passing the resolution for raisin...
+
+Item 90: Distance = 1.0000
+  Annotator1: MISSING_VALUE
+  Annotator2: During the April 14 City Council meeting, the routine procedure of passing the resolution for raisin...
+
+Item 91: Distance = 1.0000
+  Annotator1: MISSING_VALUE
+  Annotator2: Jweinat made the motion to pull the commemorative flag-raising resolution from the consent calendar ...
+
+Item 92: Distance = 1.0000
+  Annotator1: MISSING_VALUE
+  Annotator2: For several of the speakers, the Pride flag-raising represents safety, inclusion, and belonging in S...
+
+Item 93: Distance = 1.0000
+  Annotator1: MISSING_VALUE
+  Annotator2: This is one of many debates over Pride flag displays happening across the country, and is taking pla...
+
+Item 94: Distance = 1.0000
+  Annotator1: MISSING_VALUE
+  Annotator2: After widespread public backlash, Philz Coffee will keep Pride flags in its cafes, including its San...
+
+Item 95: Distance = 1.0000
+  Annotator1: Embrace Real Estate and 1823 Partners surprised even the closest real estate industry observers when...
+  Annotator2: MISSING_VALUE
+
+Item 96: Distance = 1.0000
+  Annotator1: Embrace Real Estate and 1823 Partners surprised even the closest real estate industry observers when...
+  Annotator2: MISSING_VALUE
+
+Item 97: Distance = 0.0000
+  Annotator1: The deal, which sources say is valued at around $75 million, stood out for two reasons.
+  Annotator2: The deal, which sources say is valued at around $75 million, stood out for two reasons.
+
+Item 98: Distance = 0.0800
+  Annotator1: The deal, sources say, started with conversations between Jamestown and a Colorado-based developer c...
+  Annotator2: The deal, sources say, started with conversations between Jamestown and a Colorado-based developer c...
+
+Item 99: Distance = 1.0000
+  Annotator1: While 1823 Partners is an independent company, press releases and public interviews with CEO Anant B...
+  Annotator2: MISSING_VALUE
+
+Item 100: Distance = 0.0000
+  Annotator1: “We are building a private asset manager at JAB that will be only about investing in insurance and o...
+  Annotator2: “We are building a private asset manager at JAB that will be only about investing in insurance and o...
+
+Item 101: Distance = -0.0000
+  Annotator1: “I’m permanent equity, not private equity,” he added.
+  Annotator2: “I’m permanent equity, not private equity,” he added.
+
+Item 102: Distance = 0.0000
+  Annotator1: A spokesperson for 1823 Partners said JAB Insurance is its inaugural client, and Ghirardelli Square ...
+  Annotator2: A spokesperson for 1823 Partners said JAB Insurance is its inaugural client, and Ghirardelli Square ...
+
+Item 103: Distance = 0.2669
+  Annotator1: Venus Williams remembers, at 14 years old, her mother sewing her first tennis skirt. “I fell in love...
+  Annotator2: “I fell in love,” Williams said at this morning’s press conference for the 2026 Met Gala and exhibit...
+
+Item 104: Distance = 0.0000
+  Annotator1: “Fashion distinguished me from my fellow players—because it was a contest,” she said with a sly smil...
+  Annotator2: “Fashion distinguished me from my fellow players—because it was a contest,” she said with a sly smil...
+
+Item 105: Distance = 0.0000
+  Annotator1: “Something that I’ve admired about clothing and dress is that it has the power to do two things,” sh...
+  Annotator2: “Something that I’ve admired about clothing and dress is that it has the power to do two things,” sh...
+
+Item 106: Distance = 0.0000
+  Annotator1: “This is truly a significant moment for the institution’s history,” said Max Hollein, the museum’s d...
+  Annotator2: “This is truly a significant moment for the institution’s history,” said Max Hollein, the museum’s d...
+
+Item 107: Distance = 0.0000
+  Annotator1: Andrew Bolton, the curator in charge of the Costume Institute, weighed in on why, exactly, “Costume ...
+  Annotator2: Andrew Bolton, the curator in charge of the Costume Institute, weighed in on why, exactly, “Costume ...
+
+Item 108: Distance = 0.0835
+  Annotator1: As Williams pointed out, Bolton stressed how clothing is an opportunity to shape not just one’s body...
+  Annotator2: Or, as Bolton noted: “Even in its absence, dress persists—in ideals of beauty, in systems of meaning...
+
+Item 109: Distance = 0.1854
+  Annotator1: It’s for all those reasons that Bolton saw “Costume Art” as a rich, gutsy, and intellectually fecund...
+  Annotator2: “At once deeply personal and profoundly social, [fashion] is woven into the very fabric of the museu...
+
+Item 110: Distance = 0.1274
+  Annotator1: As Williams pointed out, Bolton stressed how clothing is an opportunity to shape not just one’s body...
+  Annotator2: As Williams pointed out, Bolton stressed how clothing is an opportunity to shape not just one’s body...
+
+Item 111: Distance = -0.0000
+  Annotator1: Here’s a look at some of the executives, according to the White House official, who was not authoriz...
+  Annotator2: Here’s a look at some of the executives, according to the White House official, who was not authoriz...
+
+Item 112: Distance = -0.0000
+  Annotator1: The billionaire, who also owns the social media platform X, feuded with Trump last summer in a war o...
+  Annotator2: The billionaire, who also owns the social media platform X, feuded with Trump last summer in a war o...
+
+Item 113: Distance = -0.0000
+  Annotator1: The CEO announced last month that his 15-year reign as the head of the technology company will come ...
+  Annotator2: The CEO announced last month that his 15-year reign as the head of the technology company will come ...
+
+Item 114: Distance = 0.0000
+  Annotator1: Nvidia must ensure that there is an adequate supply in the U.S., and the H200 chips must undergo a t...
+  Annotator2: Nvidia must ensure that there is an adequate supply in the U.S., and the H200 chips must undergo a t...
+
+Item 115: Distance = 0.0000
+  Annotator1: A year ago Ortberg said that he didn’t expect the U.S. trade war with China to forestall Boeing’s fi...
+  Annotator2: A year ago Ortberg said that he didn’t expect the U.S. trade war with China to forestall Boeing’s fi...
+
+Item 116: Distance = 1.0000
+  Annotator1: MISSING_VALUE
+  Annotator2: While insisting that Apple shift its iPhone manufacturing from China to the U.S., Trump imposed some...
+
+Item 117: Distance = -0.0000
+  Annotator1: “Still, growing up, we’d talk about Chevron in a good way. They give scholarships, sponsor the newsp...
+  Annotator2: “Still, growing up, we’d talk about Chevron in a good way. They give scholarships, sponsor the newsp...
+
+Item 118: Distance = -0.0000
+  Annotator1: Ibarra says she and many of her peers were compelled to join the climate justice movement because of...
+  Annotator2: Ibarra says she and many of her peers were compelled to join the climate justice movement because of...
+
+Item 119: Distance = 0.0000
+  Annotator1: “You can’t talk about the [climate] problem as though it’s about polar bears and melting ice caps. Y...
+  Annotator2: “You can’t talk about the [climate] problem as though it’s about polar bears and melting ice caps. Y...
+
+Item 120: Distance = 0.0000
+  Annotator1: In 2019, YVA rose to national fame when it confronted California senator Diane Feinstein about her r...
+  Annotator2: In 2019, YVA rose to national fame when it confronted California senator Diane Feinstein about her r...
+
+Item 121: Distance = -0.0000
+  Annotator1: One suggestion: Use this upcoming Earth Day, April 22, to plan activities at your school. YVA sugges...
+  Annotator2: One suggestion: Use this upcoming Earth Day, April 22, to plan activities at your school. YVA sugges...
+
+Item 122: Distance = -0.0000
+  Annotator1: “The climate justice movement has historically been portrayed as a white-led movement, focusing on t...
+  Annotator2: “The climate justice movement has historically been portrayed as a white-led movement, focusing on t...
+
+Item 123: Distance = 0.0000
+  Annotator1: “We as young people of color coming from low-income communities have not all seen ourselves in this ...
+  Annotator2: “We as young people of color coming from low-income communities have not all seen ourselves in this ...
+
+Item 124: Distance = -0.0000
+  Annotator1: She adds, "What we want as young people of color is for other young people of color to see us — to h...
+  Annotator2: She adds, "What we want as young people of color is for other young people of color to see us — to h...
+
+Item 125: Distance = -0.0000
+  Annotator1: According to YVA, centering frontline youth means meeting fellow students where they are on the issu...
+  Annotator2: According to YVA, centering frontline youth means meeting fellow students where they are on the issu...
+
+Item 126: Distance = 0.0000
+  Annotator1: Says Estrada, “We don’t see the climate crisis as separate from colonialism or white supremacy, but ...
+  Annotator2: Says Estrada, “We don’t see the climate crisis as separate from colonialism or white supremacy, but ...
+
+Item 127: Distance = 0.0000
+  Annotator1: She continues, "You can’t expect frontline communities to pick one issue. When we’re asking people t...
+  Annotator2: She continues, "You can’t expect frontline communities to pick one issue. When we’re asking people t...
+
+Item 128: Distance = 0.0000
+  Annotator1: She cared about energy efficiency and recycling in college, she recalls, but “the environmental club...
+  Annotator2: She cared about energy efficiency and recycling in college, she recalls, but “the environmental club...
+
+Item 129: Distance = -0.0000
+  Annotator1: “I don’t see myself as an adult ally," says Jong. "I really look at it as a co-conspirator.”
+  Annotator2: “I don’t see myself as an adult ally," says Jong. "I really look at it as a co-conspirator.”
+
+Item 130: Distance = -0.0000
+  Annotator1: “If you ask, ‘Are you impacted by climate change?,’ no one raises their hand. But if you ask, ‘Have ...
+  Annotator2: “If you ask, ‘Are you impacted by climate change?,’ no one raises their hand. But if you ask, ‘Have ...
+
+Item 131: Distance = 0.0000
+  Annotator1: Those in-person conversations are key for YVA members like Estrada. “It’s different than just postin...
+  Annotator2: Those in-person conversations are key for YVA members like Estrada. “It’s different than just postin...
+
+Item 132: Distance = -0.0000
+  Annotator1: “I haven’t always had the skills of an activist. I used poetry to explain the need for justice,” say...
+  Annotator2: “I haven’t always had the skills of an activist. I used poetry to explain the need for justice,” say...
+
+Item 133: Distance = -0.0000
+  Annotator1: Aniya says that collaborative music videos like YVA’s “No One Is Disposable” track, which dropped on...
+  Annotator2: Aniya says that collaborative music videos like YVA’s “No One Is Disposable” track, which dropped on...
+
+Item 134: Distance = 0.0000
+  Annotator1: “When you’re building a movement, you have to replenish each other and yourself. You have to be in c...
+  Annotator2: “When you’re building a movement, you have to replenish each other and yourself. You have to be in c...
+
+Item 135: Distance = 0.0000
+  Annotator1: Aniya adds, “Take breaks. You don’t have to commit every part of your life to do this. Do things tha...
+  Annotator2: Aniya adds, “Take breaks. You don’t have to commit every part of your life to do this. Do things tha...
+
+Item 136: Distance = -0.0000
+  Annotator1: Sim Bilal, 20, an organizer with Youth Climate Strike in Los Angeles, says, “We’ve been working with...
+  Annotator2: Sim Bilal, 20, an organizer with Youth Climate Strike in Los Angeles, says, “We’ve been working with...
+
+Item 137: Distance = -0.0000
+  Annotator1: As wildfires rage and seas rise, more youth are feeling the words of Sonali Mascarenhas-Swan, now 15...
+  Annotator2: As wildfires rage and seas rise, more youth are feeling the words of Sonali Mascarenhas-Swan, now 15...
+
+Item 138: Distance = 1.0000
+  Annotator1: MISSING_VALUE
+  Annotator2: YVA’s Points of Unity reflects this approach and includes positions against white supremacy, for the...
+
+Item 139: Distance = 0.0000
+  Annotator1: A spokesperson said the latest expansion covers approximately 60 square miles, bringing Waymo’s tota...
+  Annotator2: A spokesperson said the latest expansion covers approximately 60 square miles, bringing Waymo’s tota...
+
+Item 140: Distance = 0.0000
+  Annotator1: “As San Jose and other cities prepare to host global events like the FIFA World Cup, the expanded fo...
+  Annotator2: “As San Jose and other cities prepare to host global events like the FIFA World Cup, the expanded fo...
+
+Item 141: Distance = 0.0000
+  Annotator1: Campbell Mayor Dan Furtado said the city manager is setting up a meeting with a Waymo representative...
+  Annotator2: Campbell Mayor Dan Furtado said the city manager is setting up a meeting with a Waymo representative...
+
+Item 142: Distance = 0.0000
+  Annotator1: “All I know is Waymo is planning to come, I only know what I’ve read in the news,” Furtado told San ...
+  Annotator2: “All I know is Waymo is planning to come, I only know what I’ve read in the news,” Furtado told San ...
+
+Item 143: Distance = -0.0000
+  Annotator1: Elected leaders in the West Valley said they see potential benefits in the technology, including saf...
+  Annotator2: Elected leaders in the West Valley said they see potential benefits in the technology, including saf...
+
+Item 144: Distance = 0.0514
+  Annotator1: After meeting with a Waymo representative, Los Gatos Mayor Rob Moore said he was surprised to learn ...
+  Annotator2: After meeting with a Waymo representative, Los Gatos Mayor Rob Moore said he was surprised to learn ...
+
+Item 145: Distance = 0.0000
+  Annotator1: Moore said Waymo previously told him Los Gatos could potentially see the company’s autonomous vehicl...
+  Annotator2: Moore said Waymo previously told him Los Gatos could potentially see the company’s autonomous vehicl...
+
+Item 146: Distance = -0.0000
+  Annotator1: Some residents have expressed concerns about how autonomous vehicles could affect traffic safety in ...
+  Annotator2: Some residents have expressed concerns about how autonomous vehicles could affect traffic safety in ...
+
+Item 147: Distance = -0.0000
+  Annotator1: “I think the safety value proposition is undeniable,” Moore told San José Spotlight. “The autonomous...
+  Annotator2: “I think the safety value proposition is undeniable,” Moore told San José Spotlight. “The autonomous...
+
+Item 148: Distance = 0.0000
+  Annotator1: At the same time, he said questions remain about liability and how communities would react if a seri...
+  Annotator2: At the same time, he said questions remain about liability and how communities would react if a seri...
+
+Item 149: Distance = 0.0000
+  Annotator1: “I don’t know how a community like Los Gatos would react to that,” he said. “I don’t know how Waymo ...
+  Annotator2: “I don’t know how a community like Los Gatos would react to that,” he said. “I don’t know how Waymo ...
+
+Item 150: Distance = 0.0000
+  Annotator1: Cupertino Mayor Kitty Moore said city officials are also approaching Waymo cautiously as they wait t...
+  Annotator2: Cupertino Mayor Kitty Moore said city officials are also approaching Waymo cautiously as they wait t...
+
+Item 151: Distance = 0.0000
+  Annotator1: “We’ll need to observe and ensure that it’s safe,” she told San José Spotlight. “(Waymo) has let us ...
+  Annotator2: “We’ll need to observe and ensure that it’s safe,” she told San José Spotlight. “(Waymo) has let us ...
+
+Item 152: Distance = -0.0000
+  Annotator1: Kitty Moore said she is watching closely to see whether Waymo could eventually compete with services...
+  Annotator2: Kitty Moore said she is watching closely to see whether Waymo could eventually compete with services...
+
+Item 153: Distance = 0.0000
+  Annotator1: In Los Gatos, Rob Moore said he hopes autonomous vehicles could eventually complement rather than re...
+  Annotator2: In Los Gatos, Rob Moore said he hopes autonomous vehicles could eventually complement rather than re...
+
+Item 154: Distance = 0.0000
+  Annotator1: “I’m really interested in the ways in which Waymo could, instead of hurting the public transportatio...
+  Annotator2: “I’m really interested in the ways in which Waymo could, instead of hurting the public transportatio...
+
+Item 155: Distance = 0.0000
+  Annotator1: Kornfeld, 69, an Oregon oncologist, had helped care for ill passengers aboard the cruise ship and hi...
+  Annotator2: Kornfeld, 69, an Oregon oncologist, had helped care for ill passengers aboard the cruise ship and hi...
+
+Item 156: Distance = 0.0000
+  Annotator1: “At the time, it was felt like this is just some virus,” he said. “And now, in retrospect, there is ...
+  Annotator2: “At the time, it was felt like this is just some virus,” he said. “And now, in retrospect, there is ...
+
+Item 157: Distance = 0.0000
+  Annotator1: He told Burnett on Wednesday that confirmatory PCR testing was negative.
+  Annotator2: He told Burnett on Wednesday that confirmatory PCR testing was negative.
+
+Item 158: Distance = -0.0000
+  Annotator1: Kornfeld’s antibody tests were also negative, he said Thursday.
+  Annotator2: Kornfeld’s antibody tests were also negative, he said Thursday.
+
+Item 159: Distance = -0.0000
+  Annotator1: Kornfeld said they all seem to be planning to stay in quarantine for the full recommended 42 days, a...
+  Annotator2: Kornfeld said they all seem to be planning to stay in quarantine for the full recommended 42 days, a...
+
+Item 160: Distance = 0.0000
+  Annotator1: The World Health Organization said in an update earlier Wednesday that the current hantavirus case c...
+  Annotator2: The World Health Organization said in an update earlier Wednesday that the current hantavirus case c...
+
+Item 161: Distance = 0.0000
+  Annotator1: The US Centers for Disease Control and Prevention said Thursday that there are no cases in the Unite...
+  Annotator2: The US Centers for Disease Control and Prevention said Thursday that there are no cases in the Unite...
+
+Item 162: Distance = 0.2032
+  Annotator1: US officials have said Hondius passengers may be able to return home to complete weeks of health mon...
+  Annotator2: However, the American passengers who are in quarantine in Nebraska are “encouraged to stay” at the f...
+
+Item 163: Distance = 0.0000
+  Annotator1: “Our goal is to continue to work with them for the best possible place for them,” said Dr. David Fit...
+  Annotator2: “Our goal is to continue to work with them for the best possible place for them,” said Dr. David Fit...
+
+Item 164: Distance = -0.0000
+  Annotator1: Hantavirus has a long incubation period, and people with high-risk exposures — including cruise ship...
+  Annotator2: Hantavirus has a long incubation period, and people with high-risk exposures — including cruise ship...
+
+Item 165: Distance = 0.0000
+  Annotator1: But the “CDC currently recommends testing only for people with symptoms,” Fitter said.
+  Annotator2: But the “CDC currently recommends testing only for people with symptoms,” Fitter said.
+
+Item 166: Distance = 0.0000
+  Annotator1: The risk to the general public remains low, WHO and the CDC say.
+  Annotator2: The risk to the general public remains low, WHO and the CDC say.
+
+Item 167: Distance = 0.0000
+  Annotator1: The risk to the general public remains low, WHO and the CDC say.
+  Annotator2: The risk to the general public remains low, WHO and the CDC say.
+
+Item 168: Distance = 0.0000
+  Annotator1: But “currently, there are no state or federal quarantine orders that have been drawn,” Fitter said.
+  Annotator2: But “currently, there are no state or federal quarantine orders that have been drawn,” Fitter said.
+
+Item 169: Distance = 0.1003
+  Annotator1: US officials have said Hondius passengers may be able to return home to complete weeks of health mon...
+  Annotator2: US officials have said Hondius passengers may be able to return home to complete weeks of health mon...
+
+Item 170: Distance = 0.0000
+  Annotator1: During the forum — organized by the Silicon Valley Youth Climate Action student group and several ot...
+  Annotator2: During the forum — organized by the Silicon Valley Youth Climate Action student group and several ot...
+
+Item 171: Distance = 0.0000
+  Annotator1: During the forum — organized by the Silicon Valley Youth Climate Action student group and several ot...
+  Annotator2: During the forum — organized by the Silicon Valley Youth Climate Action student group and several ot...
+
+Item 172: Distance = 0.0000
+  Annotator1: During the forum — organized by the Silicon Valley Youth Climate Action student group and several ot...
+  Annotator2: During the forum — organized by the Silicon Valley Youth Climate Action student group and several ot...
+
+Item 173: Distance = 0.0000
+  Annotator1: During the forum — organized by the Silicon Valley Youth Climate Action student group and several ot...
+  Annotator2: During the forum — organized by the Silicon Valley Youth Climate Action student group and several ot...
+
+Item 174: Distance = 0.0000
+  Annotator1: During the forum — organized by the Silicon Valley Youth Climate Action student group and several ot...
+  Annotator2: During the forum — organized by the Silicon Valley Youth Climate Action student group and several ot...
+
+Item 175: Distance = -0.0000
+  Annotator1: Altwer said the city’s climate programs fit neatly into her broader campaign priorities.
+  Annotator2: Altwer said the city’s climate programs fit neatly into her broader campaign priorities.
+
+Item 176: Distance = 0.0000
+  Annotator1: “My biggest platform is keeping you safe, and whether that is through staffing the police department...
+  Annotator2: “My biggest platform is keeping you safe, and whether that is through staffing the police department...
+
+Item 177: Distance = 0.0000
+  Annotator1: But Altwer and her fellow candidates also voiced concern that placing restrictions on gas appliances...
+  Annotator2: But Altwer and her fellow candidates also voiced concern that placing restrictions on gas appliances...
+
+Item 178: Distance = 0.0000
+  Annotator1: But Altwer and her fellow candidates also voiced concern that placing restrictions on gas appliances...
+  Annotator2: But Altwer and her fellow candidates also voiced concern that placing restrictions on gas appliances...
+
+Item 179: Distance = 0.0000
+  Annotator1: But Altwer and her fellow candidates also voiced concern that placing restrictions on gas appliances...
+  Annotator2: But Altwer and her fellow candidates also voiced concern that placing restrictions on gas appliances...
+
+Item 180: Distance = 0.0000
+  Annotator1: But Altwer and her fellow candidates also voiced concern that placing restrictions on gas appliances...
+  Annotator2: But Altwer and her fellow candidates also voiced concern that placing restrictions on gas appliances...
+
+Item 181: Distance = 0.0000
+  Annotator1: But Altwer and her fellow candidates also voiced concern that placing restrictions on gas appliances...
+  Annotator2: But Altwer and her fellow candidates also voiced concern that placing restrictions on gas appliances...
+
+Item 182: Distance = 1.0000
+  Annotator1: But more recently, leaders have acknowledged the city is off course.
+  Annotator2: MISSING_VALUE
+
+Item 183: Distance = 1.0000
+  Annotator1: San Jose’s most recent greenhouse gas inventory found emissions increased slightly between 2021 and ...
+  Annotator2: MISSING_VALUE
+
+Item 184: Distance = 0.0000
+  Annotator1: Asked for their stance on such home electrification requirements, most District 9 candidates express...
+  Annotator2: Asked for their stance on such home electrification requirements, most District 9 candidates express...
+
+Item 185: Distance = 0.0000
+  Annotator1: “My concern is making sure we’re not pushing unexpected costs onto existing homeowners,” Ator told S...
+  Annotator2: “My concern is making sure we’re not pushing unexpected costs onto existing homeowners,” Ator told S...
+
+Item 186: Distance = -0.0000
+  Annotator1: Altwer was the only candidate to express outright opposition to such code requirements.
+  Annotator2: Altwer was the only candidate to express outright opposition to such code requirements.
+
+Item 187: Distance = 0.0000
+  Annotator1: Meanwhile, Hughes said he has supported efforts to bring more trees to parks and roadways over his s...
+  Annotator2: Meanwhile, Hughes said he has supported efforts to bring more trees to parks and roadways over his s...
+
+Item 188: Distance = 0.0000
+  Annotator1: “I think that there’s a lot of positives around funding more trees, not only in our parks but along ...
+  Annotator2: “I think that there’s a lot of positives around funding more trees, not only in our parks but along ...
+
+Item 189: Distance = 1.0000
+  Annotator1: This effort has faced pushback from residents who are concerned about the potential strain the facil...
+  Annotator2: MISSING_VALUE
+
+Item 190: Distance = 0.0000
+  Annotator1: “I’m not the biggest fan of data centers, generally,” Chester said at the forum. “We don’t need thes...
+  Annotator2: “I’m not the biggest fan of data centers, generally,” Chester said at the forum. “We don’t need thes...
+
+Item 191: Distance = -0.0000
+  Annotator1: Hennessy expressed a greater openness to the expansion effort, but also said the city should ensure ...
+  Annotator2: Hennessy expressed a greater openness to the expansion effort, but also said the city should ensure ...
+
+Item 192: Distance = 0.0000
+  Annotator1: “We’re Silicon Valley. They need that to keep Silicon Valley alive,” Hennessy said at the forum. “Th...
+  Annotator2: “We’re Silicon Valley. They need that to keep Silicon Valley alive,” Hennessy said at the forum. “Th...
+
+Item 193: Distance = -0.0000
+  Annotator1: “I would say on balance, a lot of the answers were noncommittal,” Anika Khanna, the event’s moderato...
+  Annotator2: “I would say on balance, a lot of the answers were noncommittal,” Anika Khanna, the event’s moderato...
+
+Item 194: Distance = 0.0000
+  Annotator1: Still, Khanna, who is also a Silicon Valley Youth Climate Action member, said she is glad the forum,...
+  Annotator2: Still, Khanna, who is also a Silicon Valley Youth Climate Action member, said she is glad the forum,...
+
+Item 195: Distance = 0.0000
+  Annotator1: “It shows the candidates … their constituents really do care about climate,” she said.
+  Annotator2: “It shows the candidates … their constituents really do care about climate,” she said.
+
+Item 196: Distance = -0.0000
+  Annotator1: The climbers took advantage of the clear weather on Wednesday, said Rishi Ram Bhandari, of the Exped...
+  Annotator2: The climbers took advantage of the clear weather on Wednesday, said Rishi Ram Bhandari, of the Exped...
+
+Item 197: Distance = -0.0000
+  Annotator1: “This is the highest number of climbers in a single day so far,” Bhandari told Reuters, referring to...
+  Annotator2: “This is the highest number of climbers in a single day so far,” Bhandari told Reuters, referring to...
+
+Item 198: Distance = 0.0000
+  Annotator1: Mountaineering experts often criticise Nepal for allowing large numbers of climbers on the mountain,...
+  Annotator2: Mountaineering experts often criticise Nepal for allowing large numbers of climbers on the mountain,...
+
+Item 199: Distance = 1.0000
+  Annotator1: The large convergence on a single day appears to have occurred as climbers who had been waiting in h...
+  Annotator2: MISSING_VALUE
+
+Item 200: Distance = -0.0000
+  Annotator1: A Department of Tourism official, Himal Gautam, said he had received preliminary information that mo...
+  Annotator2: A Department of Tourism official, Himal Gautam, said he had received preliminary information that mo...
+
+Item 201: Distance = 0.0000
+  Annotator1: “We wait for climbers to return, give us photographs and other evidence to prove their ascents and p...
+  Annotator2: “We wait for climbers to return, give us photographs and other evidence to prove their ascents and p...
+
+Calculating Krippendorff's Alpha for Sourced Statements...
+✅ Krippendorff's Alpha for 'Sourced Statements': 0.8510
+
+============================================================
+Calculating ICR for column: Type of Source
+============================================================
+
+Distances for all 201 items:
+--------------------------------------------------------------------------------
+Item 1: Distance = 0.0000
+  Annotator1: Named Person
+  Annotator2: Named Person
+
+Item 2: Distance = 0.0000
+  Annotator1: Named Person
+  Annotator2: Named Person
+
+Item 3: Distance = 0.0000
+  Annotator1: Named Person
+  Annotator2: Named Person
+
+Item 4: Distance = 0.0000
+  Annotator1: Named Person
+  Annotator2: Named Person
+
+Item 5: Distance = 0.0000
+  Annotator1: Named Person
+  Annotator2: Named Person
+
+Item 6: Distance = 0.0000
+  Annotator1: Named Organization
+  Annotator2: Named Organization
+
+Item 7: Distance = 0.0000
+  Annotator1: Named Organization
+  Annotator2: Named Organization
+
+Item 8: Distance = 0.0000
+  Annotator1: Named Person
+  Annotator2: Named Person
+
+Item 9: Distance = 0.0000
+  Annotator1: Named Person
+  Annotator2: Named Person
+
+Item 10: Distance = 0.0000
+  Annotator1: Named Organization
+  Annotator2: Named Organization
+
+Item 11: Distance = 0.0000
+  Annotator1: Unnamed Person
+  Annotator2: Unnamed Person
+
+Item 12: Distance = 0.0000
+  Annotator1: Named Organization
+  Annotator2: Named Organization
+
+Item 13: Distance = 0.0000
+  Annotator1: Named Person
+  Annotator2: Named Person
+
+Item 14: Distance = 0.0000
+  Annotator1: Named Person
+  Annotator2: Named Person
+
+Item 15: Distance = 0.0000
+  Annotator1: Named Person
+  Annotator2: Named Person
+
+Item 16: Distance = 0.0000
+  Annotator1: Document
+  Annotator2: Document
+
+Item 17: Distance = 0.0000
+  Annotator1: Document
+  Annotator2: Document
+
+Item 18: Distance = 0.0000
+  Annotator1: Unnamed Group of People
+  Annotator2: Unnamed Group of People
+
+Item 19: Distance = 0.0000
+  Annotator1: Named Person
+  Annotator2: Named Person
+
+Item 20: Distance = 0.0000
+  Annotator1: Unnamed Group of People
+  Annotator2: Unnamed Group of People
+
+Item 21: Distance = 0.0000
+  Annotator1: Unnamed Group of People
+  Annotator2: Unnamed Group of People
+
+Item 22: Distance = 0.0000
+  Annotator1: Named Person
+  Annotator2: Named Person
+
+Item 23: Distance = 0.0000
+  Annotator1: Named Person
+  Annotator2: Named Person
+
+Item 24: Distance = 0.0000
+  Annotator1: Named Person
+  Annotator2: Named Person
+
+Item 25: Distance = 0.0000
+  Annotator1: Named Person
+  Annotator2: Named Person
+
+Item 26: Distance = 0.0000
+  Annotator1: Unnamed Group of People
+  Annotator2: Unnamed Group of People
+
+Item 27: Distance = 0.0000
+  Annotator1: Unnamed Group of People
+  Annotator2: Unnamed Group of People
+
+Item 28: Distance = 0.0000
+  Annotator1: Document
+  Annotator2: Document
+
+Item 29: Distance = 0.0000
+  Annotator1: Document
+  Annotator2: Document
+
+Item 30: Distance = 0.0000
+  Annotator1: Named Person
+  Annotator2: Named Person
+
+Item 31: Distance = 0.0000
+  Annotator1: Named Person
+  Annotator2: Named Person
+
+Item 32: Distance = 0.0000
+  Annotator1: Unnamed Group of People
+  Annotator2: Unnamed Group of People
+
+Item 33: Distance = 0.0000
+  Annotator1: Unnamed Group of People
+  Annotator2: Unnamed Group of People
+
+Item 34: Distance = 0.0000
+  Annotator1: Named Person
+  Annotator2: Named Person
+
+Item 35: Distance = 0.0000
+  Annotator1: Named Person
+  Annotator2: Named Person
+
+Item 36: Distance = 0.0000
+  Annotator1: Named Person
+  Annotator2: Named Person
+
+Item 37: Distance = 0.0000
+  Annotator1: Named Person
+  Annotator2: Named Person
+
+Item 38: Distance = 0.0000
+  Annotator1: Named Person
+  Annotator2: Named Person
+
+Item 39: Distance = 0.0000
+  Annotator1: Unnamed Group of People
+  Annotator2: Unnamed Group of People
+
+Item 40: Distance = 0.0000
+  Annotator1: Named Person
+  Annotator2: Named Person
+
+Item 41: Distance = 0.0000
+  Annotator1: Named Organization
+  Annotator2: Named Organization
+
+Item 42: Distance = 0.0000
+  Annotator1: Named Organization
+  Annotator2: Named Organization
+
+Item 43: Distance = 0.0000
+  Annotator1: Named Person
+  Annotator2: Named Person
+
+Item 44: Distance = 0.0000
+  Annotator1: Named Person
+  Annotator2: Named Person
+
+Item 45: Distance = 0.0000
+  Annotator1: Named Person
+  Annotator2: Named Person
+
+Item 46: Distance = 0.0000
+  Annotator1: Unnamed Group of People
+  Annotator2: Unnamed Group of People
+
+Item 47: Distance = 0.0000
+  Annotator1: Named Person
+  Annotator2: Named Person
+
+Item 48: Distance = 0.0000
+  Annotator1: Named Person
+  Annotator2: Named Person
+
+Item 49: Distance = 0.0000
+  Annotator1: Unnamed Group of People
+  Annotator2: Unnamed Group of People
+
+Item 50: Distance = 0.0000
+  Annotator1: Named Person
+  Annotator2: Named Person
+
+Item 51: Distance = 0.0000
+  Annotator1: Named Person
+  Annotator2: Named Person
+
+Item 52: Distance = 0.0000
+  Annotator1: Named Person
+  Annotator2: Named Person
+
+Item 53: Distance = 0.0000
+  Annotator1: Named Person
+  Annotator2: Named Person
+
+Item 54: Distance = 0.0000
+  Annotator1: Document
+  Annotator2: Document
+
+Item 55: Distance = 0.0000
+  Annotator1: Named Person
+  Annotator2: Named Person
+
+Item 56: Distance = 0.0000
+  Annotator1: Named Person
+  Annotator2: Named Person
+
+Item 57: SKIPPED (no Sourced Statement recorded by both annotators)
+
+Item 58: SKIPPED (no Sourced Statement recorded by both annotators)
+
+Item 59: SKIPPED (no Sourced Statement recorded by both annotators)
+
+Item 60: Distance = 1.0000
+  Annotator1: Document
+  Annotator2: Named Person
+
+Item 61: Distance = 0.0000
+  Annotator1: Unnamed Group of People
+  Annotator2: Unnamed Group of People
+
+Item 62: Distance = 0.0000
+  Annotator1: Named Person
+  Annotator2: Named Person
+
+Item 63: Distance = 0.0000
+  Annotator1: Unnamed Group of People
+  Annotator2: Unnamed Group of People
+
+Item 64: Distance = 0.0000
+  Annotator1: Named Person
+  Annotator2: Named Person
+
+Item 65: Distance = 0.0000
+  Annotator1: Named Person
+  Annotator2: Named Person
+
+Item 66: Distance = 0.0000
+  Annotator1: Named Person
+  Annotator2: Named Person
+
+Item 67: Distance = 0.0000
+  Annotator1: Named Person
+  Annotator2: Named Person
+
+Item 68: Distance = 0.0000
+  Annotator1: Named Person
+  Annotator2: Named Person
+
+Item 69: Distance = 0.0000
+  Annotator1: Document
+  Annotator2: Document
+
+Item 70: Distance = 0.0000
+  Annotator1: Unnamed Group of People
+  Annotator2: Unnamed Group of People
+
+Item 71: SKIPPED (no Sourced Statement recorded by both annotators)
+
+Item 72: Distance = 0.0000
+  Annotator1: Named Person
+  Annotator2: Named Person
+
+Item 73: Distance = 0.0000
+  Annotator1: Named Organization
+  Annotator2: Named Organization
+
+Item 74: Distance = 0.0000
+  Annotator1: Named Person
+  Annotator2: Named Person
+
+Item 75: Distance = 0.0000
+  Annotator1: Named Person
+  Annotator2: Named Person
+
+Item 76: Distance = 0.0000
+  Annotator1: Named Person
+  Annotator2: Named Person
+
+Item 77: Distance = 0.0000
+  Annotator1: Unnamed Person
+  Annotator2: Unnamed Person
+
+Item 78: Distance = 0.0000
+  Annotator1: Named Person
+  Annotator2: Named Person
+
+Item 79: Distance = 0.0000
+  Annotator1: Named Organization
+  Annotator2: Named Organization
+
+Item 80: Distance = 0.0000
+  Annotator1: Named Organization
+  Annotator2: Named Organization
+
+Item 81: Distance = 0.0000
+  Annotator1: Document
+  Annotator2: Document
+
+Item 82: Distance = 0.0000
+  Annotator1: Named Person
+  Annotator2: Named Person
+
+Item 83: SKIPPED (no Sourced Statement recorded by both annotators)
+
+Item 84: SKIPPED (no Sourced Statement recorded by both annotators)
+
+Item 85: SKIPPED (no Sourced Statement recorded by both annotators)
+
+Item 86: SKIPPED (no Sourced Statement recorded by both annotators)
+
+Item 87: SKIPPED (no Sourced Statement recorded by both annotators)
+
+Item 88: SKIPPED (no Sourced Statement recorded by both annotators)
+
+Item 89: SKIPPED (no Sourced Statement recorded by both annotators)
+
+Item 90: SKIPPED (no Sourced Statement recorded by both annotators)
+
+Item 91: SKIPPED (no Sourced Statement recorded by both annotators)
+
+Item 92: SKIPPED (no Sourced Statement recorded by both annotators)
+
+Item 93: SKIPPED (no Sourced Statement recorded by both annotators)
+
+Item 94: SKIPPED (no Sourced Statement recorded by both annotators)
+
+Item 95: SKIPPED (no Sourced Statement recorded by both annotators)
+
+Item 96: SKIPPED (no Sourced Statement recorded by both annotators)
+
+Item 97: Distance = 0.0000
+  Annotator1: Unnamed Group of People
+  Annotator2: Unnamed Group of People
+
+Item 98: Distance = 0.0000
+  Annotator1: Unnamed Group of People
+  Annotator2: Unnamed Group of People
+
+Item 99: SKIPPED (no Sourced Statement recorded by both annotators)
+
+Item 100: Distance = 0.0000
+  Annotator1: Named Person
+  Annotator2: Named Person
+
+Item 101: Distance = 0.0000
+  Annotator1: Named Person
+  Annotator2: Named Person
+
+Item 102: Distance = 0.0000
+  Annotator1: Named Organization
+  Annotator2: Named Organization
+
+Item 103: Distance = 0.0000
+  Annotator1: Named Person
+  Annotator2: Named Person
+
+Item 104: Distance = 0.0000
+  Annotator1: Named Person
+  Annotator2: Named Person
+
+Item 105: Distance = 0.0000
+  Annotator1: Named Person
+  Annotator2: Named Person
+
+Item 106: Distance = 0.0000
+  Annotator1: Named Person
+  Annotator2: Named Person
+
+Item 107: Distance = 0.0000
+  Annotator1: Named Person
+  Annotator2: Named Person
+
+Item 108: Distance = 0.0000
+  Annotator1: Named Person
+  Annotator2: Named Person
+
+Item 109: Distance = 0.0000
+  Annotator1: Named Person
+  Annotator2: Named Person
+
+Item 110: Distance = 0.0000
+  Annotator1: Named Person
+  Annotator2: Named Person
+
+Item 111: Distance = 0.0000
+  Annotator1: Anonymous Source
+  Annotator2: Anonymous Source
+
+Item 112: Distance = 0.0000
+  Annotator1: Named Person
+  Annotator2: Named Person
+
+Item 113: Distance = 0.0000
+  Annotator1: Named Person
+  Annotator2: Named Person
+
+Item 114: Distance = 0.0000
+  Annotator1: Named Organization
+  Annotator2: Named Organization
+
+Item 115: Distance = 0.0000
+  Annotator1: Named Person
+  Annotator2: Named Person
+
+Item 116: SKIPPED (no Sourced Statement recorded by both annotators)
+
+Item 117: Distance = 0.0000
+  Annotator1: Named Person
+  Annotator2: Named Person
+
+Item 118: Distance = 0.0000
+  Annotator1: Named Person
+  Annotator2: Named Person
+
+Item 119: Distance = 0.0000
+  Annotator1: Named Person
+  Annotator2: Named Person
+
+Item 120: Distance = 0.0000
+  Annotator1: Named Person
+  Annotator2: Named Person
+
+Item 121: Distance = 0.0000
+  Annotator1: Named Organization
+  Annotator2: Named Organization
+
+Item 122: Distance = 0.0000
+  Annotator1: Named Person
+  Annotator2: Named Person
+
+Item 123: Distance = 0.0000
+  Annotator1: Named Person
+  Annotator2: Named Person
+
+Item 124: Distance = 0.0000
+  Annotator1: Named Person
+  Annotator2: Named Person
+
+Item 125: Distance = 0.0000
+  Annotator1: Named Organization
+  Annotator2: Named Organization
+
+Item 126: Distance = 0.0000
+  Annotator1: Named Person
+  Annotator2: Named Person
+
+Item 127: Distance = 0.0000
+  Annotator1: Named Person
+  Annotator2: Named Person
+
+Item 128: Distance = 0.0000
+  Annotator1: Named Person
+  Annotator2: Named Person
+
+Item 129: Distance = 0.0000
+  Annotator1: Named Person
+  Annotator2: Named Person
+
+Item 130: Distance = 0.0000
+  Annotator1: Named Person
+  Annotator2: Named Person
+
+Item 131: Distance = 0.0000
+  Annotator1: Named Person
+  Annotator2: Named Person
+
+Item 132: Distance = 0.0000
+  Annotator1: Named Person
+  Annotator2: Named Person
+
+Item 133: Distance = 0.0000
+  Annotator1: Named Person
+  Annotator2: Named Person
+
+Item 134: Distance = 0.0000
+  Annotator1: Named Person
+  Annotator2: Named Person
+
+Item 135: Distance = 0.0000
+  Annotator1: Named Person
+  Annotator2: Named Person
+
+Item 136: Distance = 0.0000
+  Annotator1: Named Person
+  Annotator2: Named Person
+
+Item 137: Distance = 0.0000
+  Annotator1: Named Person
+  Annotator2: Named Person
+
+Item 138: SKIPPED (no Sourced Statement recorded by both annotators)
+
+Item 139: Distance = 0.0000
+  Annotator1: Named Person
+  Annotator2: Named Person
+
+Item 140: Distance = 0.0000
+  Annotator1: Named Person
+  Annotator2: Named Person
+
+Item 141: Distance = 0.0000
+  Annotator1: Named Person
+  Annotator2: Named Person
+
+Item 142: Distance = 0.0000
+  Annotator1: Named Person
+  Annotator2: Named Person
+
+Item 143: Distance = 0.0000
+  Annotator1: Unnamed Group of People
+  Annotator2: Unnamed Group of People
+
+Item 144: Distance = 0.0000
+  Annotator1: Named Person
+  Annotator2: Named Person
+
+Item 145: Distance = 0.0000
+  Annotator1: Named Person
+  Annotator2: Named Person
+
+Item 146: Distance = 0.0000
+  Annotator1: Unnamed Group of People
+  Annotator2: Unnamed Group of People
+
+Item 147: Distance = 0.0000
+  Annotator1: Named Person
+  Annotator2: Named Person
+
+Item 148: Distance = 0.0000
+  Annotator1: Named Person
+  Annotator2: Named Person
+
+Item 149: Distance = 0.0000
+  Annotator1: Named Person
+  Annotator2: Named Person
+
+Item 150: Distance = 0.0000
+  Annotator1: Named Person
+  Annotator2: Named Person
+
+Item 151: Distance = 0.0000
+  Annotator1: Named Person
+  Annotator2: Named Person
+
+Item 152: Distance = 0.0000
+  Annotator1: Named Person
+  Annotator2: Named Person
+
+Item 153: Distance = 0.0000
+  Annotator1: Named Person
+  Annotator2: Named Person
+
+Item 154: Distance = 0.0000
+  Annotator1: Named Person
+  Annotator2: Named Person
+
+Item 155: Distance = 0.0000
+  Annotator1: Named Person
+  Annotator2: Named Person
+
+Item 156: Distance = 0.0000
+  Annotator1: Named Person
+  Annotator2: Named Person
+
+Item 157: Distance = 0.0000
+  Annotator1: Named Person
+  Annotator2: Named Person
+
+Item 158: Distance = 0.0000
+  Annotator1: Named Person
+  Annotator2: Named Person
+
+Item 159: Distance = 0.0000
+  Annotator1: Named Person
+  Annotator2: Named Person
+
+Item 160: Distance = 0.0000
+  Annotator1: Named Organization
+  Annotator2: Named Organization
+
+Item 161: Distance = 0.0000
+  Annotator1: Named Organization
+  Annotator2: Named Organization
+
+Item 162: Distance = 0.0000
+  Annotator1: Named Organization
+  Annotator2: Named Organization
+
+Item 163: Distance = 0.0000
+  Annotator1: Named Person
+  Annotator2: Named Person
+
+Item 164: Distance = 0.0000
+  Annotator1: Unnamed Group of People
+  Annotator2: Unnamed Group of People
+
+Item 165: Distance = 0.0000
+  Annotator1: Named Person
+  Annotator2: Named Person
+
+Item 166: Distance = 0.0000
+  Annotator1: Named Organization
+  Annotator2: Named Organization
+
+Item 167: Distance = 0.0000
+  Annotator1: Named Organization
+  Annotator2: Named Organization
+
+Item 168: Distance = 0.0000
+  Annotator1: Named Person
+  Annotator2: Named Person
+
+Item 169: Distance = 1.0000
+  Annotator1: Named Organization
+  Annotator2: Unnamed Group of People
+
+Item 170: Distance = 0.0000
+  Annotator1: Named Person
+  Annotator2: Named Person
+
+Item 171: Distance = 0.0000
+  Annotator1: Named Person
+  Annotator2: Named Person
+
+Item 172: Distance = 0.0000
+  Annotator1: Named Person
+  Annotator2: Named Person
+
+Item 173: Distance = 0.0000
+  Annotator1: Named Person
+  Annotator2: Named Person
+
+Item 174: Distance = 0.0000
+  Annotator1: Named Person
+  Annotator2: Named Person
+
+Item 175: Distance = 0.0000
+  Annotator1: Named Person
+  Annotator2: Named Person
+
+Item 176: Distance = 0.0000
+  Annotator1: Named Person
+  Annotator2: Named Person
+
+Item 177: Distance = 0.0000
+  Annotator1: Named Person
+  Annotator2: Named Person
+
+Item 178: Distance = 0.0000
+  Annotator1: Named Person
+  Annotator2: Named Person
+
+Item 179: Distance = 0.0000
+  Annotator1: Named Person
+  Annotator2: Named Person
+
+Item 180: Distance = 0.0000
+  Annotator1: Named Person
+  Annotator2: Named Person
+
+Item 181: Distance = 0.0000
+  Annotator1: Named Person
+  Annotator2: Named Person
+
+Item 182: SKIPPED (no Sourced Statement recorded by both annotators)
+
+Item 183: SKIPPED (no Sourced Statement recorded by both annotators)
+
+Item 184: Distance = 0.0000
+  Annotator1: Unnamed Group of People
+  Annotator2: Unnamed Group of People
+
+Item 185: Distance = 0.0000
+  Annotator1: Named Person
+  Annotator2: Named Person
+
+Item 186: Distance = 0.0000
+  Annotator1: Named Person
+  Annotator2: Named Person
+
+Item 187: Distance = 0.0000
+  Annotator1: Named Person
+  Annotator2: Named Person
+
+Item 188: Distance = 0.0000
+  Annotator1: Named Person
+  Annotator2: Named Person
+
+Item 189: SKIPPED (no Sourced Statement recorded by both annotators)
+
+Item 190: Distance = 0.0000
+  Annotator1: Named Person
+  Annotator2: Named Person
+
+Item 191: Distance = 0.0000
+  Annotator1: Named Person
+  Annotator2: Named Person
+
+Item 192: Distance = 0.0000
+  Annotator1: Named Person
+  Annotator2: Named Person
+
+Item 193: Distance = 0.0000
+  Annotator1: Named Person
+  Annotator2: Named Person
+
+Item 194: Distance = 0.0000
+  Annotator1: Named Person
+  Annotator2: Named Person
+
+Item 195: Distance = 0.0000
+  Annotator1: Named Person
+  Annotator2: Named Person
+
+Item 196: Distance = 0.0000
+  Annotator1: Named Person
+  Annotator2: Named Person
+
+Item 197: Distance = 0.0000
+  Annotator1: Named Person
+  Annotator2: Named Person
+
+Item 198: Distance = 0.0000
+  Annotator1: Unnamed Group of People
+  Annotator2: Unnamed Group of People
+
+Item 199: SKIPPED (no Sourced Statement recorded by both annotators)
+
+Item 200: Distance = 0.0000
+  Annotator1: Named Person
+  Annotator2: Named Person
+
+Item 201: Distance = 0.0000
+  Annotator1: Named Person
+  Annotator2: Named Person
+
+(25 item(s) skipped: no Sourced Statement recorded by both annotators)
+
+Calculating Krippendorff's Alpha for Type of Source...
+✅ Krippendorff's Alpha for 'Type of Source': 0.9752
+
+============================================================
+Calculating ICR for column: Name of Source
+============================================================
+
+Distances for all 201 items:
+--------------------------------------------------------------------------------
+Item 1: Distance = 0.0000
+  Annotator1: Julie Valentine
+  Annotator2: Julie Valentine
+
+Item 2: Distance = 0.0000
+  Annotator1: Julie Valentine
+  Annotator2: Julie Valentine
+
+Item 3: Distance = 0.0000
+  Annotator1: Melissa Estepa
+  Annotator2: Melissa Estepa
+
+Item 4: Distance = 0.0000
+  Annotator1: Melissa Estepa
+  Annotator2: Melissa Estepa
+
+Item 5: Distance = 0.0000
+  Annotator1: Eric Swalwell
+  Annotator2: Eric Swalwell
+
+Item 6: Distance = 0.0000
+  Annotator1: San Francisco Chronicle
+  Annotator2: San Francisco Chronicle
+
+Item 7: Distance = 0.0000
+  Annotator1: CNN
+  Annotator2: CNN
+
+Item 8: Distance = 0.0000
+  Annotator1: Eric Swalwell
+  Annotator2: Eric Swalwell
+
+Item 9: Distance = 0.0000
+  Annotator1: Eric Swalwell
+  Annotator2: Eric Swalwell
+
+Item 10: Distance = 0.0000
+  Annotator1: Alameda County District Attorney’s Office
+  Annotator2: Alameda County District Attorney’s Office
+
+Item 11: Distance = 0.0000
+  Annotator1: MISSING_VALUE
+  Annotator2: MISSING_VALUE
+
+Item 12: Distance = 0.0000
+  Annotator1: House Committee on Ethics
+  Annotator2: House Committee on Ethics
+
+Item 13: Distance = 0.0000
+  Annotator1: Ro Khanna
+  Annotator2: Ro Khanna
+
+Item 14: Distance = 0.0000
+  Annotator1: Sam Liccardo
+  Annotator2: Sam Liccardo
+
+Item 15: Distance = 0.0000
+  Annotator1: Jared Huffman
+  Annotator2: Jared Huffman
+
+Item 16: Distance = 0.0000
+  Annotator1: MISSING_VALUE
+  Annotator2: MISSING_VALUE
+
+Item 17: Distance = 0.0000
+  Annotator1: MISSING_VALUE
+  Annotator2: MISSING_VALUE
+
+Item 18: Distance = 0.0000
+  Annotator1: MISSING_VALUE
+  Annotator2: MISSING_VALUE
+
+Item 19: Distance = 0.0000
+  Annotator1: Jerry Whirley
+  Annotator2: Jerry Whirley
+
+Item 20: Distance = 0.0000
+  Annotator1: MISSING_VALUE
+  Annotator2: MISSING_VALUE
+
+Item 21: Distance = 0.0000
+  Annotator1: MISSING_VALUE
+  Annotator2: MISSING_VALUE
+
+Item 22: Distance = 0.0000
+  Annotator1: Jayna McGruder
+  Annotator2: Jayna McGruder
+
+Item 23: Distance = 0.0000
+  Annotator1: Eliza Glezer
+  Annotator2: Eliza Glezer
+
+Item 24: Distance = 0.0000
+  Annotator1: Eliza Glezer
+  Annotator2: Eliza Glezer
+
+Item 25: Distance = 0.0000
+  Annotator1: JB Pritzker
+  Annotator2: JB Pritzker
+
+Item 26: Distance = 0.0000
+  Annotator1: MISSING_VALUE
+  Annotator2: MISSING_VALUE
+
+Item 27: Distance = 0.0000
+  Annotator1: MISSING_VALUE
+  Annotator2: MISSING_VALUE
+
+Item 28: Distance = 0.0000
+  Annotator1: MISSING_VALUE
+  Annotator2: MISSING_VALUE
+
+Item 29: Distance = 0.0000
+  Annotator1: MISSING_VALUE
+  Annotator2: MISSING_VALUE
+
+Item 30: Distance = 0.0000
+  Annotator1: Eliza Glezer
+  Annotator2: Eliza Glezer
+
+Item 31: Distance = 0.0000
+  Annotator1: Jerry Whirley
+  Annotator2: Jerry Whirley
+
+Item 32: Distance = 0.0000
+  Annotator1: MISSING_VALUE
+  Annotator2: MISSING_VALUE
+
+Item 33: Distance = 0.0000
+  Annotator1: MISSING_VALUE
+  Annotator2: MISSING_VALUE
+
+Item 34: Distance = 0.0000
+  Annotator1: Stephanie Williams
+  Annotator2: Stephanie Williams
+
+Item 35: Distance = 0.0000
+  Annotator1: Andrew Torrence
+  Annotator2: Andrew Torrence
+
+Item 36: Distance = 0.0000
+  Annotator1: Andrew Torrence
+  Annotator2: Andrew Torrence
+
+Item 37: Distance = 0.0000
+  Annotator1: Andrew Torrence
+  Annotator2: Andrew Torrence
+
+Item 38: Distance = 0.0000
+  Annotator1: Stephanie Williams
+  Annotator2: Stephanie Williams
+
+Item 39: Distance = 0.0000
+  Annotator1: MISSING_VALUE
+  Annotator2: MISSING_VALUE
+
+Item 40: Distance = 0.0000
+  Annotator1: Stephanie Williams
+  Annotator2: Stephanie Williams
+
+Item 41: Distance = 0.0000
+  Annotator1: Southside Together
+  Annotator2: Southside Together
+
+Item 42: Distance = 0.0000
+  Annotator1: Chicago Board of Elections
+  Annotator2: Chicago Board of Elections
+
+Item 43: Distance = 0.0000
+  Annotator1: Jayna McGruder
+  Annotator2: Jayna McGruder
+
+Item 44: Distance = 0.0000
+  Annotator1: Brandon Johnson
+  Annotator2: Brandon Johnson
+
+Item 45: Distance = 0.0000
+  Annotator1: Stephanie Williams
+  Annotator2: Stephanie Williams
+
+Item 46: Distance = 0.0000
+  Annotator1: MISSING_VALUE
+  Annotator2: MISSING_VALUE
+
+Item 47: Distance = 0.0000
+  Annotator1: Jerry Whirley
+  Annotator2: Jerry Whirley
+
+Item 48: Distance = 0.0000
+  Annotator1: Jayna McGruder
+  Annotator2: Jayna McGruder
+
+Item 49: Distance = 0.0000
+  Annotator1: MISSING_VALUE
+  Annotator2: MISSING_VALUE
+
+Item 50: Distance = 0.0000
+  Annotator1: Valentin Portmann
+  Annotator2: Valentin Portmann
+
+Item 51: Distance = 0.0000
+  Annotator1: Stefan Rahmstorf
+  Annotator2: Stefan Rahmstorf
+
+Item 52: Distance = 0.0000
+  Annotator1: Stefan Rahmstorf
+  Annotator2: Stefan Rahmstorf
+
+Item 53: Distance = 0.0000
+  Annotator1: Stefan Rahmstorf
+  Annotator2: Stefan Rahmstorf
+
+Item 54: Distance = 0.0000
+  Annotator1: MISSING_VALUE
+  Annotator2: MISSING_VALUE
+
+Item 55: Distance = 0.0000
+  Annotator1: Stefan Rahmstorf
+  Annotator2: Stefan Rahmstorf
+
+Item 56: Distance = 0.0000
+  Annotator1: Stefan Rahmstorf
+  Annotator2: Stefan Rahmstorf
+
+Item 57: SKIPPED (no Sourced Statement recorded by both annotators)
+
+Item 58: SKIPPED (no Sourced Statement recorded by both annotators)
+
+Item 59: SKIPPED (no Sourced Statement recorded by both annotators)
+
+Item 60: Distance = 0.6200
+  Annotator1: Save Willy Act
+  Annotator2: Sam Liccardo
+
+Item 61: Distance = 0.0000
+  Annotator1: MISSING_VALUE
+  Annotator2: MISSING_VALUE
+
+Item 62: Distance = 0.0000
+  Annotator1: Jessica Morten
+  Annotator2: Jessica Morten
+
+Item 63: Distance = 0.0000
+  Annotator1: MISSING_VALUE
+  Annotator2: MISSING_VALUE
+
+Item 64: Distance = 0.0000
+  Annotator1: Jessica Morten
+  Annotator2: Jessica Morten
+
+Item 65: Distance = 0.0000
+  Annotator1: Jessica Morten
+  Annotator2: Jessica Morten
+
+Item 66: Distance = 0.0000
+  Annotator1: Jessica Morten
+  Annotator2: Jessica Morten
+
+Item 67: Distance = 0.0000
+  Annotator1: Jessica Morten
+  Annotator2: Jessica Morten
+
+Item 68: Distance = 0.0000
+  Annotator1: Jessica Morten
+  Annotator2: Jessica Morten
+
+Item 69: Distance = 0.0000
+  Annotator1: MISSING_VALUE
+  Annotator2: MISSING_VALUE
+
+Item 70: Distance = 0.0000
+  Annotator1: MISSING_VALUE
+  Annotator2: MISSING_VALUE
+
+Item 71: SKIPPED (no Sourced Statement recorded by both annotators)
+
+Item 72: Distance = 0.0000
+  Annotator1: Sam Liccardo
+  Annotator2: Sam Liccardo
+
+Item 73: Distance = 0.0000
+  Annotator1: San Ramon Valley Diversity Coalition
+  Annotator2: San Ramon Valley Diversity Coalition
+
+Item 74: Distance = 0.0000
+  Annotator1: Anuradha Gupta
+  Annotator2: Anuradha Gupta
+
+Item 75: Distance = 0.0000
+  Annotator1: Anuradha Gupta
+  Annotator2: Anuradha Gupta
+
+Item 76: Distance = 0.0000
+  Annotator1: Shailaja Dixit
+  Annotator2: Shailaja Dixit
+
+Item 77: Distance = 0.0000
+  Annotator1: MISSING_VALUE
+  Annotator2: MISSING_VALUE
+
+Item 78: Distance = 0.0000
+  Annotator1: Allison Gardner
+  Annotator2: Allison Gardner
+
+Item 79: Distance = 0.0000
+  Annotator1: KSRO radio
+  Annotator2: KSRO radio
+
+Item 80: Distance = 0.0300
+  Annotator1: U.S. Department of the Interior
+  Annotator2: US Department of the Interior
+
+Item 81: Distance = 0.0000
+  Annotator1: MISSING_VALUE
+  Annotator2: MISSING_VALUE
+
+Item 82: Distance = 0.0000
+  Annotator1: Bruce Hixon
+  Annotator2: Bruce Hixon
+
+Item 83: SKIPPED (no Sourced Statement recorded by both annotators)
+
+Item 84: SKIPPED (no Sourced Statement recorded by both annotators)
+
+Item 85: SKIPPED (no Sourced Statement recorded by both annotators)
+
+Item 86: SKIPPED (no Sourced Statement recorded by both annotators)
+
+Item 87: SKIPPED (no Sourced Statement recorded by both annotators)
+
+Item 88: SKIPPED (no Sourced Statement recorded by both annotators)
+
+Item 89: SKIPPED (no Sourced Statement recorded by both annotators)
+
+Item 90: SKIPPED (no Sourced Statement recorded by both annotators)
+
+Item 91: SKIPPED (no Sourced Statement recorded by both annotators)
+
+Item 92: SKIPPED (no Sourced Statement recorded by both annotators)
+
+Item 93: SKIPPED (no Sourced Statement recorded by both annotators)
+
+Item 94: SKIPPED (no Sourced Statement recorded by both annotators)
+
+Item 95: SKIPPED (no Sourced Statement recorded by both annotators)
+
+Item 96: SKIPPED (no Sourced Statement recorded by both annotators)
+
+Item 97: Distance = 0.0000
+  Annotator1: MISSING_VALUE
+  Annotator2: MISSING_VALUE
+
+Item 98: Distance = 0.0000
+  Annotator1: MISSING_VALUE
+  Annotator2: MISSING_VALUE
+
+Item 99: SKIPPED (no Sourced Statement recorded by both annotators)
+
+Item 100: Distance = 0.0000
+  Annotator1: Anant Bhalla
+  Annotator2: Anant Bhalla
+
+Item 101: Distance = 0.0000
+  Annotator1: Anant Bhalla
+  Annotator2: Anant Bhalla
+
+Item 102: Distance = 0.0000
+  Annotator1: 1823 Partners
+  Annotator2: 1823 Partners
+
+Item 103: Distance = 0.0000
+  Annotator1: Venus Williams
+  Annotator2: Venus Williams
+
+Item 104: Distance = 0.0000
+  Annotator1: Venus Williams
+  Annotator2: Venus Williams
+
+Item 105: Distance = 0.0000
+  Annotator1: Venus Williams
+  Annotator2: Venus Williams
+
+Item 106: Distance = 0.0000
+  Annotator1: Max Hollein
+  Annotator2: Max Hollein
+
+Item 107: Distance = 0.0000
+  Annotator1: Andrew Bolton
+  Annotator2: Andrew Bolton
+
+Item 108: Distance = 0.0000
+  Annotator1: Andrew Bolton
+  Annotator2: Andrew Bolton
+
+Item 109: Distance = 0.0000
+  Annotator1: Andrew Bolton
+  Annotator2: Andrew Bolton
+
+Item 110: Distance = 0.7800
+  Annotator1: Andrew Bolton
+  Annotator2: Venus Williams
+
+Item 111: Distance = 0.0000
+  Annotator1: MISSING_VALUE
+  Annotator2: MISSING_VALUE
+
+Item 112: Distance = 0.0000
+  Annotator1: Elon Musk
+  Annotator2: Elon Musk
+
+Item 113: Distance = 0.0000
+  Annotator1: Tim Cook
+  Annotator2: Tim Cook
+
+Item 114: Distance = 0.0000
+  Annotator1: Commerce Department’s Bureau of Industry and Security
+  Annotator2: Commerce Department’s Bureau of Industry and Security
+
+Item 115: Distance = 0.0900
+  Annotator1: Robert “Kelly” Ortberg
+  Annotator2: Robert "Kelly" Ortberg
+
+Item 116: SKIPPED (no Sourced Statement recorded by both annotators)
+
+Item 117: Distance = 0.0000
+  Annotator1: Lizbeth Ibarra
+  Annotator2: Lizbeth Ibarra
+
+Item 118: Distance = 0.0000
+  Annotator1: Lizbeth Ibarra
+  Annotator2: Lizbeth Ibarra
+
+Item 119: Distance = 0.0000
+  Annotator1: Lizbeth Ibarra
+  Annotator2: Lizbeth Ibarra
+
+Item 120: Distance = 0.0000
+  Annotator1: Diane Feinstein
+  Annotator2: Diane Feinstein
+
+Item 121: Distance = 0.0000
+  Annotator1: Youth vs. Apocalypse
+  Annotator2: Youth vs. Apocalypse
+
+Item 122: Distance = 0.0000
+  Annotator1: Aniya Butler
+  Annotator2: Aniya Butler
+
+Item 123: Distance = 0.0000
+  Annotator1: Hannah Estrada
+  Annotator2: Hannah Estrada
+
+Item 124: Distance = 0.0000
+  Annotator1: Hannah Estrada
+  Annotator2: Hannah Estrada
+
+Item 125: Distance = 0.0000
+  Annotator1: Youth vs. Apocalypse
+  Annotator2: Youth vs. Apocalypse
+
+Item 126: Distance = 0.0000
+  Annotator1: Hannah Estrada
+  Annotator2: Hannah Estrada
+
+Item 127: Distance = 0.0000
+  Annotator1: Hannah Estrada
+  Annotator2: Hannah Estrada
+
+Item 128: Distance = 0.0000
+  Annotator1: Cory Jong
+  Annotator2: Cory Jong
+
+Item 129: Distance = 0.0000
+  Annotator1: Cory Jong
+  Annotator2: Cory Jong
+
+Item 130: Distance = 0.0000
+  Annotator1: Carolyn Norr
+  Annotator2: Carolyn Norr
+
+Item 131: Distance = 0.0000
+  Annotator1: Hannah Estrada
+  Annotator2: Hannah Estrada
+
+Item 132: Distance = 0.0000
+  Annotator1: Aniya Butler
+  Annotator2: Aniya Butler
+
+Item 133: Distance = 0.0000
+  Annotator1: Aniya Butler
+  Annotator2: Aniya Butler
+
+Item 134: Distance = 0.0000
+  Annotator1: Hannah Estrada
+  Annotator2: Hannah Estrada
+
+Item 135: Distance = 0.0000
+  Annotator1: Aniya Butler
+  Annotator2: Aniya Butler
+
+Item 136: Distance = 0.0000
+  Annotator1: Sim Bilal
+  Annotator2: Sim Bilal
+
+Item 137: Distance = 0.0000
+  Annotator1: Sonali Mascarenhas-Swan
+  Annotator2: Sonali Mascarenhas-Swan
+
+Item 138: SKIPPED (no Sourced Statement recorded by both annotators)
+
+Item 139: Distance = 0.0000
+  Annotator1: Sandy Karp
+  Annotator2: Sandy Karp
+
+Item 140: Distance = 0.0000
+  Annotator1: Sandy Karp
+  Annotator2: Sandy Karp
+
+Item 141: Distance = 0.0000
+  Annotator1: Dan Furtado
+  Annotator2: Dan Furtado
+
+Item 142: Distance = 0.0000
+  Annotator1: Dan Furtado
+  Annotator2: Dan Furtado
+
+Item 143: Distance = 0.0000
+  Annotator1: MISSING_VALUE
+  Annotator2: MISSING_VALUE
+
+Item 144: Distance = 0.0000
+  Annotator1: Rob Moore
+  Annotator2: Rob Moore
+
+Item 145: Distance = 0.0000
+  Annotator1: Rob Moore
+  Annotator2: Rob Moore
+
+Item 146: Distance = 0.0000
+  Annotator1: MISSING_VALUE
+  Annotator2: MISSING_VALUE
+
+Item 147: Distance = 0.0000
+  Annotator1: Rob Moore
+  Annotator2: Rob Moore
+
+Item 148: Distance = 0.0000
+  Annotator1: Rob Moore
+  Annotator2: Rob Moore
+
+Item 149: Distance = 0.0000
+  Annotator1: Rob Moore
+  Annotator2: Rob Moore
+
+Item 150: Distance = 0.0000
+  Annotator1: Kitty Moore
+  Annotator2: Kitty Moore
+
+Item 151: Distance = 0.0000
+  Annotator1: Kitty Moore
+  Annotator2: Kitty Moore
+
+Item 152: Distance = 0.0000
+  Annotator1: Kitty Moore
+  Annotator2: Kitty Moore
+
+Item 153: Distance = 0.0000
+  Annotator1: Rob Moore
+  Annotator2: Rob Moore
+
+Item 154: Distance = 0.0000
+  Annotator1: Rob Moore
+  Annotator2: Rob Moore
+
+Item 155: Distance = 0.0000
+  Annotator1: Stephen Kornfeld
+  Annotator2: Stephen Kornfeld
+
+Item 156: Distance = 0.0000
+  Annotator1: Stephen Kornfeld
+  Annotator2: Stephen Kornfeld
+
+Item 157: Distance = 0.0000
+  Annotator1: Stephen Kornfeld
+  Annotator2: Stephen Kornfeld
+
+Item 158: Distance = 0.0000
+  Annotator1: Stephen Kornfeld
+  Annotator2: Stephen Kornfeld
+
+Item 159: Distance = 0.0000
+  Annotator1: Stephen Kornfeld
+  Annotator2: Stephen Kornfeld
+
+Item 160: Distance = 0.0000
+  Annotator1: World Health Organization
+  Annotator2: World Health Organization
+
+Item 161: Distance = 0.0000
+  Annotator1: US Centers for Disease Control and Prevention
+  Annotator2: US Centers for Disease Control and Prevention
+
+Item 162: Distance = 0.0000
+  Annotator1: US Centers for Disease Control and Prevention
+  Annotator2: US Centers for Disease Control and Prevention
+
+Item 163: Distance = 0.0000
+  Annotator1: David Fitter
+  Annotator2: David Fitter
+
+Item 164: Distance = 0.0000
+  Annotator1: MISSING_VALUE
+  Annotator2: MISSING_VALUE
+
+Item 165: Distance = 0.0000
+  Annotator1: David Fitter
+  Annotator2: David Fitter
+
+Item 166: Distance = 0.0000
+  Annotator1: World Health Organization
+  Annotator2: World Health Organization
+
+Item 167: Distance = 0.0000
+  Annotator1: US Centers for Disease Control and Prevention
+  Annotator2: US Centers for Disease Control and Prevention
+
+Item 168: Distance = 0.0000
+  Annotator1: David Fitter
+  Annotator2: David Fitter
+
+Item 169: Distance = 1.0000
+  Annotator1: US Centers for Disease Control and Prevention
+  Annotator2: MISSING_VALUE
+
+Item 170: Distance = 0.0000
+  Annotator1: Scott Hughes
+  Annotator2: Scott Hughes
+
+Item 171: Distance = 0.0000
+  Annotator1: Mike Hennessy
+  Annotator2: Mike Hennessy
+
+Item 172: Distance = 0.0000
+  Annotator1: Gordon Chester
+  Annotator2: Gordon Chester
+
+Item 173: Distance = 0.0000
+  Annotator1: Genny Altwer
+  Annotator2: Genny Altwer
+
+Item 174: Distance = 0.0000
+  Annotator1: Rick Ator
+  Annotator2: Rick Ator
+
+Item 175: Distance = 0.0000
+  Annotator1: Genny Altwer
+  Annotator2: Genny Altwer
+
+Item 176: Distance = 0.0000
+  Annotator1: Genny Altwer
+  Annotator2: Genny Altwer
+
+Item 177: Distance = 0.0000
+  Annotator1: Genny Altwer
+  Annotator2: Genny Altwer
+
+Item 178: Distance = 0.0000
+  Annotator1: Scott Hughes
+  Annotator2: Scott Hughes
+
+Item 179: Distance = 0.0000
+  Annotator1: Mike Hennessy
+  Annotator2: Mike Hennessy
+
+Item 180: Distance = 0.0000
+  Annotator1: Gordon Chester
+  Annotator2: Gordon Chester
+
+Item 181: Distance = 0.0000
+  Annotator1: Rick Ator
+  Annotator2: Rick Ator
+
+Item 182: SKIPPED (no Sourced Statement recorded by both annotators)
+
+Item 183: SKIPPED (no Sourced Statement recorded by both annotators)
+
+Item 184: Distance = 0.0000
+  Annotator1: MISSING_VALUE
+  Annotator2: MISSING_VALUE
+
+Item 185: Distance = 0.0000
+  Annotator1: Rick Ator
+  Annotator2: Rick Ator
+
+Item 186: Distance = 0.0000
+  Annotator1: Genny Altwer
+  Annotator2: Genny Altwer
+
+Item 187: Distance = 0.0000
+  Annotator1: Scott Hughes
+  Annotator2: Scott Hughes
+
+Item 188: Distance = 0.0000
+  Annotator1: Scott Hughes
+  Annotator2: Scott Hughes
+
+Item 189: SKIPPED (no Sourced Statement recorded by both annotators)
+
+Item 190: Distance = 0.0000
+  Annotator1: Gordon Chester
+  Annotator2: Gordon Chester
+
+Item 191: Distance = 0.0000
+  Annotator1: Mike Hennessy
+  Annotator2: Mike Hennessy
+
+Item 192: Distance = 0.0000
+  Annotator1: Mike Hennessy
+  Annotator2: Mike Hennessy
+
+Item 193: Distance = 0.0000
+  Annotator1: Anika Khanna
+  Annotator2: Anika Khanna
+
+Item 194: Distance = 0.0000
+  Annotator1: Anika Khanna
+  Annotator2: Anika Khanna
+
+Item 195: Distance = 0.0000
+  Annotator1: Anika Khanna
+  Annotator2: Anika Khanna
+
+Item 196: Distance = 0.0000
+  Annotator1: Rishi Ram Bhandari
+  Annotator2: Rishi Ram Bhandari
+
+Item 197: Distance = 0.0000
+  Annotator1: Rishi Ram Bhandari
+  Annotator2: Rishi Ram Bhandari
+
+Item 198: Distance = 0.0000
+  Annotator1: MISSING_VALUE
+  Annotator2: MISSING_VALUE
+
+Item 199: SKIPPED (no Sourced Statement recorded by both annotators)
+
+Item 200: Distance = 0.0000
+  Annotator1: Himal Gautam
+  Annotator2: Himal Gautam
+
+Item 201: Distance = 0.0000
+  Annotator1: Himal Gautam
+  Annotator2: Himal Gautam
+
+(25 item(s) skipped: no Sourced Statement recorded by both annotators)
+
+Calculating Krippendorff's Alpha for Name of Source...
+✅ Krippendorff's Alpha for 'Name of Source': 0.9816
+
+============================================================
+Calculating ICR for column: Title of Source
+============================================================
+
+Distances for all 201 items:
+--------------------------------------------------------------------------------
+Item 1: Distance = 0.0000
+  Annotator1: MISSING_VALUE
+  Annotator2: MISSING_VALUE
+
+Item 2: Distance = 0.0000
+  Annotator1: MISSING_VALUE
+  Annotator2: MISSING_VALUE
+
+Item 3: Distance = 0.0000
+  Annotator1: MISSING_VALUE
+  Annotator2: MISSING_VALUE
+
+Item 4: Distance = 0.0000
+  Annotator1: MISSING_VALUE
+  Annotator2: MISSING_VALUE
+
+Item 5: Distance = 0.0000
+  Annotator1: Rep.
+  Annotator2: Rep.
+
+Item 6: Distance = 0.0000
+  Annotator1: MISSING_VALUE
+  Annotator2: MISSING_VALUE
+
+Item 7: Distance = 0.0000
+  Annotator1: MISSING_VALUE
+  Annotator2: MISSING_VALUE
+
+Item 8: Distance = 0.0000
+  Annotator1: Rep.
+  Annotator2: Rep.
+
+Item 9: Distance = 0.0000
+  Annotator1: Rep.
+  Annotator2: Rep.
+
+Item 10: Distance = 0.0000
+  Annotator1: MISSING_VALUE
+  Annotator2: MISSING_VALUE
+
+Item 11: Distance = 0.0000
+  Annotator1: MISSING_VALUE
+  Annotator2: MISSING_VALUE
+
+Item 12: Distance = 0.0000
+  Annotator1: MISSING_VALUE
+  Annotator2: MISSING_VALUE
+
+Item 13: Distance = 0.0000
+  Annotator1: Rep. D-Santa Clara
+  Annotator2: Rep. D-Santa Clara
+
+Item 14: Distance = 0.0000
+  Annotator1: Rep. D-San José
+  Annotator2: Rep. D-San José
+
+Item 15: Distance = -0.0000
+  Annotator1: Rep. D-California
+  Annotator2: Rep. D-California
+
+Item 16: Distance = 0.0000
+  Annotator1: MISSING_VALUE
+  Annotator2: MISSING_VALUE
+
+Item 17: Distance = 0.0000
+  Annotator1: MISSING_VALUE
+  Annotator2: MISSING_VALUE
+
+Item 18: Distance = 0.0000
+  Annotator1: MISSING_VALUE
+  Annotator2: MISSING_VALUE
+
+Item 19: Distance = 0.0000
+  Annotator1: MISSING_VALUE
+  Annotator2: MISSING_VALUE
+
+Item 20: Distance = -0.0000
+  Annotator1: state and city officials
+  Annotator2: state and city officials
+
+Item 21: Distance = 0.0000
+  Annotator1: MISSING_VALUE
+  Annotator2: MISSING_VALUE
+
+Item 22: Distance = 0.0000
+  Annotator1: MISSING_VALUE
+  Annotator2: MISSING_VALUE
+
+Item 23: Distance = 0.0000
+  Annotator1: assistant deputy director for the Illinois Department of Commerce and Economic Opportunity; state of...
+  Annotator2: assistant deputy director for the Illinois Department of Commerce and Economic Opportunity; state of...
+
+Item 24: Distance = 0.0000
+  Annotator1: assistant deputy director for the Illinois Department of Commerce and Economic Opportunity; state of...
+  Annotator2: assistant deputy director for the Illinois Department of Commerce and Economic Opportunity; state of...
+
+Item 25: Distance = -0.0000
+  Annotator1: Gov.
+  Annotator2: Gov.
+
+Item 26: Distance = 0.0000
+  Annotator1: MISSING_VALUE
+  Annotator2: MISSING_VALUE
+
+Item 27: Distance = 0.0000
+  Annotator1: MISSING_VALUE
+  Annotator2: MISSING_VALUE
+
+Item 28: Distance = 0.0000
+  Annotator1: MISSING_VALUE
+  Annotator2: MISSING_VALUE
+
+Item 29: Distance = 0.0000
+  Annotator1: MISSING_VALUE
+  Annotator2: MISSING_VALUE
+
+Item 30: Distance = 0.0000
+  Annotator1: assistant deputy director for the Illinois Department of Commerce and Economic Opportunity; state of...
+  Annotator2: assistant deputy director for the Illinois Department of Commerce and Economic Opportunity; state of...
+
+Item 31: Distance = 0.0000
+  Annotator1: MISSING_VALUE
+  Annotator2: MISSING_VALUE
+
+Item 32: Distance = 0.0000
+  Annotator1: scholars
+  Annotator2: scholars
+
+Item 33: Distance = -0.0000
+  Annotator1: experts
+  Annotator2: experts
+
+Item 34: Distance = 0.0000
+  Annotator1: MISSING_VALUE
+  Annotator2: MISSING_VALUE
+
+Item 35: Distance = 0.0000
+  Annotator1: MISSING_VALUE
+  Annotator2: MISSING_VALUE
+
+Item 36: Distance = 0.0000
+  Annotator1: MISSING_VALUE
+  Annotator2: MISSING_VALUE
+
+Item 37: Distance = 0.0000
+  Annotator1: MISSING_VALUE
+  Annotator2: MISSING_VALUE
+
+Item 38: Distance = 0.0000
+  Annotator1: MISSING_VALUE
+  Annotator2: MISSING_VALUE
+
+Item 39: Distance = 0.0000
+  Annotator1: MISSING_VALUE
+  Annotator2: MISSING_VALUE
+
+Item 40: Distance = 0.0000
+  Annotator1: MISSING_VALUE
+  Annotator2: MISSING_VALUE
+
+Item 41: Distance = 0.0000
+  Annotator1: MISSING_VALUE
+  Annotator2: MISSING_VALUE
+
+Item 42: Distance = 0.0000
+  Annotator1: MISSING_VALUE
+  Annotator2: MISSING_VALUE
+
+Item 43: Distance = 0.0000
+  Annotator1: MISSING_VALUE
+  Annotator2: MISSING_VALUE
+
+Item 44: Distance = -0.0000
+  Annotator1: Chicago Mayor
+  Annotator2: Chicago Mayor
+
+Item 45: Distance = 0.0000
+  Annotator1: MISSING_VALUE
+  Annotator2: MISSING_VALUE
+
+Item 46: Distance = 0.0000
+  Annotator1: MISSING_VALUE
+  Annotator2: MISSING_VALUE
+
+Item 47: Distance = 0.0000
+  Annotator1: MISSING_VALUE
+  Annotator2: MISSING_VALUE
+
+Item 48: Distance = 0.0000
+  Annotator1: MISSING_VALUE
+  Annotator2: MISSING_VALUE
+
+Item 49: Distance = 0.0000
+  Annotator1: scientists
+  Annotator2: scientists
+
+Item 50: Distance = -0.0000
+  Annotator1: Dr
+  Annotator2: Dr
+
+Item 51: Distance = 0.0000
+  Annotator1: Prof at the Potsdam Institute for Climate Impact Research
+  Annotator2: Prof at the Potsdam Institute for Climate Impact Research
+
+Item 52: Distance = 0.0000
+  Annotator1: Prof at the Potsdam Institute for Climate Impact Research
+  Annotator2: Prof at the Potsdam Institute for Climate Impact Research
+
+Item 53: Distance = 0.0000
+  Annotator1: Prof at the Potsdam Institute for Climate Impact Research
+  Annotator2: Prof at the Potsdam Institute for Climate Impact Research
+
+Item 54: Distance = 0.0000
+  Annotator1: MISSING_VALUE
+  Annotator2: MISSING_VALUE
+
+Item 55: Distance = 0.0000
+  Annotator1: Prof at the Potsdam Institute for Climate Impact Research
+  Annotator2: Prof at the Potsdam Institute for Climate Impact Research
+
+Item 56: Distance = 0.0000
+  Annotator1: Prof at the Potsdam Institute for Climate Impact Research
+  Annotator2: Prof at the Potsdam Institute for Climate Impact Research
+
+Item 57: SKIPPED (no Sourced Statement recorded by both annotators)
+
+Item 58: SKIPPED (no Sourced Statement recorded by both annotators)
+
+Item 59: SKIPPED (no Sourced Statement recorded by both annotators)
+
+Item 60: Distance = 1.0000
+  Annotator1: MISSING_VALUE
+  Annotator2: South Bay Rep.
+
+Item 61: Distance = 0.0000
+  Annotator1: U.S. government scientists
+  Annotator2: U.S. government scientists
+
+Item 62: Distance = 0.0000
+  Annotator1: director of marine resource protection at the California Marine Sanctuary Foundation
+  Annotator2: director of marine resource protection at the California Marine Sanctuary Foundation
+
+Item 63: Distance = 0.0000
+  Annotator1: researchers
+  Annotator2: researchers
+
+Item 64: Distance = 0.0000
+  Annotator1: director of marine resource protection at the California Marine Sanctuary Foundation
+  Annotator2: director of marine resource protection at the California Marine Sanctuary Foundation
+
+Item 65: Distance = 0.0000
+  Annotator1: director of marine resource protection at the California Marine Sanctuary Foundation
+  Annotator2: director of marine resource protection at the California Marine Sanctuary Foundation
+
+Item 66: Distance = 0.0000
+  Annotator1: director of marine resource protection at the California Marine Sanctuary Foundation
+  Annotator2: director of marine resource protection at the California Marine Sanctuary Foundation
+
+Item 67: Distance = 0.0000
+  Annotator1: director of marine resource protection at the California Marine Sanctuary Foundation
+  Annotator2: director of marine resource protection at the California Marine Sanctuary Foundation
+
+Item 68: Distance = 0.0000
+  Annotator1: director of marine resource protection at the California Marine Sanctuary Foundation
+  Annotator2: director of marine resource protection at the California Marine Sanctuary Foundation
+
+Item 69: Distance = 0.0000
+  Annotator1: MISSING_VALUE
+  Annotator2: MISSING_VALUE
+
+Item 70: Distance = 0.0000
+  Annotator1: federal scientists
+  Annotator2: federal scientists
+
+Item 71: SKIPPED (no Sourced Statement recorded by both annotators)
+
+Item 72: Distance = -0.0000
+  Annotator1: South Bay Rep.
+  Annotator2: South Bay Rep.
+
+Item 73: Distance = 0.0000
+  Annotator1: MISSING_VALUE
+  Annotator2: MISSING_VALUE
+
+Item 74: Distance = 0.0000
+  Annotator1: chapter president of PFLAG Danville-San Ramon Valley
+  Annotator2: chapter president of PFLAG Danville-San Ramon Valley
+
+Item 75: Distance = 0.0000
+  Annotator1: chapter president of PFLAG Danville-San Ramon Valley
+  Annotator2: chapter president of PFLAG Danville-San Ramon Valley
+
+Item 76: Distance = 0.0000
+  Annotator1: MISSING_VALUE
+  Annotator2: MISSING_VALUE
+
+Item 77: Distance = 0.0000
+  Annotator1: MISSING_VALUE
+  Annotator2: MISSING_VALUE
+
+Item 78: Distance = 0.0000
+  Annotator1: teacher
+  Annotator2: teacher
+
+Item 79: Distance = 0.0000
+  Annotator1: MISSING_VALUE
+  Annotator2: MISSING_VALUE
+
+Item 80: Distance = 0.0000
+  Annotator1: MISSING_VALUE
+  Annotator2: MISSING_VALUE
+
+Item 81: Distance = 0.0000
+  Annotator1: MISSING_VALUE
+  Annotator2: MISSING_VALUE
+
+Item 82: Distance = 0.0000
+  Annotator1: MISSING_VALUE
+  Annotator2: MISSING_VALUE
+
+Item 83: SKIPPED (no Sourced Statement recorded by both annotators)
+
+Item 84: SKIPPED (no Sourced Statement recorded by both annotators)
+
+Item 85: SKIPPED (no Sourced Statement recorded by both annotators)
+
+Item 86: SKIPPED (no Sourced Statement recorded by both annotators)
+
+Item 87: SKIPPED (no Sourced Statement recorded by both annotators)
+
+Item 88: SKIPPED (no Sourced Statement recorded by both annotators)
+
+Item 89: SKIPPED (no Sourced Statement recorded by both annotators)
+
+Item 90: SKIPPED (no Sourced Statement recorded by both annotators)
+
+Item 91: SKIPPED (no Sourced Statement recorded by both annotators)
+
+Item 92: SKIPPED (no Sourced Statement recorded by both annotators)
+
+Item 93: SKIPPED (no Sourced Statement recorded by both annotators)
+
+Item 94: SKIPPED (no Sourced Statement recorded by both annotators)
+
+Item 95: SKIPPED (no Sourced Statement recorded by both annotators)
+
+Item 96: SKIPPED (no Sourced Statement recorded by both annotators)
+
+Item 97: Distance = 0.0000
+  Annotator1: MISSING_VALUE
+  Annotator2: MISSING_VALUE
+
+Item 98: Distance = 0.0000
+  Annotator1: MISSING_VALUE
+  Annotator2: MISSING_VALUE
+
+Item 99: SKIPPED (no Sourced Statement recorded by both annotators)
+
+Item 100: Distance = -0.0000
+  Annotator1: CEO of 1823 Partners; global head of insurance at JAB Holdings
+  Annotator2: CEO of 1823 Partners; global head of insurance at JAB Holdings
+
+Item 101: Distance = -0.0000
+  Annotator1: CEO of 1823 Partners; global head of insurance at JAB Holdings
+  Annotator2: CEO of 1823 Partners; global head of insurance at JAB Holdings
+
+Item 102: Distance = 0.0000
+  Annotator1: MISSING_VALUE
+  Annotator2: MISSING_VALUE
+
+Item 103: Distance = 0.0000
+  Annotator1: co-chair for the 2026 Met Gala
+  Annotator2: co-chair for the 2026 Met Gala
+
+Item 104: Distance = 0.0000
+  Annotator1: co-chair for the 2026 Met Gala
+  Annotator2: co-chair for the 2026 Met Gala
+
+Item 105: Distance = 0.0000
+  Annotator1: co-chair for the 2026 Met Gala
+  Annotator2: co-chair for the 2026 Met Gala
+
+Item 106: Distance = 0.0000
+  Annotator1: museum’s director and CEO
+  Annotator2: museum’s director and CEO
+
+Item 107: Distance = -0.0000
+  Annotator1: curator in charge of the Costume Institute
+  Annotator2: curator in charge of the Costume Institute
+
+Item 108: Distance = -0.0000
+  Annotator1: curator in charge of the Costume Institute
+  Annotator2: curator in charge of the Costume Institute
+
+Item 109: Distance = -0.0000
+  Annotator1: curator in charge of the Costume Institute
+  Annotator2: curator in charge of the Costume Institute
+
+Item 110: Distance = 0.7616
+  Annotator1: curator in charge of the Costume Institute
+  Annotator2: co-chair for the 2026 Met Gala
+
+Item 111: Distance = -0.0000
+  Annotator1: White House official
+  Annotator2: White House official
+
+Item 112: Distance = 0.0000
+  Annotator1: CEO of Tesla and SpaceX
+  Annotator2: CEO of Tesla and SpaceX
+
+Item 113: Distance = 0.0000
+  Annotator1: CEO
+  Annotator2: CEO
+
+Item 114: Distance = 0.0000
+  Annotator1: MISSING_VALUE
+  Annotator2: MISSING_VALUE
+
+Item 115: Distance = 0.2177
+  Annotator1: CEO of Boeing
+  Annotator2: former CEO at aerospace manufacturer Rockwell Collins; CEO of Boeing
+
+Item 116: SKIPPED (no Sourced Statement recorded by both annotators)
+
+Item 117: Distance = 0.0000
+  Annotator1: MISSING_VALUE
+  Annotator2: MISSING_VALUE
+
+Item 118: Distance = 0.0000
+  Annotator1: MISSING_VALUE
+  Annotator2: MISSING_VALUE
+
+Item 119: Distance = 0.0000
+  Annotator1: MISSING_VALUE
+  Annotator2: MISSING_VALUE
+
+Item 120: Distance = 0.0000
+  Annotator1: California senator
+  Annotator2: California senator
+
+Item 121: Distance = 0.0000
+  Annotator1: MISSING_VALUE
+  Annotator2: MISSING_VALUE
+
+Item 122: Distance = -0.0000
+  Annotator1: YVA’s hip-hop and climate justice initiative coordinator
+  Annotator2: YVA’s hip-hop and climate justice initiative coordinator
+
+Item 123: Distance = -0.0000
+  Annotator1: YVA’s education and organizing coordinator
+  Annotator2: YVA’s education and organizing coordinator
+
+Item 124: Distance = -0.0000
+  Annotator1: YVA’s education and organizing coordinator
+  Annotator2: YVA’s education and organizing coordinator
+
+Item 125: Distance = 0.0000
+  Annotator1: MISSING_VALUE
+  Annotator2: MISSING_VALUE
+
+Item 126: Distance = -0.0000
+  Annotator1: YVA’s education and organizing coordinator
+  Annotator2: YVA’s education and organizing coordinator
+
+Item 127: Distance = -0.0000
+  Annotator1: YVA’s education and organizing coordinator
+  Annotator2: YVA’s education and organizing coordinator
+
+Item 128: Distance = 0.0000
+  Annotator1: teacher
+  Annotator2: teacher
+
+Item 129: Distance = 0.0000
+  Annotator1: teacher
+  Annotator2: teacher
+
+Item 130: Distance = -0.0000
+  Annotator1: former teacher; YVA’s program director
+  Annotator2: former teacher; YVA’s program director
+
+Item 131: Distance = -0.0000
+  Annotator1: YVA’s education and organizing coordinator
+  Annotator2: YVA’s education and organizing coordinator
+
+Item 132: Distance = -0.0000
+  Annotator1: YVA’s hip-hop and climate justice initiative coordinator
+  Annotator2: YVA’s hip-hop and climate justice initiative coordinator
+
+Item 133: Distance = -0.0000
+  Annotator1: YVA’s hip-hop and climate justice initiative coordinator
+  Annotator2: YVA’s hip-hop and climate justice initiative coordinator
+
+Item 134: Distance = -0.0000
+  Annotator1: YVA’s education and organizing coordinator
+  Annotator2: YVA’s education and organizing coordinator
+
+Item 135: Distance = -0.0000
+  Annotator1: YVA’s hip-hop and climate justice initiative coordinator
+  Annotator2: YVA’s hip-hop and climate justice initiative coordinator
+
+Item 136: Distance = 0.0000
+  Annotator1: MISSING_VALUE
+  Annotator2: MISSING_VALUE
+
+Item 137: Distance = 0.0000
+  Annotator1: MISSING_VALUE
+  Annotator2: MISSING_VALUE
+
+Item 138: SKIPPED (no Sourced Statement recorded by both annotators)
+
+Item 139: Distance = -0.0000
+  Annotator1: spokesperson
+  Annotator2: spokesperson
+
+Item 140: Distance = -0.0000
+  Annotator1: spokesperson
+  Annotator2: spokesperson
+
+Item 141: Distance = 0.0000
+  Annotator1: Campbell Mayor
+  Annotator2: Campbell Mayor
+
+Item 142: Distance = 0.0000
+  Annotator1: Campbell Mayor
+  Annotator2: Campbell Mayor
+
+Item 143: Distance = -0.0000
+  Annotator1: elected leaders in the West Valley
+  Annotator2: elected leaders in the West Valley
+
+Item 144: Distance = 0.0000
+  Annotator1: Los Gatos Mayor
+  Annotator2: Los Gatos Mayor
+
+Item 145: Distance = 0.0000
+  Annotator1: Los Gatos Mayor
+  Annotator2: Los Gatos Mayor
+
+Item 146: Distance = 0.0000
+  Annotator1: MISSING_VALUE
+  Annotator2: MISSING_VALUE
+
+Item 147: Distance = 0.0000
+  Annotator1: Los Gatos Mayor
+  Annotator2: Los Gatos Mayor
+
+Item 148: Distance = 0.0000
+  Annotator1: Los Gatos Mayor
+  Annotator2: Los Gatos Mayor
+
+Item 149: Distance = 0.0000
+  Annotator1: Los Gatos Mayor
+  Annotator2: Los Gatos Mayor
+
+Item 150: Distance = 0.0000
+  Annotator1: Cupertino Mayor
+  Annotator2: Cupertino Mayor
+
+Item 151: Distance = 0.0000
+  Annotator1: Cupertino Mayor
+  Annotator2: Cupertino Mayor
+
+Item 152: Distance = 0.0000
+  Annotator1: Cupertino Mayor
+  Annotator2: Cupertino Mayor
+
+Item 153: Distance = 0.0000
+  Annotator1: Los Gatos Mayor
+  Annotator2: Los Gatos Mayor
+
+Item 154: Distance = 0.0000
+  Annotator1: Los Gatos Mayor
+  Annotator2: Los Gatos Mayor
+
+Item 155: Distance = -0.0000
+  Annotator1: Dr.; Oregon oncologist
+  Annotator2: Dr.; Oregon oncologist
+
+Item 156: Distance = -0.0000
+  Annotator1: Dr.; Oregon oncologist
+  Annotator2: Dr.; Oregon oncologist
+
+Item 157: Distance = -0.0000
+  Annotator1: Dr.; Oregon oncologist
+  Annotator2: Dr.; Oregon oncologist
+
+Item 158: Distance = -0.0000
+  Annotator1: Dr.; Oregon oncologist
+  Annotator2: Dr.; Oregon oncologist
+
+Item 159: Distance = -0.0000
+  Annotator1: Dr.; Oregon oncologist
+  Annotator2: Dr.; Oregon oncologist
+
+Item 160: Distance = 0.0000
+  Annotator1: MISSING_VALUE
+  Annotator2: MISSING_VALUE
+
+Item 161: Distance = 0.0000
+  Annotator1: MISSING_VALUE
+  Annotator2: MISSING_VALUE
+
+Item 162: Distance = 0.0000
+  Annotator1: MISSING_VALUE
+  Annotator2: MISSING_VALUE
+
+Item 163: Distance = -0.0000
+  Annotator1: Dr.; incident manager for the CDC’s hantavirus response
+  Annotator2: Dr.; incident manager for the CDC’s hantavirus response
+
+Item 164: Distance = -0.0000
+  Annotator1: health officials
+  Annotator2: health officials
+
+Item 165: Distance = -0.0000
+  Annotator1: Dr.; incident manager for the CDC’s hantavirus response
+  Annotator2: Dr.; incident manager for the CDC’s hantavirus response
+
+Item 166: Distance = 0.0000
+  Annotator1: MISSING_VALUE
+  Annotator2: MISSING_VALUE
+
+Item 167: Distance = 0.0000
+  Annotator1: MISSING_VALUE
+  Annotator2: MISSING_VALUE
+
+Item 168: Distance = -0.0000
+  Annotator1: Dr.; incident manager for the CDC’s hantavirus response
+  Annotator2: Dr.; incident manager for the CDC’s hantavirus response
+
+Item 169: Distance = 1.0000
+  Annotator1: MISSING_VALUE
+  Annotator2: US officials
+
+Item 170: Distance = 0.0000
+  Annotator1: chief of staff for Vice Mayor Pam Foley
+  Annotator2: chief of staff for Vice Mayor Pam Foley
+
+Item 171: Distance = -0.0000
+  Annotator1: serial entrepreneur
+  Annotator2: serial entrepreneur
+
+Item 172: Distance = 0.0000
+  Annotator1: MISSING_VALUE
+  Annotator2: MISSING_VALUE
+
+Item 173: Distance = 0.0000
+  Annotator1: licensed marriage and family therapist
+  Annotator2: licensed marriage and family therapist
+
+Item 174: Distance = 0.0000
+  Annotator1: MISSING_VALUE
+  Annotator2: MISSING_VALUE
+
+Item 175: Distance = 0.0000
+  Annotator1: licensed marriage and family therapist
+  Annotator2: licensed marriage and family therapist
+
+Item 176: Distance = 0.0000
+  Annotator1: licensed marriage and family therapist
+  Annotator2: licensed marriage and family therapist
+
+Item 177: Distance = 0.0000
+  Annotator1: licensed marriage and family therapist
+  Annotator2: licensed marriage and family therapist
+
+Item 178: Distance = 0.0000
+  Annotator1: chief of staff for Vice Mayor Pam Foley
+  Annotator2: chief of staff for Vice Mayor Pam Foley
+
+Item 179: Distance = -0.0000
+  Annotator1: serial entrepreneur
+  Annotator2: serial entrepreneur
+
+Item 180: Distance = 0.0000
+  Annotator1: MISSING_VALUE
+  Annotator2: MISSING_VALUE
+
+Item 181: Distance = 0.0000
+  Annotator1: MISSING_VALUE
+  Annotator2: MISSING_VALUE
+
+Item 182: SKIPPED (no Sourced Statement recorded by both annotators)
+
+Item 183: SKIPPED (no Sourced Statement recorded by both annotators)
+
+Item 184: Distance = 0.0000
+  Annotator1: MISSING_VALUE
+  Annotator2: MISSING_VALUE
+
+Item 185: Distance = 0.0000
+  Annotator1: MISSING_VALUE
+  Annotator2: MISSING_VALUE
+
+Item 186: Distance = 0.0000
+  Annotator1: licensed marriage and family therapist
+  Annotator2: licensed marriage and family therapist
+
+Item 187: Distance = 0.0000
+  Annotator1: chief of staff for Vice Mayor Pam Foley
+  Annotator2: chief of staff for Vice Mayor Pam Foley
+
+Item 188: Distance = 0.0000
+  Annotator1: chief of staff for Vice Mayor Pam Foley
+  Annotator2: chief of staff for Vice Mayor Pam Foley
+
+Item 189: SKIPPED (no Sourced Statement recorded by both annotators)
+
+Item 190: Distance = 0.0000
+  Annotator1: MISSING_VALUE
+  Annotator2: MISSING_VALUE
+
+Item 191: Distance = -0.0000
+  Annotator1: serial entrepreneur
+  Annotator2: serial entrepreneur
+
+Item 192: Distance = -0.0000
+  Annotator1: serial entrepreneur
+  Annotator2: serial entrepreneur
+
+Item 193: Distance = 0.0000
+  Annotator1: event’s moderator
+  Annotator2: event’s moderator
+
+Item 194: Distance = 0.0000
+  Annotator1: event’s moderator
+  Annotator2: event’s moderator
+
+Item 195: Distance = 0.0000
+  Annotator1: event’s moderator
+  Annotator2: event’s moderator
+
+Item 196: Distance = 0.0000
+  Annotator1: MISSING_VALUE
+  Annotator2: MISSING_VALUE
+
+Item 197: Distance = 0.0000
+  Annotator1: MISSING_VALUE
+  Annotator2: MISSING_VALUE
+
+Item 198: Distance = -0.0000
+  Annotator1: mountaineering experts
+  Annotator2: mountaineering experts
+
+Item 199: SKIPPED (no Sourced Statement recorded by both annotators)
+
+Item 200: Distance = -0.0000
+  Annotator1: Department of Tourism official
+  Annotator2: Department of Tourism official
+
+Item 201: Distance = -0.0000
+  Annotator1: Department of Tourism official
+  Annotator2: Department of Tourism official
+
+(25 item(s) skipped: no Sourced Statement recorded by both annotators)
+
+Calculating Krippendorff's Alpha for Title of Source...
+✅ Krippendorff's Alpha for 'Title of Source': 0.9777
+
+============================================================
+Calculating ICR for column: Source Descriptors
+============================================================
+
+Distances for all 201 items:
+--------------------------------------------------------------------------------
+Item 1: Distance = 0.0000
+  Annotator1: MISSING_VALUE
+  Annotator2: MISSING_VALUE
+
+Item 2: Distance = 0.0000
+  Annotator1: MISSING_VALUE
+  Annotator2: MISSING_VALUE
+
+Item 3: Distance = 0.0000
+  Annotator1: MISSING_VALUE
+  Annotator2: MISSING_VALUE
+
+Item 4: Distance = 0.0000
+  Annotator1: MISSING_VALUE
+  Annotator2: MISSING_VALUE
+
+Item 5: Distance = 0.0000
+  Annotator1: MISSING_VALUE
+  Annotator2: MISSING_VALUE
+
+Item 6: Distance = 0.0000
+  Annotator1: MISSING_VALUE
+  Annotator2: MISSING_VALUE
+
+Item 7: Distance = 0.0000
+  Annotator1: MISSING_VALUE
+  Annotator2: MISSING_VALUE
+
+Item 8: Distance = 0.0000
+  Annotator1: MISSING_VALUE
+  Annotator2: MISSING_VALUE
+
+Item 9: Distance = 0.0000
+  Annotator1: MISSING_VALUE
+  Annotator2: MISSING_VALUE
+
+Item 10: Distance = 0.0000
+  Annotator1: MISSING_VALUE
+  Annotator2: MISSING_VALUE
+
+Item 11: Distance = 0.0000
+  Annotator1: accuser
+  Annotator2: accuser
+
+Item 12: Distance = 0.0000
+  Annotator1: MISSING_VALUE
+  Annotator2: MISSING_VALUE
+
+Item 13: Distance = 0.0000
+  Annotator1: MISSING_VALUE
+  Annotator2: MISSING_VALUE
+
+Item 14: Distance = 0.0000
+  Annotator1: MISSING_VALUE
+  Annotator2: MISSING_VALUE
+
+Item 15: Distance = 0.0000
+  Annotator1: MISSING_VALUE
+  Annotator2: MISSING_VALUE
+
+Item 16: Distance = 0.0000
+  Annotator1: public letter
+  Annotator2: public letter
+
+Item 17: Distance = 0.0000
+  Annotator1: public letter
+  Annotator2: public letter
+
+Item 18: Distance = 0.0000
+  Annotator1: community activists
+  Annotator2: community activists
+
+Item 19: Distance = 0.0000
+  Annotator1: MISSING_VALUE
+  Annotator2: MISSING_VALUE
+
+Item 20: Distance = 0.0000
+  Annotator1: MISSING_VALUE
+  Annotator2: MISSING_VALUE
+
+Item 21: Distance = 0.0000
+  Annotator1: residents
+  Annotator2: residents
+
+Item 22: Distance = 0.0000
+  Annotator1: South Shore resident
+  Annotator2: South Shore resident
+
+Item 23: Distance = 0.0000
+  Annotator1: MISSING_VALUE
+  Annotator2: MISSING_VALUE
+
+Item 24: Distance = 0.0000
+  Annotator1: MISSING_VALUE
+  Annotator2: MISSING_VALUE
+
+Item 25: Distance = 0.0000
+  Annotator1: MISSING_VALUE
+  Annotator2: MISSING_VALUE
+
+Item 26: Distance = 0.0000
+  Annotator1: supporters
+  Annotator2: supporters
+
+Item 27: Distance = 0.0000
+  Annotator1: residents
+  Annotator2: residents
+
+Item 28: Distance = 0.0000
+  Annotator1: state records
+  Annotator2: state records
+
+Item 29: Distance = 0.0000
+  Annotator1: company announcements
+  Annotator2: company announcements
+
+Item 30: Distance = 0.0000
+  Annotator1: MISSING_VALUE
+  Annotator2: MISSING_VALUE
+
+Item 31: Distance = 0.0000
+  Annotator1: MISSING_VALUE
+  Annotator2: MISSING_VALUE
+
+Item 32: Distance = 0.0000
+  Annotator1: MISSING_VALUE
+  Annotator2: MISSING_VALUE
+
+Item 33: Distance = 0.0000
+  Annotator1: MISSING_VALUE
+  Annotator2: MISSING_VALUE
+
+Item 34: Distance = 0.0000
+  Annotator1: resident
+  Annotator2: resident
+
+Item 35: Distance = 0.0000
+  Annotator1: South Shore resident
+  Annotator2: South Shore resident
+
+Item 36: Distance = 0.0000
+  Annotator1: South Shore resident
+  Annotator2: South Shore resident
+
+Item 37: Distance = 0.0000
+  Annotator1: South Shore resident
+  Annotator2: South Shore resident
+
+Item 38: Distance = 0.0000
+  Annotator1: resident
+  Annotator2: resident
+
+Item 39: Distance = 0.0000
+  Annotator1: advocates
+  Annotator2: advocates
+
+Item 40: Distance = 0.0000
+  Annotator1: resident
+  Annotator2: resident
+
+Item 41: Distance = 0.0000
+  Annotator1: MISSING_VALUE
+  Annotator2: MISSING_VALUE
+
+Item 42: Distance = 0.0000
+  Annotator1: MISSING_VALUE
+  Annotator2: MISSING_VALUE
+
+Item 43: Distance = 0.0000
+  Annotator1: South Shore resident
+  Annotator2: South Shore resident
+
+Item 44: Distance = 0.0000
+  Annotator1: MISSING_VALUE
+  Annotator2: MISSING_VALUE
+
+Item 45: Distance = 0.0000
+  Annotator1: resident
+  Annotator2: resident
+
+Item 46: Distance = 0.0000
+  Annotator1: residents
+  Annotator2: residents
+
+Item 47: Distance = 0.0000
+  Annotator1: MISSING_VALUE
+  Annotator2: MISSING_VALUE
+
+Item 48: Distance = 0.0000
+  Annotator1: South Shore resident
+  Annotator2: South Shore resident
+
+Item 49: Distance = 0.0000
+  Annotator1: MISSING_VALUE
+  Annotator2: MISSING_VALUE
+
+Item 50: Distance = 0.0000
+  Annotator1: MISSING_VALUE
+  Annotator2: MISSING_VALUE
+
+Item 51: Distance = 0.0000
+  Annotator1: MISSING_VALUE
+  Annotator2: MISSING_VALUE
+
+Item 52: Distance = 0.0000
+  Annotator1: MISSING_VALUE
+  Annotator2: MISSING_VALUE
+
+Item 53: Distance = 0.0000
+  Annotator1: MISSING_VALUE
+  Annotator2: MISSING_VALUE
+
+Item 54: Distance = 0.0000
+  Annotator1: research
+  Annotator2: research
+
+Item 55: Distance = 0.0000
+  Annotator1: MISSING_VALUE
+  Annotator2: MISSING_VALUE
+
+Item 56: Distance = 0.0000
+  Annotator1: MISSING_VALUE
+  Annotator2: MISSING_VALUE
+
+Item 57: SKIPPED (no Sourced Statement recorded by both annotators)
+
+Item 58: SKIPPED (no Sourced Statement recorded by both annotators)
+
+Item 59: SKIPPED (no Sourced Statement recorded by both annotators)
+
+Item 60: Distance = 1.0000
+  Annotator1: legislation
+  Annotator2: MISSING_VALUE
+
+Item 61: Distance = 0.0000
+  Annotator1: MISSING_VALUE
+  Annotator2: MISSING_VALUE
+
+Item 62: Distance = 0.0000
+  Annotator1: MISSING_VALUE
+  Annotator2: MISSING_VALUE
+
+Item 63: Distance = 0.0000
+  Annotator1: MISSING_VALUE
+  Annotator2: MISSING_VALUE
+
+Item 64: Distance = 0.0000
+  Annotator1: MISSING_VALUE
+  Annotator2: MISSING_VALUE
+
+Item 65: Distance = 0.0000
+  Annotator1: MISSING_VALUE
+  Annotator2: MISSING_VALUE
+
+Item 66: Distance = 0.0000
+  Annotator1: MISSING_VALUE
+  Annotator2: MISSING_VALUE
+
+Item 67: Distance = 0.0000
+  Annotator1: MISSING_VALUE
+  Annotator2: MISSING_VALUE
+
+Item 68: Distance = 0.0000
+  Annotator1: MISSING_VALUE
+  Annotator2: MISSING_VALUE
+
+Item 69: Distance = 0.0000
+  Annotator1: research
+  Annotator2: research
+
+Item 70: Distance = 0.0000
+  Annotator1: MISSING_VALUE
+  Annotator2: MISSING_VALUE
+
+Item 71: SKIPPED (no Sourced Statement recorded by both annotators)
+
+Item 72: Distance = 0.0000
+  Annotator1: MISSING_VALUE
+  Annotator2: MISSING_VALUE
+
+Item 73: Distance = 0.0000
+  Annotator1: MISSING_VALUE
+  Annotator2: MISSING_VALUE
+
+Item 74: Distance = 0.0000
+  Annotator1: MISSING_VALUE
+  Annotator2: MISSING_VALUE
+
+Item 75: Distance = 0.0000
+  Annotator1: MISSING_VALUE
+  Annotator2: MISSING_VALUE
+
+Item 76: Distance = 0.0000
+  Annotator1: resident of San Ramon
+  Annotator2: resident of San Ramon
+
+Item 77: Distance = 0.0000
+  Annotator1: student
+  Annotator2: student
+
+Item 78: Distance = 0.0000
+  Annotator1: MISSING_VALUE
+  Annotator2: MISSING_VALUE
+
+Item 79: Distance = 0.0000
+  Annotator1: MISSING_VALUE
+  Annotator2: MISSING_VALUE
+
+Item 80: Distance = 0.0000
+  Annotator1: MISSING_VALUE
+  Annotator2: MISSING_VALUE
+
+Item 81: Distance = 0.0000
+  Annotator1: law
+  Annotator2: law
+
+Item 82: Distance = 1.0000
+  Annotator1: MISSING_VALUE
+  Annotator2: speaker
+
+Item 83: SKIPPED (no Sourced Statement recorded by both annotators)
+
+Item 84: SKIPPED (no Sourced Statement recorded by both annotators)
+
+Item 85: SKIPPED (no Sourced Statement recorded by both annotators)
+
+Item 86: SKIPPED (no Sourced Statement recorded by both annotators)
+
+Item 87: SKIPPED (no Sourced Statement recorded by both annotators)
+
+Item 88: SKIPPED (no Sourced Statement recorded by both annotators)
+
+Item 89: SKIPPED (no Sourced Statement recorded by both annotators)
+
+Item 90: SKIPPED (no Sourced Statement recorded by both annotators)
+
+Item 91: SKIPPED (no Sourced Statement recorded by both annotators)
+
+Item 92: SKIPPED (no Sourced Statement recorded by both annotators)
+
+Item 93: SKIPPED (no Sourced Statement recorded by both annotators)
+
+Item 94: SKIPPED (no Sourced Statement recorded by both annotators)
+
+Item 95: SKIPPED (no Sourced Statement recorded by both annotators)
+
+Item 96: SKIPPED (no Sourced Statement recorded by both annotators)
+
+Item 97: Distance = 0.0000
+  Annotator1: MISSING_VALUE
+  Annotator2: MISSING_VALUE
+
+Item 98: Distance = 0.0000
+  Annotator1: MISSING_VALUE
+  Annotator2: MISSING_VALUE
+
+Item 99: SKIPPED (no Sourced Statement recorded by both annotators)
+
+Item 100: Distance = 0.0000
+  Annotator1: MISSING_VALUE
+  Annotator2: MISSING_VALUE
+
+Item 101: Distance = 0.0000
+  Annotator1: MISSING_VALUE
+  Annotator2: MISSING_VALUE
+
+Item 102: Distance = 0.0000
+  Annotator1: asset management firm, company
+  Annotator2: asset management firm, company
+
+Item 103: Distance = 0.0000
+  Annotator1: MISSING_VALUE
+  Annotator2: MISSING_VALUE
+
+Item 104: Distance = 0.0000
+  Annotator1: MISSING_VALUE
+  Annotator2: MISSING_VALUE
+
+Item 105: Distance = 0.0000
+  Annotator1: MISSING_VALUE
+  Annotator2: MISSING_VALUE
+
+Item 106: Distance = 0.0000
+  Annotator1: MISSING_VALUE
+  Annotator2: MISSING_VALUE
+
+Item 107: Distance = 0.0000
+  Annotator1: MISSING_VALUE
+  Annotator2: MISSING_VALUE
+
+Item 108: Distance = 0.0000
+  Annotator1: MISSING_VALUE
+  Annotator2: MISSING_VALUE
+
+Item 109: Distance = 0.0000
+  Annotator1: MISSING_VALUE
+  Annotator2: MISSING_VALUE
+
+Item 110: Distance = 0.0000
+  Annotator1: MISSING_VALUE
+  Annotator2: MISSING_VALUE
+
+Item 111: Distance = 0.0000
+  Annotator1: MISSING_VALUE
+  Annotator2: MISSING_VALUE
+
+Item 112: Distance = 0.0000
+  Annotator1: MISSING_VALUE
+  Annotator2: MISSING_VALUE
+
+Item 113: Distance = 0.0000
+  Annotator1: MISSING_VALUE
+  Annotator2: MISSING_VALUE
+
+Item 114: Distance = 0.0000
+  Annotator1: MISSING_VALUE
+  Annotator2: MISSING_VALUE
+
+Item 115: Distance = 0.0000
+  Annotator1: MISSING_VALUE
+  Annotator2: MISSING_VALUE
+
+Item 116: SKIPPED (no Sourced Statement recorded by both annotators)
+
+Item 117: Distance = 0.0000
+  Annotator1: MISSING_VALUE
+  Annotator2: MISSING_VALUE
+
+Item 118: Distance = 0.0000
+  Annotator1: MISSING_VALUE
+  Annotator2: MISSING_VALUE
+
+Item 119: Distance = 0.0000
+  Annotator1: MISSING_VALUE
+  Annotator2: MISSING_VALUE
+
+Item 120: Distance = 0.0000
+  Annotator1: MISSING_VALUE
+  Annotator2: MISSING_VALUE
+
+Item 121: Distance = 0.0000
+  Annotator1: collective
+  Annotator2: collective
+
+Item 122: Distance = 0.0000
+  Annotator1: organizer
+  Annotator2: organizer
+
+Item 123: Distance = 0.0000
+  Annotator1: MISSING_VALUE
+  Annotator2: MISSING_VALUE
+
+Item 124: Distance = 0.0000
+  Annotator1: MISSING_VALUE
+  Annotator2: MISSING_VALUE
+
+Item 125: Distance = 0.0000
+  Annotator1: collective
+  Annotator2: collective
+
+Item 126: Distance = 0.0000
+  Annotator1: MISSING_VALUE
+  Annotator2: MISSING_VALUE
+
+Item 127: Distance = 0.0000
+  Annotator1: MISSING_VALUE
+  Annotator2: MISSING_VALUE
+
+Item 128: Distance = 0.0000
+  Annotator1: MISSING_VALUE
+  Annotator2: MISSING_VALUE
+
+Item 129: Distance = 0.0000
+  Annotator1: MISSING_VALUE
+  Annotator2: MISSING_VALUE
+
+Item 130: Distance = 0.0000
+  Annotator1: MISSING_VALUE
+  Annotator2: MISSING_VALUE
+
+Item 131: Distance = 0.0000
+  Annotator1: MISSING_VALUE
+  Annotator2: MISSING_VALUE
+
+Item 132: Distance = 0.0000
+  Annotator1: organizer
+  Annotator2: organizer
+
+Item 133: Distance = 0.0000
+  Annotator1: organizer
+  Annotator2: organizer
+
+Item 134: Distance = 0.0000
+  Annotator1: MISSING_VALUE
+  Annotator2: MISSING_VALUE
+
+Item 135: Distance = 0.0000
+  Annotator1: organizer
+  Annotator2: organizer
+
+Item 136: Distance = 0.0000
+  Annotator1: organizer
+  Annotator2: organizer
+
+Item 137: Distance = 0.0000
+  Annotator1: MISSING_VALUE
+  Annotator2: MISSING_VALUE
+
+Item 138: SKIPPED (no Sourced Statement recorded by both annotators)
+
+Item 139: Distance = 0.0000
+  Annotator1: MISSING_VALUE
+  Annotator2: MISSING_VALUE
+
+Item 140: Distance = 0.0000
+  Annotator1: MISSING_VALUE
+  Annotator2: MISSING_VALUE
+
+Item 141: Distance = 0.0000
+  Annotator1: MISSING_VALUE
+  Annotator2: MISSING_VALUE
+
+Item 142: Distance = 0.0000
+  Annotator1: MISSING_VALUE
+  Annotator2: MISSING_VALUE
+
+Item 143: Distance = 0.0000
+  Annotator1: MISSING_VALUE
+  Annotator2: MISSING_VALUE
+
+Item 144: Distance = 0.0000
+  Annotator1: MISSING_VALUE
+  Annotator2: MISSING_VALUE
+
+Item 145: Distance = 0.0000
+  Annotator1: MISSING_VALUE
+  Annotator2: MISSING_VALUE
+
+Item 146: Distance = 0.0000
+  Annotator1: residents
+  Annotator2: residents
+
+Item 147: Distance = 0.0000
+  Annotator1: MISSING_VALUE
+  Annotator2: MISSING_VALUE
+
+Item 148: Distance = 0.0000
+  Annotator1: MISSING_VALUE
+  Annotator2: MISSING_VALUE
+
+Item 149: Distance = 0.0000
+  Annotator1: MISSING_VALUE
+  Annotator2: MISSING_VALUE
+
+Item 150: Distance = 0.0000
+  Annotator1: MISSING_VALUE
+  Annotator2: MISSING_VALUE
+
+Item 151: Distance = 0.0000
+  Annotator1: MISSING_VALUE
+  Annotator2: MISSING_VALUE
+
+Item 152: Distance = 0.0000
+  Annotator1: MISSING_VALUE
+  Annotator2: MISSING_VALUE
+
+Item 153: Distance = 0.0000
+  Annotator1: MISSING_VALUE
+  Annotator2: MISSING_VALUE
+
+Item 154: Distance = 0.0000
+  Annotator1: MISSING_VALUE
+  Annotator2: MISSING_VALUE
+
+Item 155: Distance = 0.0000
+  Annotator1: MISSING_VALUE
+  Annotator2: MISSING_VALUE
+
+Item 156: Distance = 0.0000
+  Annotator1: MISSING_VALUE
+  Annotator2: MISSING_VALUE
+
+Item 157: Distance = 0.0000
+  Annotator1: MISSING_VALUE
+  Annotator2: MISSING_VALUE
+
+Item 158: Distance = 0.0000
+  Annotator1: MISSING_VALUE
+  Annotator2: MISSING_VALUE
+
+Item 159: Distance = 0.0000
+  Annotator1: MISSING_VALUE
+  Annotator2: MISSING_VALUE
+
+Item 160: Distance = 0.0000
+  Annotator1: MISSING_VALUE
+  Annotator2: MISSING_VALUE
+
+Item 161: Distance = 0.0000
+  Annotator1: MISSING_VALUE
+  Annotator2: MISSING_VALUE
+
+Item 162: Distance = 0.0000
+  Annotator1: MISSING_VALUE
+  Annotator2: MISSING_VALUE
+
+Item 163: Distance = 0.0000
+  Annotator1: MISSING_VALUE
+  Annotator2: MISSING_VALUE
+
+Item 164: Distance = 0.0000
+  Annotator1: MISSING_VALUE
+  Annotator2: MISSING_VALUE
+
+Item 165: Distance = 0.0000
+  Annotator1: MISSING_VALUE
+  Annotator2: MISSING_VALUE
+
+Item 166: Distance = 0.0000
+  Annotator1: MISSING_VALUE
+  Annotator2: MISSING_VALUE
+
+Item 167: Distance = 0.0000
+  Annotator1: MISSING_VALUE
+  Annotator2: MISSING_VALUE
+
+Item 168: Distance = 0.0000
+  Annotator1: MISSING_VALUE
+  Annotator2: MISSING_VALUE
+
+Item 169: Distance = 0.0000
+  Annotator1: MISSING_VALUE
+  Annotator2: MISSING_VALUE
+
+Item 170: Distance = 0.0000
+  Annotator1: District 9 candidate
+  Annotator2: District 9 candidate
+
+Item 171: Distance = 0.0000
+  Annotator1: District 9 candidate
+  Annotator2: District 9 candidate
+
+Item 172: Distance = 0.0000
+  Annotator1: District 9 candidate, city employee
+  Annotator2: District 9 candidate, city employee
+
+Item 173: Distance = 0.0000
+  Annotator1: District 9 candidate
+  Annotator2: District 9 candidate
+
+Item 174: Distance = 0.0000
+  Annotator1: District 9 candidate, tech worker
+  Annotator2: District 9 candidate, tech worker
+
+Item 175: Distance = 0.0000
+  Annotator1: District 9 candidate
+  Annotator2: District 9 candidate
+
+Item 176: Distance = 0.0000
+  Annotator1: District 9 candidate
+  Annotator2: District 9 candidate
+
+Item 177: Distance = 0.0000
+  Annotator1: District 9 candidate
+  Annotator2: District 9 candidate
+
+Item 178: Distance = 0.0000
+  Annotator1: District 9 candidate
+  Annotator2: District 9 candidate
+
+Item 179: Distance = 0.0000
+  Annotator1: District 9 candidate
+  Annotator2: District 9 candidate
+
+Item 180: Distance = 0.0000
+  Annotator1: District 9 candidate, city employee
+  Annotator2: District 9 candidate, city employee
+
+Item 181: Distance = 0.0000
+  Annotator1: District 9 candidate, tech worker
+  Annotator2: District 9 candidate, tech worker
+
+Item 182: SKIPPED (no Sourced Statement recorded by both annotators)
+
+Item 183: SKIPPED (no Sourced Statement recorded by both annotators)
+
+Item 184: Distance = 0.0000
+  Annotator1: District 9 candidates
+  Annotator2: District 9 candidates
+
+Item 185: Distance = 0.0000
+  Annotator1: District 9 candidate, tech worker
+  Annotator2: District 9 candidate, tech worker
+
+Item 186: Distance = 0.0000
+  Annotator1: District 9 candidate
+  Annotator2: District 9 candidate
+
+Item 187: Distance = 0.0000
+  Annotator1: District 9 candidate
+  Annotator2: District 9 candidate
+
+Item 188: Distance = 0.0000
+  Annotator1: District 9 candidate
+  Annotator2: District 9 candidate
+
+Item 189: SKIPPED (no Sourced Statement recorded by both annotators)
+
+Item 190: Distance = 0.0000
+  Annotator1: District 9 candidate, city employee
+  Annotator2: District 9 candidate, city employee
+
+Item 191: Distance = 0.0000
+  Annotator1: District 9 candidate
+  Annotator2: District 9 candidate
+
+Item 192: Distance = 0.0000
+  Annotator1: District 9 candidate
+  Annotator2: District 9 candidate
+
+Item 193: Distance = 0.0000
+  Annotator1: sophomore, member
+  Annotator2: sophomore, member
+
+Item 194: Distance = 0.0000
+  Annotator1: sophomore, member
+  Annotator2: sophomore, member
+
+Item 195: Distance = 0.0000
+  Annotator1: sophomore, member
+  Annotator2: sophomore, member
+
+Item 196: Distance = 0.0000
+  Annotator1: MISSING_VALUE
+  Annotator2: MISSING_VALUE
+
+Item 197: Distance = 0.0000
+  Annotator1: MISSING_VALUE
+  Annotator2: MISSING_VALUE
+
+Item 198: Distance = 0.0000
+  Annotator1: MISSING_VALUE
+  Annotator2: MISSING_VALUE
+
+Item 199: SKIPPED (no Sourced Statement recorded by both annotators)
+
+Item 200: Distance = 0.0000
+  Annotator1: MISSING_VALUE
+  Annotator2: MISSING_VALUE
+
+Item 201: Distance = 0.0000
+  Annotator1: MISSING_VALUE
+  Annotator2: MISSING_VALUE
+
+(25 item(s) skipped: no Sourced Statement recorded by both annotators)
+
+Calculating Krippendorff's Alpha for Source Descriptors...
+✅ Krippendorff's Alpha for 'Source Descriptors': 0.9792
+
+============================================================
+Calculating ICR for column: Source Justification
+============================================================
+
+Distances for all 201 items:
+--------------------------------------------------------------------------------
+Item 1: Distance = -0.0000
+  Annotator1: Speaking at Stoneridge Shopping Center in Pleasanton on Sunday, hours before Swalwell dropped out, J...
+  Annotator2: Speaking at Stoneridge Shopping Center in Pleasanton on Sunday, hours before Swalwell dropped out, J...
+
+Item 2: Distance = 0.0000
+  Annotator1: Speaking at Stoneridge Shopping Center in Pleasanton on Sunday, hours before Swalwell dropped out, J...
+  Annotator2: Speaking at Stoneridge Shopping Center in Pleasanton on Sunday, hours before Swalwell dropped out, J...
+
+Item 3: Distance = 1.0000
+  Annotator1: At the same location, Melissa Estepa of Hayward
+  Annotator2: MISSING_VALUE
+
+Item 4: Distance = 0.0000
+  Annotator1: MISSING_VALUE
+  Annotator2: MISSING_VALUE
+
+Item 5: Distance = 0.0000
+  Annotator1: MISSING_VALUE
+  Annotator2: MISSING_VALUE
+
+Item 6: Distance = 0.0000
+  Annotator1: MISSING_VALUE
+  Annotator2: MISSING_VALUE
+
+Item 7: Distance = 0.0000
+  Annotator1: MISSING_VALUE
+  Annotator2: MISSING_VALUE
+
+Item 8: Distance = 0.0000
+  Annotator1: MISSING_VALUE
+  Annotator2: MISSING_VALUE
+
+Item 9: Distance = 0.0000
+  Annotator1: MISSING_VALUE
+  Annotator2: MISSING_VALUE
+
+Item 10: Distance = 0.0000
+  Annotator1: MISSING_VALUE
+  Annotator2: MISSING_VALUE
+
+Item 11: Distance = 0.0000
+  Annotator1: MISSING_VALUE
+  Annotator2: MISSING_VALUE
+
+Item 12: Distance = 1.0000
+  Annotator1: MISSING_VALUE
+  Annotator2: Swalwell is under investigation by the House Committee on Ethics over allegations of sexual miscondu...
+
+Item 13: Distance = 0.0000
+  Annotator1: MISSING_VALUE
+  Annotator2: MISSING_VALUE
+
+Item 14: Distance = 0.0000
+  Annotator1: MISSING_VALUE
+  Annotator2: MISSING_VALUE
+
+Item 15: Distance = 0.0000
+  Annotator1: MISSING_VALUE
+  Annotator2: MISSING_VALUE
+
+Item 16: Distance = 0.0000
+  Annotator1: More than 50 former staffers of Swalwell issued a public letter
+  Annotator2: More than 50 former staffers of Swalwell issued a public letter
+
+Item 17: Distance = 0.0000
+  Annotator1: MISSING_VALUE
+  Annotator2: MISSING_VALUE
+
+Item 18: Distance = 0.0000
+  Annotator1: MISSING_VALUE
+  Annotator2: MISSING_VALUE
+
+Item 19: Distance = -0.0000
+  Annotator1: heard that a $9 billion quantum-computing campus was coming a few blocks from his South Shore home
+  Annotator2: heard that a $9 billion quantum-computing campus was coming a few blocks from his South Shore home
+
+Item 20: Distance = 0.0000
+  Annotator1: MISSING_VALUE
+  Annotator2: MISSING_VALUE
+
+Item 21: Distance = 0.0000
+  Annotator1: MISSING_VALUE
+  Annotator2: MISSING_VALUE
+
+Item 22: Distance = -0.0000
+  Annotator1: South Shore resident
+  Annotator2: South Shore resident
+
+Item 23: Distance = 0.0000
+  Annotator1: MISSING_VALUE
+  Annotator2: MISSING_VALUE
+
+Item 24: Distance = 0.0000
+  Annotator1: MISSING_VALUE
+  Annotator2: MISSING_VALUE
+
+Item 25: Distance = 0.0000
+  Annotator1: MISSING_VALUE
+  Annotator2: MISSING_VALUE
+
+Item 26: Distance = 0.0000
+  Annotator1: MISSING_VALUE
+  Annotator2: MISSING_VALUE
+
+Item 27: Distance = 0.0000
+  Annotator1: MISSING_VALUE
+  Annotator2: MISSING_VALUE
+
+Item 28: Distance = 0.0000
+  Annotator1: MISSING_VALUE
+  Annotator2: MISSING_VALUE
+
+Item 29: Distance = 0.0000
+  Annotator1: MISSING_VALUE
+  Annotator2: MISSING_VALUE
+
+Item 30: Distance = 0.0000
+  Annotator1: MISSING_VALUE
+  Annotator2: MISSING_VALUE
+
+Item 31: Distance = 0.0000
+  Annotator1: MISSING_VALUE
+  Annotator2: MISSING_VALUE
+
+Item 32: Distance = 0.0000
+  Annotator1: MISSING_VALUE
+  Annotator2: MISSING_VALUE
+
+Item 33: Distance = 0.0000
+  Annotator1: MISSING_VALUE
+  Annotator2: MISSING_VALUE
+
+Item 34: Distance = 0.0000
+  Annotator1: resident
+  Annotator2: resident
+
+Item 35: Distance = 0.0000
+  Annotator1: a South Shore resident
+  Annotator2: a South Shore resident
+
+Item 36: Distance = 0.0000
+  Annotator1: MISSING_VALUE
+  Annotator2: MISSING_VALUE
+
+Item 37: Distance = 0.0000
+  Annotator1: MISSING_VALUE
+  Annotator2: MISSING_VALUE
+
+Item 38: Distance = 0.0000
+  Annotator1: MISSING_VALUE
+  Annotator2: MISSING_VALUE
+
+Item 39: Distance = 0.0000
+  Annotator1: MISSING_VALUE
+  Annotator2: MISSING_VALUE
+
+Item 40: Distance = 0.0000
+  Annotator1: MISSING_VALUE
+  Annotator2: MISSING_VALUE
+
+Item 41: Distance = 0.0000
+  Annotator1: MISSING_VALUE
+  Annotator2: MISSING_VALUE
+
+Item 42: Distance = 0.0000
+  Annotator1: MISSING_VALUE
+  Annotator2: MISSING_VALUE
+
+Item 43: Distance = 0.0000
+  Annotator1: MISSING_VALUE
+  Annotator2: MISSING_VALUE
+
+Item 44: Distance = 1.0000
+  Annotator1: MISSING_VALUE
+  Annotator2: Campaigned on fighting environmental racism
+
+Item 45: Distance = 0.0000
+  Annotator1: MISSING_VALUE
+  Annotator2: MISSING_VALUE
+
+Item 46: Distance = 0.0000
+  Annotator1: MISSING_VALUE
+  Annotator2: MISSING_VALUE
+
+Item 47: Distance = 0.0000
+  Annotator1: MISSING_VALUE
+  Annotator2: MISSING_VALUE
+
+Item 48: Distance = 0.0000
+  Annotator1: MISSING_VALUE
+  Annotator2: MISSING_VALUE
+
+Item 49: Distance = 0.0000
+  Annotator1: MISSING_VALUE
+  Annotator2: MISSING_VALUE
+
+Item 50: Distance = -0.0000
+  Annotator1: led the new research
+  Annotator2: led the new research
+
+Item 51: Distance = 0.0000
+  Annotator1: MISSING_VALUE
+  Annotator2: MISSING_VALUE
+
+Item 52: Distance = 0.0000
+  Annotator1: MISSING_VALUE
+  Annotator2: MISSING_VALUE
+
+Item 53: Distance = 0.0252
+  Annotator1: studied the Amoc for 35 years
+  Annotator2: has studied the Amoc for 35 years
+
+Item 54: Distance = 0.0000
+  Annotator1: published in the journal Science Advances | explored four different ways of using real-world observa...
+  Annotator2: published in the journal Science Advances | explored four different ways of using real-world observa...
+
+Item 55: Distance = 0.0000
+  Annotator1: MISSING_VALUE
+  Annotator2: MISSING_VALUE
+
+Item 56: Distance = 0.0000
+  Annotator1: MISSING_VALUE
+  Annotator2: MISSING_VALUE
+
+Item 57: SKIPPED (no Sourced Statement recorded by both annotators)
+
+Item 58: SKIPPED (no Sourced Statement recorded by both annotators)
+
+Item 59: SKIPPED (no Sourced Statement recorded by both annotators)
+
+Item 60: Distance = 0.0000
+  Annotator1: MISSING_VALUE
+  Annotator2: MISSING_VALUE
+
+Item 61: Distance = 0.0000
+  Annotator1: MISSING_VALUE
+  Annotator2: MISSING_VALUE
+
+Item 62: Distance = 0.0000
+  Annotator1: who has worked on the program for the last 10 years
+  Annotator2: who has worked on the program for the last 10 years
+
+Item 63: Distance = 0.0000
+  Annotator1: MISSING_VALUE
+  Annotator2: MISSING_VALUE
+
+Item 64: Distance = 0.0000
+  Annotator1: MISSING_VALUE
+  Annotator2: MISSING_VALUE
+
+Item 65: Distance = 0.0000
+  Annotator1: MISSING_VALUE
+  Annotator2: MISSING_VALUE
+
+Item 66: Distance = 0.0000
+  Annotator1: MISSING_VALUE
+  Annotator2: MISSING_VALUE
+
+Item 67: Distance = 0.0000
+  Annotator1: MISSING_VALUE
+  Annotator2: MISSING_VALUE
+
+Item 68: Distance = 0.0000
+  Annotator1: MISSING_VALUE
+  Annotator2: MISSING_VALUE
+
+Item 69: Distance = 0.0000
+  Annotator1: MISSING_VALUE
+  Annotator2: MISSING_VALUE
+
+Item 70: Distance = 1.0000
+  Annotator1: Federal scientists at the National Oceanic and Atmospheric Administration
+  Annotator2: MISSING_VALUE
+
+Item 71: SKIPPED (no Sourced Statement recorded by both annotators)
+
+Item 72: Distance = 0.0000
+  Annotator1: MISSING_VALUE
+  Annotator2: MISSING_VALUE
+
+Item 73: Distance = 0.0000
+  Annotator1: MISSING_VALUE
+  Annotator2: MISSING_VALUE
+
+Item 74: Distance = 0.0000
+  Annotator1: MISSING_VALUE
+  Annotator2: MISSING_VALUE
+
+Item 75: Distance = 0.0000
+  Annotator1: MISSING_VALUE
+  Annotator2: MISSING_VALUE
+
+Item 76: Distance = 1.0000
+  Annotator1: a longtime resident of San Ramon
+  Annotator2: MISSING_VALUE
+
+Item 77: Distance = 0.1595
+  Annotator1: a student at Gale Ranch Middle School
+  Annotator2: speaker, a student at Gale Ranch Middle School
+
+Item 78: Distance = 0.0000
+  Annotator1: MISSING_VALUE
+  Annotator2: MISSING_VALUE
+
+Item 79: Distance = 0.0000
+  Annotator1: MISSING_VALUE
+  Annotator2: MISSING_VALUE
+
+Item 80: Distance = 0.0000
+  Annotator1: MISSING_VALUE
+  Annotator2: MISSING_VALUE
+
+Item 81: Distance = 0.0000
+  Annotator1: MISSING_VALUE
+  Annotator2: MISSING_VALUE
+
+Item 82: Distance = -0.0000
+  Annotator1: one of the first speakers of the night
+  Annotator2: one of the first speakers of the night
+
+Item 83: SKIPPED (no Sourced Statement recorded by both annotators)
+
+Item 84: SKIPPED (no Sourced Statement recorded by both annotators)
+
+Item 85: SKIPPED (no Sourced Statement recorded by both annotators)
+
+Item 86: SKIPPED (no Sourced Statement recorded by both annotators)
+
+Item 87: SKIPPED (no Sourced Statement recorded by both annotators)
+
+Item 88: SKIPPED (no Sourced Statement recorded by both annotators)
+
+Item 89: SKIPPED (no Sourced Statement recorded by both annotators)
+
+Item 90: SKIPPED (no Sourced Statement recorded by both annotators)
+
+Item 91: SKIPPED (no Sourced Statement recorded by both annotators)
+
+Item 92: SKIPPED (no Sourced Statement recorded by both annotators)
+
+Item 93: SKIPPED (no Sourced Statement recorded by both annotators)
+
+Item 94: SKIPPED (no Sourced Statement recorded by both annotators)
+
+Item 95: SKIPPED (no Sourced Statement recorded by both annotators)
+
+Item 96: SKIPPED (no Sourced Statement recorded by both annotators)
+
+Item 97: Distance = 0.0000
+  Annotator1: MISSING_VALUE
+  Annotator2: MISSING_VALUE
+
+Item 98: Distance = 0.0000
+  Annotator1: MISSING_VALUE
+  Annotator2: MISSING_VALUE
+
+Item 99: SKIPPED (no Sourced Statement recorded by both annotators)
+
+Item 100: Distance = 1.0000
+  Annotator1: MISSING_VALUE
+  Annotator2: The 200-year-old JAB has historically invested in consumer goods — including Peet’s Coffee in San Fr...
+
+Item 101: Distance = 0.0000
+  Annotator1: MISSING_VALUE
+  Annotator2: MISSING_VALUE
+
+Item 102: Distance = 0.0000
+  Annotator1: MISSING_VALUE
+  Annotator2: MISSING_VALUE
+
+Item 103: Distance = 0.0000
+  Annotator1: MISSING_VALUE
+  Annotator2: MISSING_VALUE
+
+Item 104: Distance = 0.0000
+  Annotator1: Williams, who serves as a co-chair for the 2026 Met Gala, is no stranger to making history—for both ...
+  Annotator2: Williams, who serves as a co-chair for the 2026 Met Gala, is no stranger to making history—for both ...
+
+Item 105: Distance = 1.0000
+  Annotator1: From that homemade tennis skirt to full-fledged fashion icon, Williams has come to not just embrace ...
+  Annotator2: MISSING_VALUE
+
+Item 106: Distance = 0.0000
+  Annotator1: MISSING_VALUE
+  Annotator2: MISSING_VALUE
+
+Item 107: Distance = 0.0000
+  Annotator1: MISSING_VALUE
+  Annotator2: MISSING_VALUE
+
+Item 108: Distance = 0.0000
+  Annotator1: MISSING_VALUE
+  Annotator2: MISSING_VALUE
+
+Item 109: Distance = 0.0000
+  Annotator1: MISSING_VALUE
+  Annotator2: MISSING_VALUE
+
+Item 110: Distance = 0.0000
+  Annotator1: MISSING_VALUE
+  Annotator2: MISSING_VALUE
+
+Item 111: Distance = 0.0000
+  Annotator1: who was not authorized to comment publicly and spoke on the condition of anonymity
+  Annotator2: who was not authorized to comment publicly and spoke on the condition of anonymity
+
+Item 112: Distance = 1.0000
+  Annotator1: MISSING_VALUE
+  Annotator2: led Trump’s Department of Government Efficiency until leaving in the spring of 2025 before the contr...
+
+Item 113: Distance = 1.0000
+  Annotator1: MISSING_VALUE
+  Annotator2: Apple’s reliance on overseas manufacturing required Cook to master the art of political diplomacy, p...
+
+Item 114: Distance = 0.0000
+  Annotator1: MISSING_VALUE
+  Annotator2: MISSING_VALUE
+
+Item 115: Distance = 0.6665
+  Annotator1: He’s spent time focusing on Boeing’s recovery, as the aerospace company was dealing with legal, regu...
+  Annotator2: Boeing has been in ongoing talks with China over a possible large aircraft sale.
+
+Item 116: SKIPPED (no Sourced Statement recorded by both annotators)
+
+Item 117: Distance = 0.0000
+  Annotator1: Lizbeth Ibarra, 18, grew up in the shadow of the Chevron refinery in Richmond, California. She was e...
+  Annotator2: Lizbeth Ibarra, 18, grew up in the shadow of the Chevron refinery in Richmond, California. She was e...
+
+Item 118: Distance = 0.0000
+  Annotator1: MISSING_VALUE
+  Annotator2: MISSING_VALUE
+
+Item 119: Distance = 0.0000
+  Annotator1: MISSING_VALUE
+  Annotator2: MISSING_VALUE
+
+Item 120: Distance = 1.0000
+  Annotator1: MISSING_VALUE
+  Annotator2: In 2019, YVA rose to national fame when it confronted California senator Diane Feinstein about her r...
+
+Item 121: Distance = -0.0000
+  Annotator1: YVA is a youth-led, Bay Area-based collective of young climate justice activists
+  Annotator2: YVA is a youth-led, Bay Area-based collective of young climate justice activists
+
+Item 122: Distance = 0.0000
+  Annotator1: MISSING_VALUE
+  Annotator2: MISSING_VALUE
+
+Item 123: Distance = 0.0000
+  Annotator1: MISSING_VALUE
+  Annotator2: MISSING_VALUE
+
+Item 124: Distance = 0.0000
+  Annotator1: MISSING_VALUE
+  Annotator2: MISSING_VALUE
+
+Item 125: Distance = 0.0000
+  Annotator1: MISSING_VALUE
+  Annotator2: MISSING_VALUE
+
+Item 126: Distance = 0.0000
+  Annotator1: MISSING_VALUE
+  Annotator2: MISSING_VALUE
+
+Item 127: Distance = 0.0000
+  Annotator1: MISSING_VALUE
+  Annotator2: MISSING_VALUE
+
+Item 128: Distance = 1.0000
+  Annotator1: MISSING_VALUE
+  Annotator2: Cory Jong teaches eighth-grade ethnic studies at Urban Promise Academy in Oakland, CA.
+
+Item 129: Distance = 0.0000
+  Annotator1: As a teacher, Jong supports her students in building YVA to be the kind of safe, intersectional poli...
+  Annotator2: As a teacher, Jong supports her students in building YVA to be the kind of safe, intersectional poli...
+
+Item 130: Distance = 0.0664
+  Annotator1: a former teacher who cofounded YVA
+  Annotator2: a former teacher who cofounded YVA and serves as its program director.
+
+Item 131: Distance = 0.0000
+  Annotator1: MISSING_VALUE
+  Annotator2: MISSING_VALUE
+
+Item 132: Distance = 0.0733
+  Annotator1: She came to the organization in 2019, after YVA held a meeting at the school where her mom worked. A...
+  Annotator2: Aniya is YVA’s hip-hop and climate justice initiative coordinator. She came to the organization in 2...
+
+Item 133: Distance = 0.0000
+  Annotator1: MISSING_VALUE
+  Annotator2: MISSING_VALUE
+
+Item 134: Distance = 1.0000
+  Annotator1: MISSING_VALUE
+  Annotator2: Amid the rising climate anxiety that young people experience, Youth vs. Apocalypse prioritizes conve...
+
+Item 135: Distance = 1.0000
+  Annotator1: MISSING_VALUE
+  Annotator2: Amid the rising climate anxiety that young people experience, Youth vs. Apocalypse prioritizes conve...
+
+Item 136: Distance = 1.0000
+  Annotator1: MISSING_VALUE
+  Annotator2: As YVA builds youth power in the Bay Area, students elsewhere are replicating and adapting its model...
+
+Item 137: Distance = 1.0000
+  Annotator1: now 15, who said at the 2019 YVA-led youth climate strike
+  Annotator2: MISSING_VALUE
+
+Item 138: SKIPPED (no Sourced Statement recorded by both annotators)
+
+Item 139: Distance = 0.0000
+  Annotator1: MISSING_VALUE
+  Annotator2: MISSING_VALUE
+
+Item 140: Distance = 0.0000
+  Annotator1: MISSING_VALUE
+  Annotator2: MISSING_VALUE
+
+Item 141: Distance = 0.0000
+  Annotator1: MISSING_VALUE
+  Annotator2: MISSING_VALUE
+
+Item 142: Distance = 0.0000
+  Annotator1: MISSING_VALUE
+  Annotator2: MISSING_VALUE
+
+Item 143: Distance = 0.0000
+  Annotator1: MISSING_VALUE
+  Annotator2: MISSING_VALUE
+
+Item 144: Distance = 0.0000
+  Annotator1: MISSING_VALUE
+  Annotator2: MISSING_VALUE
+
+Item 145: Distance = 0.0000
+  Annotator1: MISSING_VALUE
+  Annotator2: MISSING_VALUE
+
+Item 146: Distance = 0.0000
+  Annotator1: MISSING_VALUE
+  Annotator2: MISSING_VALUE
+
+Item 147: Distance = 0.0000
+  Annotator1: MISSING_VALUE
+  Annotator2: MISSING_VALUE
+
+Item 148: Distance = 0.0000
+  Annotator1: MISSING_VALUE
+  Annotator2: MISSING_VALUE
+
+Item 149: Distance = 0.0000
+  Annotator1: MISSING_VALUE
+  Annotator2: MISSING_VALUE
+
+Item 150: Distance = 0.0000
+  Annotator1: MISSING_VALUE
+  Annotator2: MISSING_VALUE
+
+Item 151: Distance = 0.0000
+  Annotator1: MISSING_VALUE
+  Annotator2: MISSING_VALUE
+
+Item 152: Distance = 1.0000
+  Annotator1: Cupertino officials are already investing in alternatives to traditional public transit through the ...
+  Annotator2: MISSING_VALUE
+
+Item 153: Distance = 0.0000
+  Annotator1: MISSING_VALUE
+  Annotator2: MISSING_VALUE
+
+Item 154: Distance = 0.0000
+  Annotator1: MISSING_VALUE
+  Annotator2: MISSING_VALUE
+
+Item 155: Distance = -0.0000
+  Annotator1: Dr. Stephen Kornfeld, a passenger from the MV Hondius cruise ship who had tested “faintly positive” ...
+  Annotator2: Dr. Stephen Kornfeld, a passenger from the MV Hondius cruise ship who had tested “faintly positive” ...
+
+Item 156: Distance = 0.0000
+  Annotator1: MISSING_VALUE
+  Annotator2: MISSING_VALUE
+
+Item 157: Distance = 1.0000
+  Annotator1: MISSING_VALUE
+  Annotator2: His initial hantavirus test results — from tests taken before he returned to the US — landed him in ...
+
+Item 158: Distance = 1.0000
+  Annotator1: MISSING_VALUE
+  Annotator2: Kornfeld is now in the quarantine unit with 15 other American passengers from the ship. None of the ...
+
+Item 159: Distance = 0.0000
+  Annotator1: MISSING_VALUE
+  Annotator2: MISSING_VALUE
+
+Item 160: Distance = 0.0000
+  Annotator1: MISSING_VALUE
+  Annotator2: MISSING_VALUE
+
+Item 161: Distance = 0.0000
+  Annotator1: MISSING_VALUE
+  Annotator2: MISSING_VALUE
+
+Item 162: Distance = 0.0000
+  Annotator1: MISSING_VALUE
+  Annotator2: MISSING_VALUE
+
+Item 163: Distance = 0.0000
+  Annotator1: MISSING_VALUE
+  Annotator2: MISSING_VALUE
+
+Item 164: Distance = 0.0000
+  Annotator1: MISSING_VALUE
+  Annotator2: MISSING_VALUE
+
+Item 165: Distance = 1.0000
+  Annotator1: MISSING_VALUE
+  Annotator2: Some countries are testing all of their passengers who were exposed to hantavirus.
+
+Item 166: Distance = 0.0000
+  Annotator1: MISSING_VALUE
+  Annotator2: MISSING_VALUE
+
+Item 167: Distance = 0.0000
+  Annotator1: MISSING_VALUE
+  Annotator2: MISSING_VALUE
+
+Item 168: Distance = 1.0000
+  Annotator1: MISSING_VALUE
+  Annotator2: Forty-one people across the United States, including the 18 in Nebraska and Atlanta, are being monit...
+
+Item 169: Distance = 0.0000
+  Annotator1: MISSING_VALUE
+  Annotator2: MISSING_VALUE
+
+Item 170: Distance = 0.0000
+  Annotator1: The candidates vying for the District 9 seat
+  Annotator2: The candidates vying for the District 9 seat
+
+Item 171: Distance = 0.0000
+  Annotator1: The candidates vying for the District 9 seat
+  Annotator2: The candidates vying for the District 9 seat
+
+Item 172: Distance = 0.0000
+  Annotator1: The candidates vying for the District 9 seat | longtime city employee
+  Annotator2: The candidates vying for the District 9 seat | longtime city employee
+
+Item 173: Distance = 0.0000
+  Annotator1: The candidates vying for the District 9 seat
+  Annotator2: The candidates vying for the District 9 seat
+
+Item 174: Distance = 0.0000
+  Annotator1: The candidates vying for the District 9 seat
+  Annotator2: The candidates vying for the District 9 seat
+
+Item 175: Distance = 0.0000
+  Annotator1: MISSING_VALUE
+  Annotator2: MISSING_VALUE
+
+Item 176: Distance = 0.0000
+  Annotator1: MISSING_VALUE
+  Annotator2: MISSING_VALUE
+
+Item 177: Distance = 0.0000
+  Annotator1: MISSING_VALUE
+  Annotator2: MISSING_VALUE
+
+Item 178: Distance = 0.0000
+  Annotator1: MISSING_VALUE
+  Annotator2: MISSING_VALUE
+
+Item 179: Distance = 0.0000
+  Annotator1: MISSING_VALUE
+  Annotator2: MISSING_VALUE
+
+Item 180: Distance = 0.0000
+  Annotator1: MISSING_VALUE
+  Annotator2: MISSING_VALUE
+
+Item 181: Distance = 0.0000
+  Annotator1: MISSING_VALUE
+  Annotator2: MISSING_VALUE
+
+Item 182: SKIPPED (no Sourced Statement recorded by both annotators)
+
+Item 183: SKIPPED (no Sourced Statement recorded by both annotators)
+
+Item 184: Distance = 0.0000
+  Annotator1: MISSING_VALUE
+  Annotator2: MISSING_VALUE
+
+Item 185: Distance = 0.0000
+  Annotator1: MISSING_VALUE
+  Annotator2: MISSING_VALUE
+
+Item 186: Distance = 0.0000
+  Annotator1: MISSING_VALUE
+  Annotator2: MISSING_VALUE
+
+Item 187: Distance = 0.0000
+  Annotator1: MISSING_VALUE
+  Annotator2: MISSING_VALUE
+
+Item 188: Distance = 0.0000
+  Annotator1: MISSING_VALUE
+  Annotator2: MISSING_VALUE
+
+Item 189: SKIPPED (no Sourced Statement recorded by both annotators)
+
+Item 190: Distance = 0.0000
+  Annotator1: MISSING_VALUE
+  Annotator2: MISSING_VALUE
+
+Item 191: Distance = 0.0000
+  Annotator1: MISSING_VALUE
+  Annotator2: MISSING_VALUE
+
+Item 192: Distance = 0.0000
+  Annotator1: MISSING_VALUE
+  Annotator2: MISSING_VALUE
+
+Item 193: Distance = 1.0000
+  Annotator1: Anika Khanna, the event’s moderator and a sophomore at Lynbrook High School
+  Annotator2: MISSING_VALUE
+
+Item 194: Distance = 1.0000
+  Annotator1: who is also a Silicon Valley Youth Climate Action member
+  Annotator2: MISSING_VALUE
+
+Item 195: Distance = 0.0000
+  Annotator1: MISSING_VALUE
+  Annotator2: MISSING_VALUE
+
+Item 196: Distance = -0.0000
+  Annotator1: of the Expedition Operators Association Nepal
+  Annotator2: of the Expedition Operators Association Nepal
+
+Item 197: Distance = 0.0000
+  Annotator1: MISSING_VALUE
+  Annotator2: MISSING_VALUE
+
+Item 198: Distance = 0.0000
+  Annotator1: MISSING_VALUE
+  Annotator2: MISSING_VALUE
+
+Item 199: SKIPPED (no Sourced Statement recorded by both annotators)
+
+Item 200: Distance = 0.0000
+  Annotator1: MISSING_VALUE
+  Annotator2: MISSING_VALUE
+
+Item 201: Distance = 0.0000
+  Annotator1: MISSING_VALUE
+  Annotator2: MISSING_VALUE
+
+(25 item(s) skipped: no Sourced Statement recorded by both annotators)
+
+Calculating Krippendorff's Alpha for Source Justification...
+✅ Krippendorff's Alpha for 'Source Justification': 0.6627
