@@ -1,6 +1,6 @@
 # Benchmark run status
 
-Updated 2026-12-04 22:35 UTC -- 2788 calls logged, total spend $105.47.
+Updated 2026-12-05 19:42 UTC -- 2796 calls logged, total spend $106.74.
 
 | model | run 1 done | run 2 done | run 3 done | not ok (open) | spend | last call (UTC) |
 |---|---|---|---|---|---|---|
@@ -13,7 +13,8 @@ Updated 2026-12-04 22:35 UTC -- 2788 calls logged, total spend $105.47.
 | haiku-5-5 | 165/165 | 32/32 | 32/32 | FAILED 1 (0) | $1.83 | 2026-12-03 22:04 |
 | mistral-large-4 | 165/165 | 32/32 | 32/32 | - (0) | $11.95 | 2026-12-04 22:32 |
 | nemotron-3-ultra | 165/165 | 32/32 | 32/32 | NO_ROWS 2 (0) | $9.87 | 2026-12-04 21:51 |
-| qwen3-8-flash | 165/165 | 32/32 | 32/32 | FAILED 1, NO_ROWS 3 (0) | $4.00 | 2026-12-04 01:39 |
+| opus-5-5 | 5/165 | 0/32 | 0/32 | - (0) | $1.27 | 2026-12-05 19:13 |
+| qwen3-8-flash | 165/165 | 32/32 | 32/32 | FAILED 4, NO_ROWS 3 (0) | $4.00 | 2026-12-04 22:36 |
 | qwen4-max | 162/165 | 31/32 | 31/32 | FAILED 17 (15) | $12.65 | 2026-12-04 09:50 |
 | sonnet-5-5 | 165/165 | 32/32 | 32/32 | - (0) | $6.67 | 2026-12-04 07:34 |
 
